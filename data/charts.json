@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:49",
+ "updated": "2026-12-09 22:52",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -142,7 +142,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:49"
+   "fetched": "2026-12-09 22:52"
   },
   {
    "id": "myvideo",
@@ -432,7 +432,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:49"
+   "fetched": "2026-12-09 22:52"
   },
   {
    "id": "friday",
@@ -1210,7 +1210,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:49"
+   "fetched": "2026-12-09 22:52"
   },
   {
    "id": "hami",
