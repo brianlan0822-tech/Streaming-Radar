@@ -23,7 +23,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: 安裝套件
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
       - name: 收集榜單
         run: python scripts/update_charts.py
       - name: 有變動就提交
