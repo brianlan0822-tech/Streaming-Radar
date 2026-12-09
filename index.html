@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>追劇雷達</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1015">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="追劇雷達">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 戲院大廳的節目看板：暗場、海報、跑馬燈般的排名
+   IDEA 一張每天更新的串流「節目表」
+   PICTURE 海報牆與巨大排名數字
+   COLOUR 深夜藍黑底、銀幕白字、一抹爆米花紅
+   LAYOUT 頂部搜尋，分頁：熱門 Top 10／新上架／類型／搜尋結果 */
+:root{--bg:#0e1015;--panel:#171a22;--line:#262a35;--ink:#eef0f5;--mute:#9aa0ad;--acc:#ff4d4f;--acc2:#ffb020}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{position:sticky;top:0;z-index:5;background:rgba(14,16,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(4vw,14px)}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:1240px;margin:auto}
+.logo{font-weight:900;font-size:22px;letter-spacing:.02em}.logo b{color:var(--acc)}
+form.s{flex:1 1 300px;display:flex;gap:8px}
+form.s input{flex:1;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--panel);padding:0 18px;font-size:16px}
+.btn{height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.btn:focus-visible,input:focus-visible,.chip:focus-visible,.card:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+nav.tabs{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px max(4vw,14px) 0;overflow-x:auto}
+nav.tabs button{flex:none;height:40px;padding:0 16px;border:0;border-radius:20px;background:none;color:var(--mute);cursor:pointer;font-weight:500}
+nav.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+main{max-width:1240px;margin:auto;padding:22px max(4vw,14px) 60px}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 14px 4px 6px;border-radius:20px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:14px;white-space:nowrap}
+.chip.txt{padding:4px 14px}
+.chip img{width:28px;height:28px;border-radius:7px}
+.chip[aria-pressed=true]{border-color:var(--acc);background:#2a1618}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.seg button{border:0;background:none;padding:0 14px;height:38px;cursor:pointer;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--acc2);color:#111;font-weight:700}
+.rank{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px 14px}
+.card{position:relative;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.poster{aspect-ratio:2/3;border-radius:10px;background:var(--panel) center/cover;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.45);display:grid;place-items:center;color:var(--mute);font-size:13px;transition:transform .2s}
+.card:hover .poster{transform:translateY(-4px)}
+.num{position:absolute;left:-6px;bottom:44px;font-size:76px;font-weight:900;line-height:1;color:var(--bg);-webkit-text-stroke:2px var(--ink);text-shadow:0 4px 12px rgba(0,0,0,.6)}
+.card h3{font-size:15px;margin:8px 0 0;line-height:1.3}
+.meta{font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
+.note{font-size:13px;color:var(--mute);border-left:3px solid var(--acc2);padding:6px 12px;margin:0 0 16px;background:var(--panel);border-radius:0 8px 8px 0}
+.empty,.err{padding:40px 0;color:var(--mute);text-align:center}.err{color:#ff8a8a}
+.more{display:block;margin:24px auto 0}
+/* search result rows */
+.res{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.res .poster{width:110px}
+.res h3{margin:0;font-size:19px}
+.prov{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px}
+.pg{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pg span{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--line);color:var(--mute);white-space:nowrap}
+.pg span.sub{background:var(--acc);color:#fff}
+.pg span.free{background:#1e7f4f;color:#fff}
+.pg img{width:34px;height:34px;border-radius:8px}
+.ov{color:var(--mute);font-size:14px;margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* modal */
+dialog{border:0;border-radius:16px;background:var(--panel);color:var(--ink);padding:0;max-width:760px;width:calc(100% - 24px)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.dl{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:20px}
+.dl .poster{width:200px}
+.x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:22px;border:0;background:var(--line);cursor:pointer;font-size:20px}
+@media(max-width:600px){.dl{grid-template-columns:1fr}.dl .poster{width:150px}.res{grid-template-columns:80px minmax(0,1fr)}.res .poster{width:80px}.rank{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.num{font-size:60px}}
+/* setup */
+.setup{max-width:620px;margin:6vh auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+.setup input{width:100%;height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 14px;margin:10px 0 14px;font-size:16px}
+.setup ol{padding-left:20px;color:var(--mute)}.setup a{color:var(--acc2)}
+footer{max-width:1240px;margin:auto;padding:0 max(4vw,14px) 30px;color:var(--mute);font-size:12px}
+footer a{color:var(--mute)}
+/* 手機 App 外觀：安全區域、底部分頁列 */
+header{padding-top:max(12px,env(safe-area-inset-top))}
+html,body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
+.wk{font-size:12px;color:var(--mute);margin-left:4px}
+.tag{position:absolute;top:8px;right:8px;font-size:11px;padding:2px 7px;border-radius:8px;background:var(--acc);color:#fff;font-weight:700}
+@media(max-width:700px){
+  .logo{font-size:19px}#setBtn{padding:0 12px}
+  form.s{order:3;flex-basis:100%}
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;margin:0;z-index:6;justify-content:space-around;gap:0;background:rgba(14,16,21,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  nav.tabs button{flex:1;height:48px;border-radius:12px;font-size:13px;padding:0 4px}
+  nav.tabs button[aria-selected=true]{background:#2a1618;color:var(--ink)}
+  main{padding-bottom:110px}footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+  .bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1 * max(4vw,14px));padding-inline:max(4vw,14px)}
+  .bar::-webkit-scrollbar{display:none}.chip,.seg{flex:none}
+}
+.install{display:none;margin:0 0 16px;padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-size:14px;align-items:center;gap:10px;flex-wrap:wrap}
+.install.on{display:flex}.install p{margin:0;flex:1 1 200px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo">追劇<b>雷達</b></div>
+    <form class="s" id="sf"><input id="q" type="search" placeholder="輸入片名，查它在哪個平台可以看…" aria-label="搜尋片名"><button class="btn pri">搜尋</button></form>
+    <button class="btn" id="setBtn" title="設定 API 金鑰與地區">設定</button>
+  </div>
+</header>
+<nav class="tabs" role="tablist">
+    <button data-t="charts" aria-selected="true">官方榜</button>
+    <button data-t="top" aria-selected="false">熱度榜</button>
+    <button data-t="new" aria-selected="false">新上架</button>
+    <button data-t="genre" aria-selected="false">類型</button>
+    <button data-t="search" aria-selected="false">搜尋</button>
+  </nav>
+<div style="max-width:1240px;margin:auto;padding:14px max(4vw,14px) 0"><div class="install" id="inst"><p id="instTxt"></p><button class="btn pri" id="instBtn" hidden>安裝</button><button class="btn" id="instX">稍後</button></div></div>
+<main id="main"></main>
+<footer>資料來源：<a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>（串流平台資訊由 JustWatch 提供）。本產品使用 TMDB API，但未經 TMDB 認可或背書。</footer>
+
+<dialog id="dlg"><div style="position:relative"><button class="x" id="dx" aria-label="關閉">×</button><div id="dbody"></div></div></dialog>
+
+<script>
+{
+const API='https://api.themoviedb.org/3', IMG='https://image.tmdb.org/t/p/';
+// 想顯示的平台（依名稱比對 TMDB 回傳的平台清單）
+const WANT=[
+  ['Netflix',/^netflix$/i],['Disney+',/^disney\s*plus$|^disney\+$/i],['YouTube',/^youtube( premium)?$/i],
+  ['愛奇藝',/iqiyi/i],['Prime Video',/^amazon prime video$/i],['Apple TV+',/^apple tv\+?$|^apple tv plus$/i],
+  ['Max',/^max$|hbo/i],['CATCHPLAY+',/catchplay/i],['friDay影音',/friday/i],['KKTV',/kktv/i],
+  ['LINE TV',/line tv/i],['myVideo',/myvideo/i],['Hami Video',/hami/i],['Viu',/^viu$/i],['WeTV',/wetv/i]
+];
+const S={key:'',region:'TW',providers:[],gm:[],gt:[],tab:'charts',charts:null,ch:{pid:'netflix',b:0},match:{},
+  top:{p:'all',type:'movie'},nw:{p:[],type:'movie',span:'month',page:1},gen:{type:'movie',g:null,p:[],page:1},q:''};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+try{S.key=localStorage.getItem('tmdbKey')||'';S.region=localStorage.getItem('tmdbRegion')||'TW'}catch(e){}
+
+async function api(path,params={}){
+  const u=new URL(API+path), h={accept:'application/json'};
+  params.language=params.language||'zh-TW';
+  for(const[k,v]of Object.entries(params)) if(v!==undefined&&v!=='') u.searchParams.set(k,v);
+  if(S.key.startsWith('eyJ')) h.Authorization='Bearer '+S.key; else u.searchParams.set('api_key',S.key);
+  const r=await fetch(u,{headers:h});
+  if(r.status===401) throw new Error('API 金鑰無效，請到「設定」重新輸入。');
+  if(!r.ok) throw new Error('TMDB 回應錯誤 '+r.status);
+  return r.json();
+}
+const title=m=>m.title||m.name||m.original_title||m.original_name||'';
+const year=m=>(m.release_date||m.first_air_date||'').slice(0,4);
+const kind=m=>m.media_type||(m.title!==undefined?'movie':'tv');
+const poster=(m,w='w342')=>m.poster_path?`style="background-image:url('${IMG+w+esc(m.poster_path)}')"`:'';
+function card(m,i){
+  return `<button class="card" data-id="${esc(m.id)}" data-k="${esc(kind(m))}">
+    <div class="poster" ${poster(m)}>${m.poster_path?'':'無海報'}</div>
+    ${i!=null?`<div class="num">${i+1}</div>`:''}
+    <h3>${esc(title(m))}</h3><div class="meta">${esc(year(m))}${m.vote_average?` · ★ ${m.vote_average.toFixed(1)}`:''}</div></button>`;
+}
+const loading=()=>{main.insertAdjacentHTML('beforeend','<div class="empty" id="ld">載入中…</div>')};
+const fail=e=>{const l=$('#ld');const h=`<div class="err">${esc(e.message||e)}</div>`;l?l.outerHTML=h:main.insertAdjacentHTML('beforeend',h)};
+function provChips(sel,multi,withAll){
+  let h=withAll?`<button class="chip txt" data-p="all" aria-pressed="${sel==='all'}">全平台</button>`:'';
+  h+=S.providers.map(p=>{const on=multi?sel.includes(p.provider_id):sel===p.provider_id;
+    return `<button class="chip" data-p="${p.provider_id}" aria-pressed="${on}"><img alt="" src="${IMG}w92${esc(p.logo_path)}">${esc(p.label)}</button>`}).join('');
+  return `<div class="bar" id="pbar">${h}</div>`;
+}
+const seg=(id,opts,val)=>`<div class="seg" id="${id}">${opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${v===val}">${l}</button>`).join('')}</div>`;
+
+async function boot(){
+  if(!S.key){showSetup();return}
+  main.innerHTML='<div class="empty">連線 TMDB 中…</div>';
+  try{
+    const[pm,pt,gm,gt]=await Promise.all([
+      api('/watch/providers/movie',{watch_region:S.region}),api('/watch/providers/tv',{watch_region:S.region}),
+      api('/genre/movie/list'),api('/genre/tv/list')]);
+    const all=new Map();[...pm.results,...pt.results].forEach(p=>all.set(p.provider_id,p));
+    const list=[];
+    for(const[label,re]of WANT){const hit=[...all.values()].filter(p=>re.test(p.provider_name));
+      hit.sort((a,b)=>(a.display_priority??99)-(b.display_priority??99));
+      if(hit[0]&&!list.some(x=>x.provider_id===hit[0].provider_id)) list.push({...hit[0],label});}
+    S.providers=list;S.gm=gm.genres;S.gt=gt.genres;
+    if(!S.nw.p.length) S.nw.p=list.slice(0,4).map(p=>p.provider_id);
+    show(S.tab);
+  }catch(e){main.innerHTML='';fail(e)}
+}
+
+function show(t){
+  S.tab=t;document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));
+  ({charts:renderCharts,top:renderTop,new:renderNew,genre:renderGenre,search:renderSearch})[t]();
+}
+
+// ---- 官方榜（各平台公開榜單，每天由自動程式收集） ----
+async function loadCharts(){
+  if(S.charts) return S.charts;
+  const r=await fetch('data/charts.json',{cache:'no-cache'});
+  if(!r.ok) throw new Error('找不到榜單資料檔 data/charts.json');
+  return S.charts=await r.json();
+}
+// 片名整理：去掉括號、版本、季數字樣，提高 TMDB 比對成功率
+const variants=t=>{
+  const a=String(t||'').replace(/[（(【\[][^）)】\]]*[）)】\]]/g,' ').replace(/\s+/g,' ').trim();
+  const b=a.replace(/\s*(第[一二三四五六七八九十\d]+季|第[一二三四五六七八九十\d]+部|S\d+|Season\s*\d+|劇場版|電影版)\s*$/i,'').replace(/[：:]\s*$/,'').trim();
+  const c=b.replace(/\s*[\d２-９]+$/,'').trim();
+  return [...new Set([a,b,c].filter(Boolean))];
+};
+async function matchTitle(t,kind){
+  const k=kind+':'+t; if(k in S.match) return S.match[k];
+  for(const q of variants(t)){
+    try{
+      const d=await api(kind==='movie'||kind==='tv'?'/search/'+kind:'/search/multi',{query:q});
+      const hit=d.results.find(m=>kind==='movie'||kind==='tv'||m.media_type==='movie'||m.media_type==='tv');
+      if(hit) return S.match[k]={...hit,media_type:hit.media_type||kind};
+    }catch(e){break}
+  }
+  return S.match[k]=null;
+}
+async function renderCharts(){
+  main.innerHTML='<h1>各平台官方榜單</h1>';loading();
+  let c;try{c=await loadCharts()}catch(e){fail(e);return}
+  const ps=c.platforms.filter(p=>p.boards?.length);
+  if(!ps.length){$('#ld').outerHTML='<div class="empty">還沒有榜單資料。部署到 GitHub 後，到 Actions 執行一次「更新各平台榜單」就會出現。</div>';return}
+  if(!ps.some(p=>p.id===S.ch.pid)){S.ch.pid=ps[0].id;S.ch.b=0}
+  const p=ps.find(x=>x.id===S.ch.pid), b=p.boards[Math.min(S.ch.b,p.boards.length-1)];
+  main.innerHTML=`<h1>${esc(p.name)} ${esc(b.name)}</h1>
+  <p class="sub">統計：${esc(p.period||'')} · 更新於 ${esc(p.fetched||c.updated||'')} · <a href="${esc(p.source)}" target="_blank" rel="noopener" style="color:var(--acc2)">資料來源</a></p>
+  <div class="bar" id="cpbar">${ps.map(x=>`<button class="chip txt" data-c="${esc(x.id)}" aria-pressed="${x.id===p.id}">${esc(x.name)}${x.status==='stale'?' ⚠':''}</button>`).join('')}</div>
+  <div class="bar" id="cbbar">${p.boards.map((x,i)=>`<button class="chip txt" data-b="${i}" aria-pressed="${x===b}">${esc(x.name)}</button>`).join('')}</div>
+  ${p.status==='stale'?`<p class="note">今天沒有成功更新這個平台（${esc(p.error||'')}），目前顯示的是上次的榜單。</p>`:''}`;
+  $('#cpbar').onclick=e=>{const t=e.target.closest('[data-c]');if(t){S.ch={pid:t.dataset.c,b:0};renderCharts()}};
+  $('#cbbar').onclick=e=>{const t=e.target.closest('[data-b]');if(t){S.ch.b=+t.dataset.b;renderCharts()}};
+  loading();
+  const want=b, ms=await Promise.all(b.items.map(x=>matchTitle(x.title,x.kind||b.kind)));
+  if(want!==(S.charts.platforms.find(x=>x.id===S.ch.pid)?.boards[S.ch.b])) return; // 使用者已切換到別的榜
+  $('#ld').outerHTML=`<div class="rank">${b.items.map((x,i)=>{
+    const m=ms[i], nm=x.title;
+    const sub=m&&title(m)!==nm?title(m):'';
+    const extra=x.season?x.season.replace(/^.*?:\s*/,''):'';
+    const inner=`<div class="poster" ${m?poster(m):''}>${m?.poster_path?'':esc(nm)}</div><div class="num">${x.rank}</div>
+      ${x.weeks===1?'<span class="tag">新進榜</span>':''}<h3>${esc(nm)}</h3>
+      <div class="meta">${esc(extra||sub)}${x.weeks?`<span class="wk">上榜第 ${x.weeks} 週</span>`:''}</div>`;
+    return m?`<button class="card" data-id="${esc(m.id)}" data-k="${esc(m.media_type)}">${inner}</button>`
+      :`<a class="card" href="${esc(x.url||p.source)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${inner}</a>`}).join('')}</div>
+    <p class="note" style="margin-top:20px">海報與「在哪裡看」資訊由 TMDB 依片名自動比對，少數作品可能對錯或找不到；名次以 ${esc(p.name)} 網站公布為準。</p>`;
+}
+
+// ---- 熱度榜（TMDB） ----
+async function renderTop(){
+  const{p,type}=S.top, pr=S.providers.find(x=>x.provider_id===p);
+  main.innerHTML=`<h1>${pr?esc(pr.label)+' ':''}今日熱度 Top 10</h1>
+  <p class="sub">${ymd(new Date())} · 地區 ${esc(S.region)}</p>
+  ${provChips(p,false,true)}<div class="bar">${seg('tseg',[['movie','電影'],['tv','影集']],type)}</div>
+  <p class="note">${p==='all'?'「全平台」為 TMDB 每日趨勢榜。':'依 TMDB 每日熱度排序、且目前在該平台可看的作品，不是平台官方排名。官方排名請看「官方榜」分頁。'}</p>`;
+  bindChips(v=>{S.top.p=v==='all'?'all':+v;renderTop()});
+  bindSeg('tseg',v=>{S.top.type=v;renderTop()});
+  loading();
+  try{
+    const d=p==='all'?await api(`/trending/${type}/day`)
+      :await api(`/discover/${type}`,{watch_region:S.region,with_watch_providers:p,sort_by:'popularity.desc',with_watch_monetization_types:'flatrate|free|ads|rent|buy'});
+    const r=d.results.slice(0,10);
+    $('#ld').outerHTML=r.length?`<div class="rank">${r.map((m,i)=>card({...m,media_type:type},i)).join('')}</div>`:'<div class="empty">此平台目前沒有資料</div>';
+  }catch(e){fail(e)}
+}
+
+// ---- 新上架 ----
+async function renderNew(append){
+  const N=S.nw, now=new Date(), today=ymd(now), first=ymd(new Date(now.getFullYear(),now.getMonth(),1));
+  const from=N.span==='day'?today:first;
+  if(!append){
+  main.innerHTML=`<h1>${N.span==='day'?'今日':'本月'}新上架</h1>
+  <p class="sub">${from===today?today:from+' ～ '+today} · 可多選平台</p>
+  ${provChips(N.p,true)}<div class="bar">${seg('nseg',[['movie','電影'],['tv','影集']],N.type)} ${seg('sseg',[['day','本日'],['month','本月']],N.span)}</div>
+  <p class="note">${N.type==='movie'?'電影以「數位發行日」落在期間內、且目前在所選平台可看為準。':'影集以「首播日」落在期間內、且在所選平台可看為準。'} TMDB 不記錄各平台實際上架日，結果為近似值。</p><div class="grid" id="ng"></div>`;
+  bindChips(v=>{v=+v;N.p=N.p.includes(v)?N.p.filter(x=>x!==v):[...N.p,v];N.page=1;renderNew()});
+  bindSeg('nseg',v=>{N.type=v;N.page=1;renderNew()});bindSeg('sseg',v=>{N.span=v;N.page=1;renderNew()});
+  }
+  if(!N.p.length){$('#ng').innerHTML='<div class="empty">請至少選擇一個平台</div>';return}
+  loading();
+  const q={watch_region:S.region,with_watch_providers:N.p.join('|'),sort_by:'popularity.desc',page:N.page};
+  if(N.type==='movie') Object.assign(q,{'release_date.gte':from,'release_date.lte':today,with_release_type:'4|6'});
+  else Object.assign(q,{'first_air_date.gte':from,'first_air_date.lte':today});
+  try{const d=await api('/discover/'+N.type,q);$('#ld').remove();
+    $('#ng').insertAdjacentHTML('beforeend',d.results.map(m=>card({...m,media_type:N.type})).join('')||'<div class="empty">這段期間沒有找到新作品</div>');
+    $('.more')?.remove();
+    if(d.page<d.total_pages) main.insertAdjacentHTML('beforeend','<button class="btn more" id="nm">載入更多</button>'),$('#nm').onclick=()=>{N.page++;renderNew(true)};
+  }catch(e){fail(e)}
+}
+
+// ---- 類型分類 ----
+async function renderGenre(append){
+  const G=S.gen, gs=G.type==='movie'?S.gm:S.gt;
+  if(!gs.some(g=>g.id===G.g)) G.g=gs[0]?.id;
+  if(!append){
+  main.innerHTML=`<h1>類型分類</h1><p class="sub">選類型，也可再篩選平台（不選＝全部平台）</p>
+  <div class="bar">${seg('gseg',[['movie','電影'],['tv','影集']],G.type)}</div>
+  <div class="bar" id="gbar">${gs.map(g=>`<button class="chip txt" data-g="${g.id}" aria-pressed="${g.id===G.g}">${esc(g.name)}</button>`).join('')}</div>
+  ${provChips(G.p,true)}<div class="grid" id="gg"></div>`;
+  bindSeg('gseg',v=>{G.type=v;G.page=1;renderGenre()});
+  $('#gbar').onclick=e=>{const b=e.target.closest('[data-g]');if(b){G.g=+b.dataset.g;G.page=1;renderGenre()}};
+  bindChips(v=>{v=+v;G.p=G.p.includes(v)?G.p.filter(x=>x!==v):[...G.p,v];G.page=1;renderGenre()});
+  }
+  loading();
+  const q={with_genres:G.g,sort_by:'popularity.desc',page:G.page,watch_region:S.region,
+    with_watch_providers:(G.p.length?G.p:S.providers.map(p=>p.provider_id)).join('|')};
+  try{const d=await api('/discover/'+G.type,q);$('#ld').remove();
+    $('#gg').insertAdjacentHTML('beforeend',d.results.map(m=>card({...m,media_type:G.type})).join('')||'<div class="empty">沒有符合的作品</div>');
+    $('.more')?.remove();
+    if(d.page<d.total_pages) main.insertAdjacentHTML('beforeend','<button class="btn more" id="gm">載入更多</button>'),$('#gm').onclick=()=>{G.page++;renderGenre(true)};
+  }catch(e){fail(e)}
+}
+
+// ---- 搜尋：在哪裡看 ----
+const provs=async(k,id)=>(await api(`/${k}/${id}/watch/providers`,{language:''})).results?.[S.region]||null;
+function provHTML(w){
+  if(!w) return '<div class="meta" style="margin-top:8px">目前在此地區沒有串流平台資訊</div>';
+  const grp=[['flatrate','訂閱','sub'],['free','免費','free'],['ads','免費含廣告','free'],['rent','租借',''],['buy','購買','']];
+  const h=grp.filter(([k])=>w[k]?.length).map(([k,l,c])=>`<div class="pg"><span class="${c}">${l}</span>${w[k].map(p=>`<img src="${IMG}w92${esc(p.logo_path)}" alt="${esc(p.provider_name)}" title="${esc(p.provider_name)}">`).join('')}</div>`).join('');
+  const names=[...new Set(['flatrate','free','ads','rent','buy'].flatMap(k=>(w[k]||[]).map(p=>p.provider_name)))];
+  return `<div class="prov">${h}</div><div class="meta" style="margin-top:6px">${esc(names.join('、'))}${w.link?` · <a href="${esc(w.link)}" target="_blank" rel="noopener" style="color:var(--acc2)">前往觀看頁</a>`:''}</div>`;
+}
+async function renderSearch(){
+  if(!S.q){main.innerHTML='<h1>搜尋片名</h1><p class="sub">在上方輸入電影或影集名稱（中文、英文皆可），就會列出它在哪些串流平台可以看。</p>';return}
+  main.innerHTML=`<h1>「${esc(S.q)}」在哪裡看？</h1><p class="sub">地區 ${esc(S.region)} · 綠色＝免費、紅色＝訂閱制平台</p><div id="sr"></div>`;
+  loading();
+  try{
+    const d=await api('/search/multi',{query:S.q,include_adult:'false'});
+    const r=d.results.filter(m=>m.media_type==='movie'||m.media_type==='tv').slice(0,10);
+    $('#ld').remove();
+    if(!r.length){$('#sr').innerHTML='<div class="empty">找不到相符的作品，試試其他譯名或英文原名</div>';return}
+    $('#sr').innerHTML=r.map(m=>`<div class="res"><button class="card" data-id="${m.id}" data-k="${m.media_type}"><div class="poster" ${poster(m,'w185')}></div></button>
+      <div><h3>${esc(title(m))}</h3><div class="meta">${m.media_type==='movie'?'電影':'影集'} · ${esc(year(m))}${m.original_title||m.original_name?' · '+esc(m.original_title||m.original_name):''}</div>
+      <p class="ov">${esc(m.overview)}</p><div id="w${m.media_type}${m.id}" class="meta" style="margin-top:8px">查詢平台中…</div></div></div>`).join('');
+    await Promise.all(r.map(async m=>{const el=$(`#w${m.media_type}${m.id}`);
+      try{el.outerHTML=provHTML(await provs(m.media_type,m.id))}catch(e){el.textContent='平台資訊載入失敗'}}));
+  }catch(e){fail(e)}
+}
+
+// ---- 詳細資訊視窗 ----
+async function openDetail(k,id){
+  const dlg=$('#dlg');$('#dbody').innerHTML='<div class="empty">載入中…</div>';dlg.showModal();
+  try{const[m,w]=await Promise.all([api(`/${k}/${id}`),provs(k,id)]);
+    $('#dbody').innerHTML=`<div class="dl"><div class="poster" ${poster(m)}></div><div>
+      <h2 style="margin:0 40px 4px 0;font-size:26px;line-height:1.2">${esc(title(m))}</h2>
+      <div class="meta">${k==='movie'?'電影':'影集'} · ${esc(year(m))} · ${esc((m.genres||[]).map(g=>g.name).join('、'))}${m.vote_average?` · ★ ${m.vote_average.toFixed(1)}`:''}</div>
+      <p style="font-size:15px">${esc(m.overview||'暫無中文簡介')}</p><h3 style="margin:16px 0 0;font-size:16px">在哪裡看</h3>${provHTML(w)}</div></div>`;
+  }catch(e){$('#dbody').innerHTML=`<div class="err">${esc(e.message)}</div>`}
+}
+
+// ---- 設定 ----
+function showSetup(){
+  main.innerHTML=`<div class="setup"><h1>開始使用</h1><p class="sub">追劇雷達使用免費的 TMDB 資料庫取得即時資料，需要一組 API 金鑰（只存在你的瀏覽器）。</p>
+  <ol><li>到 <a href="https://www.themoviedb.org/signup" target="_blank" rel="noopener">themoviedb.org</a> 免費註冊</li>
+  <li>進入 <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">設定 → API</a> 申請（個人用途）</li>
+  <li>複製「API 金鑰」或「API 讀取存取權杖」貼到下方</li></ol>
+  <form id="kf"><label>TMDB API 金鑰<input id="ki" value="${esc(S.key)}" autocomplete="off" placeholder="貼上 API Key 或 Read Access Token"></label>
+  <label>地區<input id="ri" value="${esc(S.region)}" maxlength="2" placeholder="TW"></label>
+  <button class="btn pri">儲存並開始</button></form></div>`;
+  $('#kf').onsubmit=e=>{e.preventDefault();S.key=$('#ki').value.trim();S.region=($('#ri').value.trim()||'TW').toUpperCase();
+    try{localStorage.setItem('tmdbKey',S.key);localStorage.setItem('tmdbRegion',S.region)}catch(_){}
+    S.nw.p=[];S.gen.p=[];S.top.p='all';S.match={};boot()};
+}
+
+function bindChips(fn){$('#pbar').onclick=e=>{const b=e.target.closest('[data-p]');if(b)fn(b.dataset.p)}}
+function bindSeg(id,fn){$('#'+id).onclick=e=>{const b=e.target.closest('[data-v]');if(b)fn(b.dataset.v)}}
+
+document.querySelector('nav.tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b&&S.key&&S.providers.length)show(b.dataset.t)};
+$('#sf').onsubmit=e=>{e.preventDefault();S.q=$('#q').value.trim();if(S.key&&S.providers.length)show('search');else boot()};
+$('#setBtn').onclick=showSetup;
+main.onclick=e=>{const c=e.target.closest('.card[data-id]');if(c)openDetail(c.dataset.k,c.dataset.id)};
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target.id==='dlg')$('#dlg').close()};
+
+// ---- 手機 App：離線快取與「加到主畫面」提示 ----
+if('serviceWorker' in navigator&&location.protocol==='https:') navigator.serviceWorker.register('sw.js').catch(()=>{});
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+let dismissed=false;try{dismissed=localStorage.getItem('instX')==='1'}catch(e){}
+const inst=$('#inst');
+$('#instX').onclick=()=>{inst.classList.remove('on');try{localStorage.setItem('instX','1')}catch(e){}};
+if(!standalone&&!dismissed){
+  let deferred=null;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;
+    $('#instTxt').textContent='把追劇雷達安裝到手機主畫面，像 App 一樣開啟。';$('#instBtn').hidden=false;inst.classList.add('on')});
+  $('#instBtn').onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;inst.classList.remove('on')};
+  if(/iphone|ipad|ipod/i.test(navigator.userAgent)){
+    $('#instTxt').textContent='安裝到 iPhone：用 Safari 點下方「分享」按鈕，選「加入主畫面」。';inst.classList.add('on')}
+}
+boot();
+}
+</script>
+</body>
+</html>
