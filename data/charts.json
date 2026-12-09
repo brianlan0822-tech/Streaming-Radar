@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:16",
+ "updated": "2026-12-09 22:37",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -142,7 +142,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:16"
+   "fetched": "2026-12-09 22:37"
   },
   {
    "id": "myvideo",
@@ -432,7 +432,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:16"
+   "fetched": "2026-12-09 22:37"
   },
   {
    "id": "friday",
@@ -1210,13 +1210,13 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-09 22:16"
+   "fetched": "2026-12-09 22:37"
   },
   {
    "id": "hami",
    "name": "hami",
-   "status": "error",
-   "error": "頁面上找不到榜單內容，網站可能改版了",
+   "status": "stale",
+   "error": "頁面上找不到榜單內容。\n    一般讀取：狀態 200，最終網址 https://hamivideo.hinet.net/index.do；頁面標題「中華電信 Hami Video | 懂你想看的OTT線上影視平台」，275007 字元，作品連結 110 個，找到的榜名：本週人氣榜、本月最熱門、戲劇人氣榜、動漫人氣榜、單次付費電影排行榜\n    瀏覽器：狀態 200，最終網址 https://ha",
    "boards": []
   }
  ]
