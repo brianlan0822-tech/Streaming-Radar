@@ -25,33 +25,63 @@ SAMPLE_DIR = os.environ.get("SAMPLE_DIR")
 
 # ---------- 讀取網頁 ----------
 
+LAST = {}  # 最近一次讀取的資訊，失敗時印出來方便診斷
+
+
 def fetch(url, sample_name, binary=False):
     if SAMPLE_DIR:
         with open(os.path.join(SAMPLE_DIR, sample_name), "rb") as f:
             raw = f.read()
+        LAST.update(url=url, final=url, status="sample", size=len(raw))
     else:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-TW,zh;q=0.9"})
         with urllib.request.urlopen(req, timeout=60) as r:
             raw = r.read()
+            LAST.update(url=url, final=r.geturl(), status=r.status, size=len(raw))
     return raw if binary else raw.decode("utf-8", "replace")
 
 
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 StreamingRadarBot/1.0")
+
+
 def fetch_rendered(url):
-    """靜態 HTML 找不到榜單時，改用無頭瀏覽器載入（需要 playwright）。"""
+    """靜態 HTML 找不到榜單時，改用無頭瀏覽器載入（需要 playwright）。回傳 (html, 說明)。"""
     if SAMPLE_DIR:
-        return None
+        return None, "測試模式不使用瀏覽器"
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
-        return None
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page(user_agent=UA, locale="zh-TW")
-        pg.goto(url, wait_until="networkidle", timeout=60000)
-        pg.wait_for_timeout(1500)
-        html = pg.content()
-        b.close()
-        return html
+        return None, "沒有安裝 playwright"
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            pg = b.new_page(user_agent=BROWSER_UA, locale="zh-TW", timezone_id="Asia/Taipei",
+                            viewport={"width": 1366, "height": 900})
+            resp = pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+            # 慢慢往下捲，觸發延遲載入的區塊
+            for _ in range(12):
+                pg.mouse.wheel(0, 1200)
+                pg.wait_for_timeout(600)
+            try:
+                pg.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:
+                pass
+            html = pg.content()
+            info = f"瀏覽器：狀態 {resp.status if resp else '?'}，最終網址 {pg.url}，{len(html)} 字元"
+            b.close()
+            return html, info
+    except Exception as e:
+        return None, f"瀏覽器載入失敗：{e}"
+
+
+def diagnose(html, item_re, headings):
+    soup = BeautifulSoup(html or "", "html.parser")
+    title = soup.title.get_text(strip=True)[:60] if soup.title else "（無標題）"
+    links = sum(1 for a in soup.find_all("a", href=True) if item_re.search(a["href"]) or item_re.search("https://x/" + a["href"].lstrip("/")))
+    text = norm(soup.get_text())
+    found = [h for h in headings if norm(h) in text]
+    return f"頁面標題「{title}」，{len(html or '')} 字元，作品連結 {links} 個，找到的榜名：{'、'.join(found) or '無'}"
 
 
 # ---------- 通用解析：依標題分段，收集標題後面的作品連結 ----------
@@ -128,15 +158,23 @@ def parse_boards(html, base, headings, item_re, limit, key_of=None):
     return out
 
 
-def with_fallback(url, sample, parser):
-    boards = parser(fetch(url, sample))
-    if sum(len(b["items"]) for b in boards) < 5:
-        html = fetch_rendered(url)
-        if html:
-            boards = parser(html)
-    if sum(len(b["items"]) for b in boards) < 5:
-        raise RuntimeError("頁面上找不到榜單內容，網站可能改版了")
-    return boards
+def with_fallback(url, sample, heads, item_re, limit, key_of):
+    parse = lambda h: parse_boards(h, url, heads, item_re, limit, key_of=key_of)
+    count = lambda bs: sum(len(b["items"]) for b in bs)
+    html = fetch(url, sample)
+    boards = parse(html)
+    if count(boards) >= 5:
+        return boards
+    notes = [f"一般讀取：狀態 {LAST.get('status')}，最終網址 {LAST.get('final')}；" + diagnose(html, item_re, heads)]
+    html2, info = fetch_rendered(url)
+    notes.append(info)
+    if html2:
+        boards = parse(html2)
+        if count(boards) >= 5:
+            print(f"  （{url} 改用瀏覽器載入才找到榜單）")
+            return boards
+        notes.append("瀏覽器頁面：" + diagnose(html2, item_re, heads))
+    raise RuntimeError("頁面上找不到榜單內容。\n    " + "\n    ".join(notes))
 
 
 # ---------- 各平台 ----------
@@ -145,9 +183,8 @@ def myvideo():
     url = "https://www.myvideo.net.tw/rank/"
     heads = ["本日電影榜", "本日戲劇榜", "本日動漫榜", "本日兒童榜", "本日節目榜"]
     kinds = {"本日電影榜": "movie"}
-    boards = with_fallback(url, "myvideo.html", lambda h: parse_boards(
-        h, url, heads, re.compile(r"myvideo\.net\.tw/details/\d+/\d+"), 10,
-        key_of=lambda u: re.search(r"/details/\d+/(\d+)", u).group(1)))
+    boards = with_fallback(url, "myvideo.html", heads, re.compile(r"myvideo\.net\.tw/details/\d+/\d+"), 10,
+                           key_of=lambda u: re.search(r"/details/\d+/(\d+)", u).group(1))
     for b in boards:
         b["kind"] = kinds.get(b["name"], "tv")
         b["name"] = b["name"].replace("本日", "")
@@ -158,9 +195,9 @@ def friday():
     url = "https://video.friday.tw/ranking"
     heads = ["最多人觀看", "電影熱播排行", "大勢韓劇排行", "跟播日劇排行", "暢看新番排行",
              "影癡愛看經典電影", "動畫長篇一次追", "大螢熱播動作爽片"]
-    boards = with_fallback(url, "friday.html", lambda h: parse_boards(
-        h, url, heads, re.compile(r"video\.friday\.tw/(movie|drama|anime|show|kid|variety)/detail/\d+"), 15,
-        key_of=lambda u: re.search(r"/(\w+)/detail/(\d+)", u).group(0)))
+    boards = with_fallback(url, "friday.html", heads,
+                           re.compile(r"video\.friday\.tw/(movie|drama|anime|show|kid|variety)/detail/\d+"), 15,
+                           key_of=lambda u: re.search(r"/(\w+)/detail/(\d+)", u).group(0))
     for b in boards:
         for i in b["items"]:
             i["kind"] = "movie" if "/movie/" in i["url"] else "tv"
@@ -173,9 +210,8 @@ def hami():
     url = "https://hamivideo.hinet.net/"
     heads = ["本週人氣榜", "本月最熱門", "戲劇人氣榜", "動漫人氣榜", "單次付費電影排行榜"]
     kinds = {"戲劇人氣榜": "tv", "動漫人氣榜": "tv", "單次付費電影排行榜": "movie"}
-    boards = with_fallback(url, "hami.html", lambda h: parse_boards(
-        h, url, heads, re.compile(r"hamivideo\.hinet\.net/(hamivideo/)?product/\d+\.do"), 10,
-        key_of=lambda u: re.search(r"product/(\d+)\.do", u).group(1)))
+    boards = with_fallback(url, "hami.html", heads, re.compile(r"(hamivideo\.hinet\.net/)?(hamivideo/)?product/\d+\.do"), 10,
+                           key_of=lambda u: re.search(r"product/(\d+)\.do", u).group(1))
     for b in boards:
         b["kind"] = kinds.get(b["name"], "mixed")
     return {"id": "hami", "name": "Hami Video", "period": "依各榜標示", "source": url, "boards": boards}
@@ -237,7 +273,7 @@ def main():
         except Exception as e:
             pid = fn.__name__
             failed.append(pid)
-            print(f"✗ {pid}: {e}", file=sys.stderr)
+            print(f"✗ {pid}: {e}")
             p = old.get(pid)
             if p:
                 p["status"] = "stale"
