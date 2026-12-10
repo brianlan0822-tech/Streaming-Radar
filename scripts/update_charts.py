@@ -458,6 +458,11 @@ def main():
     with open(os.path.join(DATA, "history", now.strftime("%Y-%m-%d") + ".json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
     print(f"已寫入 {path}")
+    try:
+        import build_combined
+        build_combined.build(now.strftime("%Y-%m-%d"))
+    except Exception as e:  # 綜合榜失敗不影響各平台榜單
+        print(f"✗ 綜合榜計算失敗：{e}")
     if len(failed) == len(jobs):
         sys.exit(1)  # 全部失敗才讓 Actions 顯示紅燈
 
