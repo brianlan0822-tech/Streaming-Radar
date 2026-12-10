@@ -4,7 +4,7 @@
   - myVideo      https://www.myvideo.net.tw/rank/      本日電影／戲劇／動漫／兒童／節目榜
   - friDay影音   https://video.friday.tw/ranking       8 個熱播排行
   - Hami Video   https://hamivideo.hinet.net/          首頁上的人氣榜
-  - Netflix      官方每週 Top 10（各國 TSV 檔），只取台灣
+  - Netflix      官方每週 Top 10（各國 TSV 檔），取台灣、美國、日本、韓國
 
 原則：每個網頁一天只讀一次、只讀 robots.txt 沒有禁止的頁面、在 App 裡標明來源並附連結。
 某個平台失敗時，保留上一次成功的資料並標記為「未更新」，不影響其他平台。
@@ -296,18 +296,31 @@ NETFLIX_TSV = ["https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv
                "https://top10.netflix.com/data/all-weeks-countries.tsv"]
 
 
-def netflix(cc="TW"):
-    text, last = None, None
-    for u in NETFLIX_TSV:
-        try:
-            text = fetch(u, "netflix.tsv").lstrip("﻿")
-            break
-        except Exception as e:
-            last = e
-    if text is None:
-        raise RuntimeError(f"下載 Netflix 資料失敗：{last}")
-    rows = [r for r in csv.DictReader(io.StringIO(text), delimiter="\t")
-            if (r.get("country_iso2") or "").upper() == cc]
+# 要收集的 Netflix 國家：(國碼, 顯示名稱, Netflix 網址代稱)
+NETFLIX_COUNTRIES = [("TW", "台灣", "taiwan"), ("US", "美國", "united-states"),
+                     ("JP", "日本", "japan"), ("KR", "韓國", "south-korea")]
+_NETFLIX_ROWS = None
+
+
+def netflix_rows():
+    """各國資料在同一個 TSV 檔裡，只下載一次。"""
+    global _NETFLIX_ROWS
+    if _NETFLIX_ROWS is None:
+        text, last = None, None
+        for u in NETFLIX_TSV:
+            try:
+                text = fetch(u, "netflix.tsv").lstrip("\ufeff")
+                break
+            except Exception as e:
+                last = e
+        if text is None:
+            raise RuntimeError(f"下載 Netflix 資料失敗：{last}")
+        _NETFLIX_ROWS = list(csv.DictReader(io.StringIO(text), delimiter="\t"))
+    return _NETFLIX_ROWS
+
+
+def netflix(cc, label, slug):
+    rows = [r for r in netflix_rows() if (r.get("country_iso2") or "").upper() == cc]
     if not rows:
         raise RuntimeError(f"Netflix 資料裡沒有 {cc}")
     week = max(r["week"] for r in rows)
@@ -324,8 +337,8 @@ def netflix(cc="TW"):
                         "weeks": int(r.get("cumulative_weeks_in_top_10") or 0)})
         return {"name": name, "kind": kind, "items": out}
 
-    return {"id": "netflix", "name": "Netflix", "period": f"{start} ～ {week}（每週二公布）",
-            "source": f"https://www.netflix.com/tudum/top10/{'taiwan' if cc == 'TW' else ''}",
+    return {"id": f"netflix-{cc.lower()}", "name": f"Netflix {label}", "period": f"{start} ～ {week}（每週二公布）",
+            "source": f"https://www.netflix.com/tudum/top10/{slug}",
             "boards": [board("film", "電影", "movie"), board("tv", "影集", "tv")]}
 
 
@@ -340,13 +353,14 @@ def main():
     except Exception:
         old = {}
     platforms, failed = [], []
-    for fn in (netflix, myvideo, friday, hami):
+    jobs = [(f"netflix-{cc.lower()}", (lambda a=(cc, label, slug): netflix(*a))) for cc, label, slug in NETFLIX_COUNTRIES]
+    jobs += [("myvideo", myvideo), ("friday", friday), ("hami", hami)]
+    for pid, fn in jobs:
         try:
             p = fn()
             p.update(status="ok", fetched=now.strftime("%Y-%m-%d %H:%M"))
             print(f"✓ {p['name']}: " + "、".join(f"{b['name']} {len(b['items'])}" for b in p["boards"]))
         except Exception as e:
-            pid = fn.__name__
             failed.append(pid)
             print(f"✗ {pid}: {e}")
             p = old.get(pid)
@@ -356,7 +370,7 @@ def main():
             else:
                 p = {"id": pid, "name": pid, "status": "error", "error": str(e)[:200], "boards": []}
         platforms.append(p)
-        if not SAMPLE_DIR:
+        if not SAMPLE_DIR and not pid.startswith("netflix"):
             time.sleep(2)
     data = {"updated": now.strftime("%Y-%m-%d %H:%M"), "timezone": "Asia/Taipei", "platforms": platforms}
     os.makedirs(os.path.join(DATA, "history"), exist_ok=True)
@@ -365,7 +379,7 @@ def main():
     with open(os.path.join(DATA, "history", now.strftime("%Y-%m-%d") + ".json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
     print(f"已寫入 {path}")
-    if len(failed) == 4:
+    if len(failed) == len(jobs):
         sys.exit(1)  # 全部失敗才讓 Actions 顯示紅燈
 
 
