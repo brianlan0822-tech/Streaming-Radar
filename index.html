@@ -83,6 +83,14 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .setup ol{padding-left:20px;color:var(--mute)}.setup a{color:var(--acc2)}
 footer{max-width:1240px;margin:auto;padding:0 max(4vw,14px) 30px;color:var(--mute);font-size:12px}
 footer a{color:var(--mute)}
+.chg{display:inline-block;font-size:12px;font-weight:700;margin-right:6px;padding:1px 6px;border-radius:6px;vertical-align:2px;white-space:nowrap}
+.chg.up{background:#123d2a;color:#5be39a}.chg.dn{background:#3d1518;color:#ff8a8a}.chg.eq{color:var(--mute)}.chg.new{background:var(--acc);color:#fff}
+.pbs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}.pb{font-size:12px;padding:2px 7px;border-radius:8px;background:var(--line);color:var(--ink);white-space:nowrap}
+.multi{color:var(--acc2);font-weight:500}
+.how summary{cursor:pointer;color:var(--ink);min-height:32px}.how[open] summary{margin-bottom:6px}
+.trend svg{width:100%;height:auto;display:block;margin-top:6px}.trend text{font-size:12px;fill:var(--mute)}
+.trend .gl{stroke:var(--line);stroke-width:1}.trend .ln{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-linejoin:round}.trend circle{fill:var(--acc)}
+.trend .pl{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:13px}.trend .pl b{color:var(--ink);font-weight:500}
 .about h2{font-size:18px;margin:24px 0 8px}.about p,.about li{color:var(--ink);font-size:15px}.about a{color:var(--acc2)}
 .about details{margin:6px 0 14px}.about summary{cursor:pointer;color:var(--mute);min-height:44px;display:flex;align-items:center}
 .credit{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.credit img{width:120px;height:auto}
@@ -138,7 +146,7 @@ const WANT=[
   ['Max',/^max$|hbo/i],['CATCHPLAY+',/catchplay/i],['friDay影音',/friday/i],['KKTV',/kktv/i],
   ['LINE TV',/line tv/i],['myVideo',/myvideo/i],['Hami Video',/hami/i],['Viu',/^viu$/i],['WeTV',/wetv/i]
 ];
-const S={key:'',region:'TW',providers:[],gm:[],gt:[],tab:'charts',charts:null,ch:{pid:'netflix-tw',b:0},match:{},
+const S={key:'',region:'TW',providers:[],gm:[],gt:[],tab:'charts',charts:null,combined:null,cb:{list:'today',type:'all'},ch:{pid:'combined',b:0},match:{},
   top:{p:'all',type:'movie'},nw:{p:[],type:'movie',span:'month',page:1},gen:{type:'movie',g:null,p:[],page:1},q:''};
 const $=s=>document.querySelector(s), main=$('#main');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -204,6 +212,66 @@ function show(t){
   ({charts:renderCharts,top:renderTop,new:renderNew,genre:renderGenre,search:renderSearch})[t]();
 }
 
+// ---- 台灣綜合熱門榜（四個台灣平台的名次換算成分數加總） ----
+async function loadCombined(){
+  if(S.combined!==undefined&&S.combined!==null) return S.combined;
+  try{const r=await fetch('data/combined.json',{cache:'no-cache'});S.combined=r.ok?await r.json():null}catch(e){S.combined=null}
+  return S.combined;
+}
+const md=d=>d?d.slice(5).replace('-','/'):'';
+function chg(x,show){
+  if(x.new) return '<span class="chg new">NEW</span>';
+  if(!show||x.prev==null) return '';
+  const d=x.prev-x.rank;
+  return d>0?`<span class="chg up">▲${d}</span>`:d<0?`<span class="chg dn">▼${-d}</span>`:'<span class="chg eq">–</span>';
+}
+function platChips(ps,cur,hasComb){
+  return `<div class="bar" id="cpbar">${hasComb?`<button class="chip txt" data-c="combined" aria-pressed="${cur==='combined'}">台灣綜合榜</button>`:''}${ps.map(x=>`<button class="chip txt" data-c="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.name)}${x.status==='stale'?' ⚠':''}</button>`).join('')}</div>`;
+}
+function renderCombined(ps,cb){
+  const C=S.cb, all=cb.lists[C.list]||[], filtered=C.type!=='all';
+  const list=filtered?all.filter(x=>x.kind===C.type).slice(0,20):all.slice(0,20);
+  const period=C.list==='today'?`今日 ${md(cb.today)}`:`本週 ${md(cb.week?.[0])} ～ ${md(cb.week?.[1])}`;
+  main.innerHTML=`<h1>台灣綜合熱門榜</h1>
+  <p class="sub">${esc(period)} · 更新於 ${esc(cb.updated||'')} · 合併 Netflix 台灣、myVideo、friDay影音、Hami Video 的官方榜</p>
+  ${platChips(ps,'combined',true)}
+  <div class="bar">${seg('clist',[['today','今日'],['week','本週']],C.list)} ${seg('ctype',[['all','全部'],['movie','電影'],['tv','影集']],C.type)}</div>
+  <details class="note how"><summary>排名怎麼算？</summary>每個平台的榜單中，第 1 名得 10 分、第 2 名 9 分，依此類推到第 10 名 1 分；一部作品在同一平台有多個榜時取最好的名次。四個平台分數相加，一天最高 40 分；本週榜為最近 7 天加總。同分時，上榜平台多的排前面。點作品可以看每天的名次走勢。</details>
+  ${list.length?`<div class="rank">${list.map((x,i)=>{
+    const m=x.tmdb, r=filtered?i+1:x.rank;
+    const pl=x.platforms.map(p=>`<span class="pb" title="${esc(p.board)}">${esc(p.name)} ${p.rank}</span>`).join('');
+    const inner=`<div class="pw"><div class="poster" ${m?poster(m):''}>${m?.poster_path?'':esc(x.title)}</div><div class="num">${r}</div></div>
+      <h3>${chg(x,!filtered)}${esc(x.title)}</h3><div class="pbs">${pl}</div>
+      <div class="meta">${x.points} 分${x.days>1?` · 累計上榜 ${x.days} 天`:''}${x.platforms.length>1?` · <b class="multi">${x.platforms.length} 平台同時上榜</b>`:''}</div>`;
+    return m?`<button class="card" data-id="${esc(m.id)}" data-k="${esc(m.media_type)}">${inner}</button>`:`<div class="card">${inner}</div>`;
+  }).join('')}</div>`:'<div class="empty">這個分類目前沒有上榜作品</div>'}
+  ${cb.dates?.length<7?`<p class="note" style="margin-top:20px">綜合榜從 ${esc(md(cb.dates[0]))} 開始累積資料，目前只有 ${cb.dates.length} 天；名次變化和本週榜會隨著每天收集越來越完整。</p>`:''}`;
+  $('#cpbar').onclick=e=>{const t=e.target.closest('[data-c]');if(t){S.ch={pid:t.dataset.c,b:0};renderCharts()}};
+  bindSeg('clist',v=>{C.list=v;renderCombined(ps,cb)});
+  bindSeg('ctype',v=>{C.type=v;renderCombined(ps,cb)});
+}
+// 名次走勢圖：最近 14 天的綜合名次（第 1 名在最上面），沒上榜的日子斷開
+function trendHTML(t,dates){
+  const ds=dates.slice(-14), W=380, H=150, L=32, R=10, T=12, B=24;
+  const ranks=ds.map(d=>t.rank[d]??null), vals=ranks.filter(v=>v!=null);
+  if(!vals.length) return '';
+  const maxR=Math.max(10,...vals), x=i=>L+(ds.length<2?0:i*(W-L-R)/(ds.length-1)), y=r=>T+(r-1)*(H-T-B)/(maxR-1);
+  let path='',pen=false;
+  ranks.forEach((r,i)=>{if(r==null){pen=false;return}path+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(r).toFixed(1)+' ';pen=true});
+  const grid=[1,Math.ceil(maxR/2),maxR].map(r=>`<line x1="${L}" x2="${W-R}" y1="${y(r)}" y2="${y(r)}" class="gl"/><text x="${L-8}" y="${y(r)+4}" text-anchor="end">#${r}</text>`).join('');
+  const dots=ranks.map((r,i)=>r==null?'':`<circle cx="${x(i)}" cy="${y(r)}" r="${i===ranks.length-1?5:3.5}"/>`).join('');
+  const last=ranks.length-1, lr=ranks[last];
+  const best=Math.min(...vals), on=vals.length;
+  const plats=Object.entries(t.plats||{}).map(([pid,h])=>{const rs=ds.map(d=>h[d]).filter(v=>v!=null);if(!rs.length)return'';
+    const now=h[ds[last]];return `<li><b>${esc(S.combined.platforms[pid]||pid)}</b>：最好第 ${Math.min(...rs)} 名，上榜 ${rs.length} 天${now?`，今天第 ${now} 名`:''}</li>`}).join('');
+  return `<div class="trend"><h3 style="margin:18px 0 4px;font-size:16px">台灣綜合榜名次走勢</h3>
+    <div class="meta">近 ${ds.length} 天：最好第 ${best} 名，上榜 ${on} 天${lr?`，今天第 ${lr} 名`:'，今天未上榜'}</div>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="近 ${ds.length} 天綜合名次走勢">${grid}
+      <path d="${path}" class="ln"/>${dots}
+      <text x="${L}" y="${H-6}">${md(ds[0])}</text><text x="${W-R}" y="${H-6}" text-anchor="end">${md(ds[last])}</text></svg>
+    ${plats?`<ul class="pl">${plats}</ul>`:''}</div>`;
+}
+
 // ---- 官方榜（各平台公開榜單，每天由自動程式收集） ----
 async function loadCharts(){
   if(S.charts) return S.charts;
@@ -234,11 +302,13 @@ async function renderCharts(){
   let c;try{c=await loadCharts()}catch(e){fail(e);return}
   const ps=c.platforms.filter(p=>p.boards?.length);
   if(!ps.length){$('#ld').outerHTML='<div class="empty">還沒有榜單資料。部署到 GitHub 後，到 Actions 執行一次「更新各平台榜單」就會出現。</div>';return}
+  const cb=await loadCombined(), hasComb=!!(cb&&cb.lists);
+  if(S.ch.pid==='combined'&&hasComb) return renderCombined(ps,cb);
   if(!ps.some(p=>p.id===S.ch.pid)){S.ch.pid=ps[0].id;S.ch.b=0}
   const p=ps.find(x=>x.id===S.ch.pid), b=p.boards[Math.min(S.ch.b,p.boards.length-1)];
   main.innerHTML=`<h1>${esc(p.name)} ${esc(b.name)}</h1>
   <p class="sub">統計：${esc(p.period||'')} · 更新於 ${esc(p.fetched||c.updated||'')} · <a href="${esc(p.source)}" target="_blank" rel="noopener" style="color:var(--acc2)">資料來源</a></p>
-  <div class="bar" id="cpbar">${ps.map(x=>`<button class="chip txt" data-c="${esc(x.id)}" aria-pressed="${x.id===p.id}">${esc(x.name)}${x.status==='stale'?' ⚠':''}</button>`).join('')}</div>
+  ${platChips(ps,p.id,hasComb)}
   <div class="bar" id="cbbar">${p.boards.map((x,i)=>`<button class="chip txt" data-b="${i}" aria-pressed="${x===b}">${esc(x.name)}</button>`).join('')}</div>
   ${p.status==='stale'?`<p class="note">今天沒有成功更新這個平台（${esc(p.error||'')}），目前顯示的是上次的榜單。</p>`:''}`;
   $('#cpbar').onclick=e=>{const t=e.target.closest('[data-c]');if(t){S.ch={pid:t.dataset.c,b:0};renderCharts()}};
@@ -357,11 +427,12 @@ async function renderSearch(){
 // ---- 詳細資訊視窗 ----
 async function openDetail(k,id){
   const dlg=$('#dlg');$('#dbody').innerHTML='<div class="empty">載入中…</div>';dlg.showModal();
-  try{const[m,w]=await Promise.all([api(`/${k}/${id}`),provs(k,id)]);
+  try{const[m,w,cb]=await Promise.all([api(`/${k}/${id}`),provs(k,id),loadCombined()]);
     $('#dbody').innerHTML=`<div class="dl"><div class="poster" ${poster(m)}></div><div>
       <h2 style="margin:0 40px 4px 0;font-size:26px;line-height:1.2">${esc(title(m))}</h2>
       <div class="meta">${k==='movie'?'電影':'影集'} · ${esc(year(m))} · ${esc((m.genres||[]).map(g=>g.name).join('、'))}${m.vote_average?` · ★ ${m.vote_average.toFixed(1)}`:''}</div>
-      <p style="font-size:15px">${esc(m.overview||'暫無中文簡介')}</p><h3 style="margin:16px 0 0;font-size:16px">在哪裡看</h3>${provHTML(w)}</div></div>`;
+      <p style="font-size:15px">${esc(m.overview||'暫無中文簡介')}</p><h3 style="margin:16px 0 0;font-size:16px">在哪裡看</h3>${provHTML(w)}
+      ${cb&&cb.titles?.[k+':'+id]?trendHTML(cb.titles[k+':'+id],cb.dates):''}</div></div>`;
   }catch(e){$('#dbody').innerHTML=`<div class="err">${esc(e.message)}</div>`}
 }
 
