@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:21",
+ "updated": "2026-12-10 11:05",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -141,8 +141,9 @@
      ]
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-10 10:21"
+   "status": "stale",
+   "fetched": "2026-12-10 10:21",
+   "error": "下載 Netflix 資料失敗：IncompleteRead(33499040 bytes read, 135126 more expected)"
   },
   {
    "id": "myvideo",
@@ -432,7 +433,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 10:21"
+   "fetched": "2026-12-10 11:05"
   },
   {
    "id": "friday",
@@ -1210,7 +1211,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 10:21"
+   "fetched": "2026-12-10 11:05"
   },
   {
    "id": "hami",
@@ -1500,7 +1501,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 10:21"
+   "fetched": "2026-12-10 11:05"
   }
  ]
 }
