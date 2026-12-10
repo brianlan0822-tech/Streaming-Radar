@@ -48,10 +48,11 @@ h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:0 0 6px;text-wrap:balan
 .seg button{border:0;background:none;padding:0 14px;height:38px;cursor:pointer;color:var(--mute)}
 .seg button[aria-pressed=true]{background:var(--acc2);color:#111;font-weight:700}
 .rank{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px 14px}
-.card{position:relative;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.card{position:relative;background:none;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;align-self:start;width:100%}
 .poster{aspect-ratio:2/3;border-radius:10px;background:var(--panel) center/cover;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.45);display:grid;place-items:center;color:var(--mute);font-size:13px;transition:transform .2s}
 .card:hover .poster{transform:translateY(-4px)}
-.num{position:absolute;left:-6px;bottom:44px;font-size:76px;font-weight:900;line-height:1;color:var(--bg);-webkit-text-stroke:2px var(--ink);text-shadow:0 4px 12px rgba(0,0,0,.6)}
+.pw{position:relative;margin-bottom:16px}
+.num{position:absolute;left:-6px;bottom:-14px;font-size:76px;font-weight:900;line-height:1;color:var(--bg);-webkit-text-stroke:2px var(--ink);text-shadow:0 4px 12px rgba(0,0,0,.6)}
 .card h3{font-size:15px;margin:8px 0 0;line-height:1.3}
 .meta{font-size:13px;color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
@@ -132,7 +133,7 @@ const WANT=[
   ['Max',/^max$|hbo/i],['CATCHPLAY+',/catchplay/i],['friDay影音',/friday/i],['KKTV',/kktv/i],
   ['LINE TV',/line tv/i],['myVideo',/myvideo/i],['Hami Video',/hami/i],['Viu',/^viu$/i],['WeTV',/wetv/i]
 ];
-const S={key:'',region:'TW',providers:[],gm:[],gt:[],tab:'charts',charts:null,ch:{pid:'netflix',b:0},match:{},
+const S={key:'',region:'TW',providers:[],gm:[],gt:[],tab:'charts',charts:null,ch:{pid:'netflix-tw',b:0},match:{},
   top:{p:'all',type:'movie'},nw:{p:[],type:'movie',span:'month',page:1},gen:{type:'movie',g:null,p:[],page:1},q:''};
 const $=s=>document.querySelector(s), main=$('#main');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -156,8 +157,8 @@ const kind=m=>m.media_type||(m.title!==undefined?'movie':'tv');
 const poster=(m,w='w342')=>m.poster_path?`style="background-image:url('${IMG+w+esc(m.poster_path)}')"`:'';
 function card(m,i){
   return `<button class="card" data-id="${esc(m.id)}" data-k="${esc(kind(m))}">
-    <div class="poster" ${poster(m)}>${m.poster_path?'':'無海報'}</div>
-    ${i!=null?`<div class="num">${i+1}</div>`:''}
+    <div class="pw"><div class="poster" ${poster(m)}>${m.poster_path?'':'無海報'}</div>
+    ${i!=null?`<div class="num">${i+1}</div>`:''}</div>
     <h3>${esc(title(m))}</h3><div class="meta">${esc(year(m))}${m.vote_average?` · ★ ${m.vote_average.toFixed(1)}`:''}</div></button>`;
 }
 const loading=()=>{main.insertAdjacentHTML('beforeend','<div class="empty" id="ld">載入中…</div>')};
@@ -236,12 +237,15 @@ async function renderCharts(){
   const want=b, ms=await Promise.all(b.items.map(x=>matchTitle(x.title,x.kind||b.kind)));
   if(want!==(S.charts.platforms.find(x=>x.id===S.ch.pid)?.boards[S.ch.b])) return; // 使用者已切換到別的榜
   $('#ld').outerHTML=`<div class="rank">${b.items.map((x,i)=>{
-    const m=ms[i], nm=x.title;
-    const sub=m&&title(m)!==nm?title(m):'';
+    // 榜單片名不是中文（例如 Netflix 美國、日本榜）時，主標題改用 TMDB 的中文片名，原名放在下方
+    const m=ms[i], zh=s=>/[\u4e00-\u9fff]/.test(s||''), tm=m?title(m):'';
+    const nm=m&&!zh(x.title)&&zh(tm)?tm:x.title;
+    const sub=m&&nm!==x.title?x.title:(m&&tm!==nm?tm:'');
     const extra=x.season?x.season.replace(/^.*?:\s*/,''):'';
-    const inner=`<div class="poster" ${m?poster(m):''}>${m?.poster_path?'':esc(nm)}</div><div class="num">${x.rank}</div>
+    const inner=`<div class="pw"><div class="poster" ${m?poster(m):''}>${m?.poster_path?'':esc(nm)}</div><div class="num">${x.rank}</div></div>
       ${x.weeks===1?'<span class="tag">新進榜</span>':''}<h3>${esc(nm)}</h3>
-      <div class="meta">${esc(extra||sub)}${x.weeks?`<span class="wk">上榜第 ${x.weeks} 週</span>`:''}</div>`;
+      ${sub?`<div class="meta">${esc(sub)}</div>`:''}
+      <div class="meta">${esc(extra)}${x.weeks?`<span class="wk"${extra?'':' style="margin-left:0"'}>上榜第 ${x.weeks} 週</span>`:''}</div>`;
     return m?`<button class="card" data-id="${esc(m.id)}" data-k="${esc(m.media_type)}">${inner}</button>`
       :`<a class="card" href="${esc(x.url||p.source)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${inner}</a>`}).join('')}</div>
     <p class="note" style="margin-top:20px">海報與「在哪裡看」資訊由 TMDB 依片名自動比對，少數作品可能對錯或找不到；名次以 ${esc(p.name)} 網站公布為準。</p>`;
