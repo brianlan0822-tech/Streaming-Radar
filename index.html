@@ -83,6 +83,10 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .setup ol{padding-left:20px;color:var(--mute)}.setup a{color:var(--acc2)}
 footer{max-width:1240px;margin:auto;padding:0 max(4vw,14px) 30px;color:var(--mute);font-size:12px}
 footer a{color:var(--mute)}
+.about h2{font-size:18px;margin:24px 0 8px}.about p,.about li{color:var(--ink);font-size:15px}.about a{color:var(--acc2)}
+.about details{margin:6px 0 14px}.about summary{cursor:pointer;color:var(--mute);min-height:44px;display:flex;align-items:center}
+.credit{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.credit img{width:120px;height:auto}
+.jw{font-size:12px;margin-top:4px}.jw a{color:var(--mute)}
 /* 手機 App 外觀：安全區域、底部分頁列 */
 header{padding-top:max(12px,env(safe-area-inset-top))}
 html,body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
@@ -107,7 +111,7 @@ html,body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
   <div class="top">
     <div class="logo">追劇<b>雷達</b></div>
     <form class="s" id="sf"><input id="q" type="search" placeholder="輸入片名，查它在哪個平台可以看…" aria-label="搜尋片名"><button class="btn pri">搜尋</button></form>
-    <button class="btn" id="setBtn" title="設定 API 金鑰與地區">設定</button>
+    <button class="btn" id="setBtn" title="關於、資料來源與設定">設定</button>
   </div>
 </header>
 <nav class="tabs" role="tablist">
@@ -119,10 +123,11 @@ html,body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
   </nav>
 <div style="max-width:1240px;margin:auto;padding:14px max(4vw,14px) 0"><div class="install" id="inst"><p id="instTxt"></p><button class="btn pri" id="instBtn" hidden>安裝</button><button class="btn" id="instX">稍後</button></div></div>
 <main id="main"></main>
-<footer>資料來源：<a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>（串流平台資訊由 JustWatch 提供）。本產品使用 TMDB API，但未經 TMDB 認可或背書。</footer>
+<footer>影片資料：<a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a> · 串流平台資料：<a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a> · <a href="#" id="aboutLink">關於與資料來源</a><br>This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
 
 <dialog id="dlg"><div style="position:relative"><button class="x" id="dx" aria-label="關閉">×</button><div id="dbody"></div></div></dialog>
 
+<script src="config.js"></script>
 <script>
 {
 const API='https://api.themoviedb.org/3', IMG='https://image.tmdb.org/t/p/';
@@ -139,15 +144,20 @@ const $=s=>document.querySelector(s), main=$('#main');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const PROXY=String((window.RADAR_CONFIG||{}).proxy||'').trim().replace(/\/+$/,'');
+const ready=()=>!!(PROXY||S.key);
 try{S.key=localStorage.getItem('tmdbKey')||'';S.region=localStorage.getItem('tmdbRegion')||'TW'}catch(e){}
 
 async function api(path,params={}){
-  const u=new URL(API+path), h={accept:'application/json'};
+  // 有個人金鑰就直接連 TMDB；否則透過中繼站（金鑰存在中繼站，不在網頁裡）
+  const u=new URL((S.key?API:PROXY+'/3')+path), h={accept:'application/json'};
   params.language=params.language||'zh-TW';
   for(const[k,v]of Object.entries(params)) if(v!==undefined&&v!=='') u.searchParams.set(k,v);
-  if(S.key.startsWith('eyJ')) h.Authorization='Bearer '+S.key; else u.searchParams.set('api_key',S.key);
-  const r=await fetch(u,{headers:h});
-  if(r.status===401) throw new Error('API 金鑰無效，請到「設定」重新輸入。');
+  if(S.key){if(S.key.startsWith('eyJ')) h.Authorization='Bearer '+S.key; else u.searchParams.set('api_key',S.key)}
+  let r;
+  try{r=await fetch(u,{headers:h})}catch(e){throw new Error('連不上資料服務，請檢查網路後再試一次。')}
+  if(r.status===401) throw new Error(S.key?'API 金鑰無效，請到「設定」重新輸入，或清空改用內建服務。':'資料服務的金鑰設定有誤，請通知 App 管理者。');
+  if(r.status===403&&!S.key) throw new Error('資料服務拒絕了這個網址的請求，請通知 App 管理者檢查中繼站的允許網站設定。');
   if(!r.ok) throw new Error('TMDB 回應錯誤 '+r.status);
   return r.json();
 }
@@ -172,7 +182,7 @@ function provChips(sel,multi,withAll){
 const seg=(id,opts,val)=>`<div class="seg" id="${id}">${opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${v===val}">${l}</button>`).join('')}</div>`;
 
 async function boot(){
-  if(!S.key){showSetup();return}
+  if(!ready()){showSetup();return}
   main.innerHTML='<div class="empty">連線 TMDB 中…</div>';
   try{
     const[pm,pt,gm,gt]=await Promise.all([
@@ -234,7 +244,8 @@ async function renderCharts(){
   $('#cpbar').onclick=e=>{const t=e.target.closest('[data-c]');if(t){S.ch={pid:t.dataset.c,b:0};renderCharts()}};
   $('#cbbar').onclick=e=>{const t=e.target.closest('[data-b]');if(t){S.ch.b=+t.dataset.b;renderCharts()}};
   loading();
-  const want=b, ms=await Promise.all(b.items.map(x=>matchTitle(x.title,x.kind||b.kind)));
+  // 每日收集時已先比對好的就直接用（x.tmdb）；沒有的才即時查
+  const want=b, ms=await Promise.all(b.items.map(x=>x.tmdb!==undefined?x.tmdb:matchTitle(x.title,x.kind||b.kind)));
   if(want!==(S.charts.platforms.find(x=>x.id===S.ch.pid)?.boards[S.ch.b])) return; // 使用者已切換到別的榜
   $('#ld').outerHTML=`<div class="rank">${b.items.map((x,i)=>{
     // 榜單片名不是中文（例如 Netflix 美國、日本榜）時，主標題改用 TMDB 的中文片名，原名放在下方
@@ -323,7 +334,8 @@ function provHTML(w){
   const grp=[['flatrate','訂閱','sub'],['free','免費','free'],['ads','免費含廣告','free'],['rent','租借',''],['buy','購買','']];
   const h=grp.filter(([k])=>w[k]?.length).map(([k,l,c])=>`<div class="pg"><span class="${c}">${l}</span>${w[k].map(p=>`<img src="${IMG}w92${esc(p.logo_path)}" alt="${esc(p.provider_name)}" title="${esc(p.provider_name)}">`).join('')}</div>`).join('');
   const names=[...new Set(['flatrate','free','ads','rent','buy'].flatMap(k=>(w[k]||[]).map(p=>p.provider_name)))];
-  return `<div class="prov">${h}</div><div class="meta" style="margin-top:6px">${esc(names.join('、'))}${w.link?` · <a href="${esc(w.link)}" target="_blank" rel="noopener" style="color:var(--acc2)">前往觀看頁</a>`:''}</div>`;
+  return `<div class="prov">${h}</div><div class="meta" style="margin-top:6px">${esc(names.join('、'))}${w.link?` · <a href="${esc(w.link)}" target="_blank" rel="noopener" style="color:var(--acc2)">前往觀看頁</a>`:''}</div>
+    <div class="meta jw">平台資料來源：<a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a></div>`;
 }
 async function renderSearch(){
   if(!S.q){main.innerHTML='<h1>搜尋片名</h1><p class="sub">在上方輸入電影或影集名稱（中文、英文皆可），就會列出它在哪些串流平台可以看。</p>';return}
@@ -353,7 +365,30 @@ async function openDetail(k,id){
   }catch(e){$('#dbody').innerHTML=`<div class="err">${esc(e.message)}</div>`}
 }
 
-// ---- 設定 ----
+// ---- 關於、資料來源與設定 ----
+function showAbout(){
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-selected','false'));
+  const srcs=(S.charts?.platforms||[]).filter(p=>p.source).map(p=>`<li><a href="${esc(p.source)}" target="_blank" rel="noopener">${esc(p.name)}</a></li>`).join('');
+  main.innerHTML=`<div class="setup about"><h1>關於追劇雷達</h1>
+  <p>查各串流平台的熱門榜單、新上架作品，並告訴你一部片在哪個平台可以看。這是個人製作的免費、非商業 App。</p>
+  <h2>資料來源</h2>
+  <div class="credit"><a href="https://www.themoviedb.org" target="_blank" rel="noopener"><img alt="TMDB" src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" onerror="this.replaceWith(document.createTextNode('TMDB'))"></a>
+  <p>影片資訊、海報與簡介來自 <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB（The Movie Database）</a>。<br><b>This product uses the TMDB API but is not endorsed or certified by TMDB.</b></p></div>
+  <p>「在哪裡看」的串流平台資料由 <a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a> 提供。</p>
+  <p>官方榜的名次來自各平台公開的排行榜頁面，每天收集兩次，以各平台網站公布為準：</p><ul>${srcs||'<li>Netflix Top 10、myVideo、friDay影音、Hami Video</li>'}</ul>
+  <p class="meta">各平台名稱與商標屬於其所有者，本 App 與這些平台沒有合作或從屬關係。</p>
+  <h2>設定</h2>
+  <form id="af"><label>地區（兩碼國碼，影響「在哪裡看」與熱度榜）<input id="ri" value="${esc(S.region)}" maxlength="2" placeholder="TW"></label>
+  <details${S.key?' open':''}><summary>進階：使用自己的 TMDB 金鑰（選填）</summary>
+  <p class="meta">一般不需要填。填了會改用你自己的金鑰直接連 TMDB；清空就恢復使用內建服務。</p>
+  <input id="ki" value="${esc(S.key)}" autocomplete="off" placeholder="API Key 或 Read Access Token"></details>
+  <button class="btn pri">儲存</button></form></div>`;
+  $('#af').onsubmit=e=>{e.preventDefault();S.key=$('#ki').value.trim();S.region=($('#ri').value.trim()||'TW').toUpperCase();
+    try{localStorage.setItem('tmdbKey',S.key);localStorage.setItem('tmdbRegion',S.region)}catch(_){}
+    S.nw.p=[];S.gen.p=[];S.top.p='all';S.match={};boot()};
+}
+
+// ---- 設定（沒有中繼站時，請使用者輸入自己的金鑰） ----
 function showSetup(){
   main.innerHTML=`<div class="setup"><h1>開始使用</h1><p class="sub">追劇雷達使用免費的 TMDB 資料庫取得即時資料，需要一組 API 金鑰（只存在你的瀏覽器）。</p>
   <ol><li>到 <a href="https://www.themoviedb.org/signup" target="_blank" rel="noopener">themoviedb.org</a> 免費註冊</li>
@@ -370,9 +405,10 @@ function showSetup(){
 function bindChips(fn){$('#pbar').onclick=e=>{const b=e.target.closest('[data-p]');if(b)fn(b.dataset.p)}}
 function bindSeg(id,fn){$('#'+id).onclick=e=>{const b=e.target.closest('[data-v]');if(b)fn(b.dataset.v)}}
 
-document.querySelector('nav.tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b&&S.key&&S.providers.length)show(b.dataset.t)};
-$('#sf').onsubmit=e=>{e.preventDefault();S.q=$('#q').value.trim();if(S.key&&S.providers.length)show('search');else boot()};
-$('#setBtn').onclick=showSetup;
+document.querySelector('nav.tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b&&ready()&&S.providers.length)show(b.dataset.t)};
+$('#sf').onsubmit=e=>{e.preventDefault();S.q=$('#q').value.trim();if(ready()&&S.providers.length)show('search');else boot()};
+$('#setBtn').onclick=()=>PROXY?showAbout():showSetup();
+$('#aboutLink').onclick=e=>{e.preventDefault();showAbout()};
 main.onclick=e=>{const c=e.target.closest('.card[data-id]');if(c)openDetail(c.dataset.k,c.dataset.id)};
 $('#dx').onclick=()=>$('#dlg').close();
 $('#dlg').onclick=e=>{if(e.target.id==='dlg')$('#dlg').close()};

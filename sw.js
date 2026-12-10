@@ -1,6 +1,6 @@
 // 追劇雷達 service worker：讓 App 可安裝、離線時仍能打開並顯示上次的資料
-const V = 'radar-v2';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const V = 'radar-v3';
+const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -41,6 +41,6 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const u = new URL(req.url);
   if (u.hostname === 'image.tmdb.org') return e.respondWith(cacheFirst(req, V + '-img', 400));
-  if (u.hostname === 'api.themoviedb.org' || u.pathname.includes('/data/')) return e.respondWith(networkFirst(req, V + '-data'));
+  if (u.hostname === 'api.themoviedb.org' || u.hostname.endsWith('.workers.dev') || u.pathname.includes('/data/')) return e.respondWith(networkFirst(req, V + '-data'));
   if (u.origin === location.origin) return e.respondWith(networkFirst(req, V));
 });
