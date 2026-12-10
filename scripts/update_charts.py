@@ -342,6 +342,84 @@ def netflix(cc, label, slug):
             "boards": [board("film", "電影", "movie"), board("tv", "影集", "tv")]}
 
 
+# ---------- 預先比對 TMDB（海報、中文片名），App 打開時就不用再查 ----------
+
+TMDB_TOKEN = os.environ.get("TMDB_TOKEN", "").strip()
+CACHE_PATH = os.path.join(DATA, "tmdb_cache.json")
+
+
+def title_variants(t):
+    a = re.sub(r"[（(【\[][^）)】\]]*[）)】\]]", " ", t or "")
+    a = re.sub(r"\s+", " ", a).strip()
+    b = re.sub(r"\s*(第[一二三四五六七八九十\d]+季|第[一二三四五六七八九十\d]+部|S\d+|Season\s*\d+|劇場版|電影版)\s*$", "", a, flags=re.I)
+    b = re.sub(r"[：:]\s*$", "", b).strip()
+    c = re.sub(r"\s*[\d２-９]+$", "", b).strip()
+    out = []
+    for v in (a, b, c):
+        if v and v not in out:
+            out.append(v)
+    return out
+
+
+def tmdb_get(path, params):
+    from urllib.parse import urlencode
+    q = dict(params, language="zh-TW")
+    headers = {"Accept": "application/json"}
+    if TMDB_TOKEN.startswith("eyJ"):
+        headers["Authorization"] = "Bearer " + TMDB_TOKEN
+    else:
+        q["api_key"] = TMDB_TOKEN
+    req = urllib.request.Request(f"https://api.themoviedb.org/3{path}?{urlencode(q)}", headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def tmdb_match(title, kind):
+    for q in title_variants(title):
+        path = f"/search/{kind}" if kind in ("movie", "tv") else "/search/multi"
+        res = tmdb_get(path, {"query": q, "include_adult": "false"}).get("results", [])
+        hit = next((m for m in res if kind in ("movie", "tv") or m.get("media_type") in ("movie", "tv")), None)
+        if hit:
+            mt = hit.get("media_type") or kind
+            return {"id": hit["id"], "media_type": mt, "title": hit.get("title") or hit.get("name") or "",
+                    "poster_path": hit.get("poster_path")}
+        time.sleep(0.05)
+    return None
+
+
+def match_all(platforms, today):
+    if not TMDB_TOKEN:
+        print("（沒有設定 TMDB_TOKEN，略過預先比對；App 會在使用者打開時即時比對）")
+        return
+    try:
+        with open(CACHE_PATH, encoding="utf-8") as f:
+            cache = json.load(f)
+    except Exception:
+        cache = {}
+    new, hits, total = 0, 0, 0
+    for p in platforms:
+        for b in p.get("boards", []):
+            for it in b["items"]:
+                kind = it.get("kind") or b.get("kind") or "mixed"
+                key = f"{kind}:{it['title']}"
+                c = cache.get(key)
+                # 找不到的作品，隔 3 天再試一次（TMDB 可能新增了資料）
+                stale_miss = c and c.get("m") is None and c.get("d", "") < (today - datetime.timedelta(days=3)).isoformat()
+                if c is None or stale_miss:
+                    try:
+                        cache[key] = {"m": tmdb_match(it["title"], kind), "d": today.isoformat()}
+                        new += 1
+                    except Exception as e:
+                        print(f"  TMDB 比對失敗「{it['title']}」：{e}")
+                        continue
+                it["tmdb"] = cache[key]["m"]
+                total += 1
+                hits += it["tmdb"] is not None
+    with open(CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=0)
+    print(f"TMDB 比對：{hits}/{total} 部找到海報（本次新查詢 {new} 部）")
+
+
 # ---------- 主程式 ----------
 
 def main():
@@ -372,6 +450,7 @@ def main():
         platforms.append(p)
         if not SAMPLE_DIR and not pid.startswith("netflix"):
             time.sleep(2)
+    match_all(platforms, now.date())
     data = {"updated": now.strftime("%Y-%m-%d %H:%M"), "timezone": "Asia/Taipei", "platforms": platforms}
     os.makedirs(os.path.join(DATA, "history"), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
