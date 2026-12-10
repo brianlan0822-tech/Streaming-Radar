@@ -27,6 +27,8 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
       - name: 收集榜單
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
         run: python scripts/update_charts.py
       - name: 有變動就提交
         run: |
