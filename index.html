@@ -83,6 +83,16 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .setup ol{padding-left:20px;color:var(--mute)}.setup a{color:var(--acc2)}
 footer{max-width:1240px;margin:auto;padding:0 max(4vw,14px) 30px;color:var(--mute);font-size:12px}
 footer a{color:var(--mute)}
+.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px 16px}
+.ytc{color:inherit;text-decoration:none;display:block}.ytc h3{font-size:15px;line-height:1.35;margin:8px 0 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ytt{position:relative;aspect-ratio:16/9;border-radius:10px;background:var(--panel) center/cover}
+.ytn{position:absolute;left:8px;top:8px;min-width:30px;height:30px;padding:0 8px;border-radius:15px;background:rgba(0,0,0,.75);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
+.ytd{position:absolute;right:8px;bottom:8px;padding:1px 6px;border-radius:4px;background:rgba(0,0,0,.8);color:#fff;font-size:12px}
+.pg.tw{flex-basis:100%}.pg span.twl{font-size:12px;padding:2px 8px;border-radius:10px;background:#1e4f7a;color:#fff;white-space:nowrap}
+.twp{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;text-decoration:none;white-space:nowrap}
+a.twp:hover{border-color:var(--acc2)}
+.lh{font-size:20px;margin:28px 0 4px}.lres{list-style:none;padding:0;margin:0}.lres li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.lres a{color:var(--ink)}.lres .twp{min-height:28px;font-size:12px}
 .chg{display:inline-block;font-size:12px;font-weight:700;margin-right:6px;padding:1px 6px;border-radius:6px;vertical-align:2px;white-space:nowrap}
 .chg.up{background:#123d2a;color:#5be39a}.chg.dn{background:#3d1518;color:#ff8a8a}.chg.eq{color:var(--mute)}.chg.new{background:var(--acc);color:#fff}
 .pbs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}.pb{font-size:12px;padding:2px 7px;border-radius:8px;background:var(--line);color:var(--ink);white-space:nowrap}
@@ -332,9 +342,38 @@ async function renderCharts(){
     <p class="note" style="margin-top:20px">海報與「在哪裡看」資訊由 TMDB 依片名自動比對，少數作品可能對錯或找不到；名次以 ${esc(p.name)} 網站公布為準。</p>`;
 }
 
+// ---- YouTube 各國熱門影片（經中繼站查 YouTube 官方 API） ----
+const YT_REGIONS=[['TW','台灣'],['US','美國'],['JP','日本'],['KR','韓國']];
+const views=n=>n>=1e8?(n/1e8).toFixed(1).replace(/\.0$/,'')+' 億':n>=1e4?(n/1e4).toFixed(n>=1e6?0:1).replace(/\.0$/,'')+' 萬':String(n);
+const dur=d=>{const m=/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(d||'');if(!m)return'';const h=+m[1]||0,mi=+m[2]||0,se=+m[3]||0;
+  return (h?h+':'+String(mi).padStart(2,'0'):mi)+':'+String(se).padStart(2,'0')};
+const ago=t=>{const h=(Date.now()-new Date(t))/36e5;return h<1?'剛剛':h<24?Math.floor(h)+' 小時前':h<24*30?Math.floor(h/24)+' 天前':Math.floor(h/24/30)+' 個月前'};
+async function renderYouTube(){
+  const r=S.top.yt||'TW', rn=YT_REGIONS.find(x=>x[0]===r)[1];
+  main.innerHTML=`<h1>YouTube ${esc(rn)}熱門影片</h1>
+  <p class="sub">${ymd(new Date())} · 每 30 分鐘更新</p>
+  ${provChips(S.top.p,false,true)}<div class="bar">${seg('yseg',YT_REGIONS,r)}</div>
+  <p class="note">YouTube 官方的熱門清單，包含熱門音樂、電影預告與遊戲等影片。點影片會在 YouTube 開啟。</p>`;
+  bindChips(v=>{S.top.p=v==='all'?'all':+v;renderTop()});
+  bindSeg('yseg',v=>{S.top.yt=v;renderYouTube()});
+  if(!PROXY){main.insertAdjacentHTML('beforeend','<div class="empty">YouTube 熱門影片需要透過 App 的中繼站查詢，目前未設定。</div>');return}
+  loading();
+  try{
+    const res=await fetch(`${PROXY}/yt/popular?region=${r}&max=30&hl=zh-TW`);
+    const d=await res.json();
+    if(!res.ok) throw new Error(d.error==='中繼站尚未設定 YOUTUBE_API_KEY'?'YouTube 熱門影片尚未啟用（中繼站還沒設定 YouTube 金鑰）。':(d.error||'YouTube 資料讀取失敗')+(d.detail?'：'+d.detail:''));
+    if(S.top.yt&&S.top.yt!==r) return;
+    $('#ld').outerHTML=d.items.length?`<div class="ytg">${d.items.map((v,i)=>`<a class="ytc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">
+      <div class="ytt" style="background-image:url('${esc(v.thumb)}')"><span class="ytn">${i+1}</span>${v.duration?`<span class="ytd">${esc(dur(v.duration))}</span>`:''}</div>
+      <h3>${esc(v.title)}</h3><div class="meta">${esc(v.channel)}</div><div class="meta">觀看 ${esc(views(v.views))} 次 · ${esc(ago(v.published))}</div></a>`).join('')}</div>
+      <p class="meta" style="margin-top:18px">資料來源：YouTube</p>`:'<div class="empty">目前沒有資料</div>';
+  }catch(e){fail(e)}
+}
+
 // ---- 熱度榜（TMDB） ----
 async function renderTop(){
   const{p,type}=S.top, pr=S.providers.find(x=>x.provider_id===p);
+  if(pr&&/youtube/i.test(pr.provider_name)) return renderYouTube();
   main.innerHTML=`<h1>${pr?esc(pr.label)+' ':''}今日熱度 Top 10</h1>
   <p class="sub">${ymd(new Date())} · 地區 ${esc(S.region)}</p>
   ${provChips(p,false,true)}<div class="bar">${seg('tseg',[['movie','電影'],['tv','影集']],type)}</div>
@@ -399,39 +438,61 @@ async function renderGenre(append){
 
 // ---- 搜尋：在哪裡看 ----
 const provs=async(k,id)=>(await api(`/${k}/${id}/watch/providers`,{language:''})).results?.[S.region]||null;
-function provHTML(w){
-  if(!w) return '<div class="meta" style="margin-top:8px">目前在此地區沒有串流平台資訊</div>';
+// ---- 台灣平台片單（myVideo、friDay、Hami，每日收集；JustWatch 沒有收錄這些平台） ----
+let LOCAL, LOCALT;
+async function loadLocal(){
+  if(LOCAL===undefined){try{const r=await fetch('data/local_index.json',{cache:'no-cache'});LOCAL=r.ok?await r.json():null}catch(e){LOCAL=null}}
+  return LOCAL;
+}
+async function loadLocalTitles(){
+  if(LOCALT===undefined){try{const r=await fetch('data/local_titles.json',{cache:'no-cache'});LOCALT=r.ok?await r.json():null}catch(e){LOCALT=null}}
+  return LOCALT;
+}
+const nq=t=>String(t||'').toLowerCase().replace(/[\s:：·・\-－!！?？,，.。'"「」『』()（）]+/g,'');
+function localHTML(k,id){
+  const L=LOCAL, hits=L&&L.index?.[k+':'+id];
+  if(!hits?.length) return '';
+  return `<div class="pg tw"><span class="twl">台灣平台</span>${hits.map(([pid,url])=>`<a class="twp" href="${esc(url)}" target="_blank" rel="noopener">${esc(L.names?.[pid]||pid)}</a>`).join('')}</div>`;
+}
+function provHTML(w,k,id){
+  const tw=k?localHTML(k,id):'';
+  if(!w) return tw?`<div class="prov">${tw}</div><div class="meta jw">台灣平台資料由追劇雷達每日整理</div>`:'<div class="meta" style="margin-top:8px">目前在此地區沒有串流平台資訊</div>';
   const grp=[['flatrate','訂閱','sub'],['free','免費','free'],['ads','免費含廣告','free'],['rent','租借',''],['buy','購買','']];
   const h=grp.filter(([k])=>w[k]?.length).map(([k,l,c])=>`<div class="pg"><span class="${c}">${l}</span>${w[k].map(p=>`<img src="${IMG}w92${esc(p.logo_path)}" alt="${esc(p.provider_name)}" title="${esc(p.provider_name)}">`).join('')}</div>`).join('');
   const names=[...new Set(['flatrate','free','ads','rent','buy'].flatMap(k=>(w[k]||[]).map(p=>p.provider_name)))];
-  return `<div class="prov">${h}</div><div class="meta" style="margin-top:6px">${esc(names.join('、'))}${w.link?` · <a href="${esc(w.link)}" target="_blank" rel="noopener" style="color:var(--acc2)">前往觀看頁</a>`:''}</div>
-    <div class="meta jw">平台資料來源：<a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a></div>`;
+  return `<div class="prov">${h}${tw}</div><div class="meta" style="margin-top:6px">${esc(names.join('、'))}${w.link?` · <a href="${esc(w.link)}" target="_blank" rel="noopener" style="color:var(--acc2)">前往觀看頁</a>`:''}</div>
+    <div class="meta jw">平台資料來源：<a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a>${tw?'；台灣平台由追劇雷達每日整理':''}</div>`;
 }
 async function renderSearch(){
   if(!S.q){main.innerHTML='<h1>搜尋片名</h1><p class="sub">在上方輸入電影或影集名稱（中文、英文皆可），就會列出它在哪些串流平台可以看。</p>';return}
   main.innerHTML=`<h1>「${esc(S.q)}」在哪裡看？</h1><p class="sub">地區 ${esc(S.region)} · 綠色＝免費、紅色＝訂閱制平台</p><div id="sr"></div>`;
   loading();
   try{
-    const d=await api('/search/multi',{query:S.q,include_adult:'false'});
+    const [d]=await Promise.all([api('/search/multi',{query:S.q,include_adult:'false'}),loadLocal()]);
     const r=d.results.filter(m=>m.media_type==='movie'||m.media_type==='tv').slice(0,10);
     $('#ld').remove();
-    if(!r.length){$('#sr').innerHTML='<div class="empty">找不到相符的作品，試試其他譯名或英文原名</div>';return}
+    // 台灣平台片單裡片名相符、但上面 TMDB 結果沒涵蓋的作品
+    const LT=await loadLocalTitles(), q=nq(S.q), shown=new Set(r.map(m=>m.media_type+':'+m.id));
+    const extra=LT&&q.length>=2?LT.titles.filter(([pid,t,u,tk])=>nq(t).includes(q)&&!(tk&&shown.has(tk))).slice(0,15):[];
+    const extraHTML=extra.length?`<h2 class="lh">台灣平台片庫中的其他結果</h2><p class="sub">以下作品在 myVideo、friDay影音或 Hami Video 上架，但沒有出現在上面的結果裡。</p>
+      <ul class="lres">${extra.map(([pid,t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a><span class="twp">${esc(LT.names?.[pid]||pid)}</span></li>`).join('')}</ul>`:'';
+    if(!r.length){$('#sr').innerHTML=(extraHTML||'<div class="empty">找不到相符的作品，試試其他譯名或英文原名</div>');return}
     $('#sr').innerHTML=r.map(m=>`<div class="res"><button class="card" data-id="${m.id}" data-k="${m.media_type}"><div class="poster" ${poster(m,'w185')}></div></button>
       <div><h3>${esc(title(m))}</h3><div class="meta">${m.media_type==='movie'?'電影':'影集'} · ${esc(year(m))}${m.original_title||m.original_name?' · '+esc(m.original_title||m.original_name):''}</div>
-      <p class="ov">${esc(m.overview)}</p><div id="w${m.media_type}${m.id}" class="meta" style="margin-top:8px">查詢平台中…</div></div></div>`).join('');
+      <p class="ov">${esc(m.overview)}</p><div id="w${m.media_type}${m.id}" class="meta" style="margin-top:8px">查詢平台中…</div></div></div>`).join('')+extraHTML;
     await Promise.all(r.map(async m=>{const el=$(`#w${m.media_type}${m.id}`);
-      try{el.outerHTML=provHTML(await provs(m.media_type,m.id))}catch(e){el.textContent='平台資訊載入失敗'}}));
+      try{el.outerHTML=provHTML(await provs(m.media_type,m.id),m.media_type,m.id)}catch(e){el.textContent='平台資訊載入失敗'}}));
   }catch(e){fail(e)}
 }
 
 // ---- 詳細資訊視窗 ----
 async function openDetail(k,id){
   const dlg=$('#dlg');$('#dbody').innerHTML='<div class="empty">載入中…</div>';dlg.showModal();
-  try{const[m,w,cb]=await Promise.all([api(`/${k}/${id}`),provs(k,id),loadCombined()]);
+  try{const[m,w,cb]=await Promise.all([api(`/${k}/${id}`),provs(k,id),loadCombined(),loadLocal()]);
     $('#dbody').innerHTML=`<div class="dl"><div class="poster" ${poster(m)}></div><div>
       <h2 style="margin:0 40px 4px 0;font-size:26px;line-height:1.2">${esc(title(m))}</h2>
       <div class="meta">${k==='movie'?'電影':'影集'} · ${esc(year(m))} · ${esc((m.genres||[]).map(g=>g.name).join('、'))}${m.vote_average?` · ★ ${m.vote_average.toFixed(1)}`:''}</div>
-      <p style="font-size:15px">${esc(m.overview||'暫無中文簡介')}</p><h3 style="margin:16px 0 0;font-size:16px">在哪裡看</h3>${provHTML(w)}
+      <p style="font-size:15px">${esc(m.overview||'暫無中文簡介')}</p><h3 style="margin:16px 0 0;font-size:16px">在哪裡看</h3>${provHTML(w,k,id)}
       ${cb&&cb.titles?.[k+':'+id]?trendHTML(cb.titles[k+':'+id],cb.dates):''}</div></div>`;
   }catch(e){$('#dbody').innerHTML=`<div class="err">${esc(e.message)}</div>`}
 }
@@ -445,7 +506,7 @@ function showAbout(){
   <h2>資料來源</h2>
   <div class="credit"><a href="https://www.themoviedb.org" target="_blank" rel="noopener"><img alt="TMDB" src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" onerror="this.replaceWith(document.createTextNode('TMDB'))"></a>
   <p>影片資訊、海報與簡介來自 <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB（The Movie Database）</a>。<br><b>This product uses the TMDB API but is not endorsed or certified by TMDB.</b></p></div>
-  <p>「在哪裡看」的串流平台資料由 <a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a> 提供。</p>
+  <p>「在哪裡看」的串流平台資料由 <a href="https://www.justwatch.com/tw" target="_blank" rel="noopener">JustWatch</a> 提供；myVideo、friDay影音、Hami Video 的上架資訊由追劇雷達每天從各平台公開頁面整理，可能有延遲，請以平台網站為準。</p>
   <p>官方榜的名次來自各平台公開的排行榜頁面，每天收集兩次，以各平台網站公布為準：</p><ul>${srcs||'<li>Netflix Top 10、myVideo、friDay影音、Hami Video</li>'}</ul>
   <p class="meta">各平台名稱與商標屬於其所有者，本 App 與這些平台沒有合作或從屬關係。</p>
   <h2>設定</h2>
