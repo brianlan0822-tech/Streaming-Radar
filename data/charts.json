@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10 11:05",
+ "updated": "2026-12-10 12:04",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
-   "id": "netflix",
-   "name": "Netflix",
+   "id": "netflix-tw",
+   "name": "Netflix 台灣",
    "period": "2026-11-30 ～ 2026-12-06（每週二公布）",
    "source": "https://www.netflix.com/tudum/top10/taiwan",
    "boards": [
@@ -141,9 +141,434 @@
      ]
     }
    ],
-   "status": "stale",
-   "fetched": "2026-12-10 10:21",
-   "error": "下載 Netflix 資料失敗：IncompleteRead(33499040 bytes read, 135126 more expected)"
+   "status": "ok",
+   "fetched": "2026-12-10 12:04"
+  },
+  {
+   "id": "netflix-us",
+   "name": "Netflix 美國",
+   "period": "2026-11-30 ～ 2026-12-06（每週二公布）",
+   "source": "https://www.netflix.com/tudum/top10/united-states",
+   "boards": [
+    {
+     "name": "電影",
+     "kind": "movie",
+     "items": [
+      {
+       "rank": 1,
+       "title": "The Super Mario Galaxy Movie",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 2,
+       "title": "In a Holidaze",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 3,
+       "title": "Dr. Seuss' The Grinch",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 4,
+       "title": "The Peanuts Movie",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 5,
+       "title": "The Mosquito Bowl",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 6,
+       "title": "The Kitchen",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 7,
+       "title": "Shrek",
+       "season": null,
+       "weeks": 23
+      },
+      {
+       "rank": 8,
+       "title": "All for Christmas",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 9,
+       "title": "The Good Liar",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 10,
+       "title": "Steps",
+       "season": null,
+       "weeks": 3
+      }
+     ]
+    },
+    {
+     "name": "影集",
+     "kind": "tv",
+     "items": [
+      {
+       "rank": 1,
+       "title": "The Hunting Wives",
+       "season": "The Hunting Wives: Season 2",
+       "weeks": 2
+      },
+      {
+       "rank": 2,
+       "title": "Trinity",
+       "season": "Trinity: Season 1",
+       "weeks": 1
+      },
+      {
+       "rank": 3,
+       "title": "Collect & Praise",
+       "season": "Collect & Praise: Season 1",
+       "weeks": 1
+      },
+      {
+       "rank": 4,
+       "title": "The Trials of Karen Read",
+       "season": "The Trials of Karen Read: Season 1",
+       "weeks": 2
+      },
+      {
+       "rank": 5,
+       "title": "The Hunting Wives",
+       "season": "The Hunting Wives: Season 1",
+       "weeks": 8
+      },
+      {
+       "rank": 6,
+       "title": "Pride and Prejudice",
+       "season": "Pride and Prejudice: Limited Series",
+       "weeks": 1
+      },
+      {
+       "rank": 7,
+       "title": "Salish's 12 Games of Christmas",
+       "season": "Salish's 12 Games of Christmas: Season 1",
+       "weeks": 2
+      },
+      {
+       "rank": 8,
+       "title": "Danny Go!",
+       "season": "Danny Go!: Season 3",
+       "weeks": 2
+      },
+      {
+       "rank": 9,
+       "title": "Raw",
+       "season": "Raw: November 30, 2026",
+       "weeks": 1
+      },
+      {
+       "rank": 10,
+       "title": "The Body",
+       "season": "The Body: Season 1",
+       "weeks": 4
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10 12:04"
+  },
+  {
+   "id": "netflix-jp",
+   "name": "Netflix 日本",
+   "period": "2026-11-30 ～ 2026-12-06（每週二公布）",
+   "source": "https://www.netflix.com/tudum/top10/japan",
+   "boards": [
+    {
+     "name": "電影",
+     "kind": "movie",
+     "items": [
+      {
+       "rank": 1,
+       "title": "I Don't Know You,",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 2,
+       "title": "My Crazy Feminist Girlfriend",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 3,
+       "title": "The Roundup: No Way Out",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 4,
+       "title": "#Iwilltellyouthetruth",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 5,
+       "title": "Blacklight",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 6,
+       "title": "One Year to Live, Buy a Man",
+       "season": null,
+       "weeks": 5
+      },
+      {
+       "rank": 7,
+       "title": "Men of Plastic",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 8,
+       "title": "The Final Piece",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 9,
+       "title": "Stolen Identity Final Hacking Game",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 10,
+       "title": "Badboys -the Movie-",
+       "season": null,
+       "weeks": 1
+      }
+     ]
+    },
+    {
+     "name": "影集",
+     "kind": "tv",
+     "items": [
+      {
+       "rank": 1,
+       "title": "HONEY TRAP",
+       "season": "HONEY TRAP: Season 1",
+       "weeks": 1
+      },
+      {
+       "rank": 2,
+       "title": "Fool Night",
+       "season": "Fool Night: Season 1",
+       "weeks": 2
+      },
+      {
+       "rank": 3,
+       "title": "Extraordinary Attorney Minami",
+       "season": "Extraordinary Attorney Minami: Season 1",
+       "weeks": 7
+      },
+      {
+       "rank": 4,
+       "title": "LOST10",
+       "season": "LOST10: Season 1",
+       "weeks": 8
+      },
+      {
+       "rank": 5,
+       "title": "Picturelogue ～Escape From Oogiri Labyrinth～",
+       "season": "Picturelogue ～Escape From Oogiri Labyrinth～: Season 1",
+       "weeks": 2
+      },
+      {
+       "rank": 6,
+       "title": "The Apothecary Diaries",
+       "season": "The Apothecary Diaries: Season 3",
+       "weeks": 9
+      },
+      {
+       "rank": 7,
+       "title": "Vivant",
+       "season": "Vivant: Season 1",
+       "weeks": 21
+      },
+      {
+       "rank": 8,
+       "title": "The Blue Road",
+       "season": "The Blue Road: Limited Series",
+       "weeks": 3
+      },
+      {
+       "rank": 9,
+       "title": "Firefly Wedding",
+       "season": "Firefly Wedding: Season 1",
+       "weeks": 7
+      },
+      {
+       "rank": 10,
+       "title": "Last One Standing",
+       "season": "Last One Standing: Season 4",
+       "weeks": 4
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10 12:04"
+  },
+  {
+   "id": "netflix-kr",
+   "name": "Netflix 韓國",
+   "period": "2026-11-30 ～ 2026-12-06（每週二公布）",
+   "source": "https://www.netflix.com/tudum/top10/south-korea",
+   "boards": [
+    {
+     "name": "電影",
+     "kind": "movie",
+     "items": [
+      {
+       "rank": 1,
+       "title": "OK! Madam: Bon Voyage",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 2,
+       "title": "The Journey to Gyeong-ju",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 3,
+       "title": "Spider-Man: Brand New Day",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 4,
+       "title": "Possible Love",
+       "season": null,
+       "weeks": 5
+      },
+      {
+       "rank": 5,
+       "title": "The Hunchback, Soul of Paris",
+       "season": null,
+       "weeks": 1
+      },
+      {
+       "rank": 6,
+       "title": "The Mosquito Bowl",
+       "season": null,
+       "weeks": 2
+      },
+      {
+       "rank": 7,
+       "title": "Christmas Carol",
+       "season": null,
+       "weeks": 5
+      },
+      {
+       "rank": 8,
+       "title": "In the Grey",
+       "season": null,
+       "weeks": 3
+      },
+      {
+       "rank": 9,
+       "title": "Steps",
+       "season": null,
+       "weeks": 3
+      },
+      {
+       "rank": 10,
+       "title": "Mantis",
+       "season": null,
+       "weeks": 10
+      }
+     ]
+    },
+    {
+     "name": "影集",
+     "kind": "tv",
+     "items": [
+      {
+       "rank": 1,
+       "title": "Good Partner",
+       "season": "Good Partner: Season 2",
+       "weeks": 3
+      },
+      {
+       "rank": 2,
+       "title": "100 Days of Deception",
+       "season": "100 Days of Deception: Limited Series",
+       "weeks": 9
+      },
+      {
+       "rank": 3,
+       "title": "The Blue Road",
+       "season": "The Blue Road: Limited Series",
+       "weeks": 3
+      },
+      {
+       "rank": 4,
+       "title": "Nine to Six",
+       "season": "Nine to Six: Season1",
+       "weeks": 2
+      },
+      {
+       "rank": 5,
+       "title": "The Day",
+       "season": "The Day 2026",
+       "weeks": 1
+      },
+      {
+       "rank": 6,
+       "title": "Sword & Silence",
+       "season": "Sword & Silence: Season 1",
+       "weeks": 4
+      },
+      {
+       "rank": 7,
+       "title": "Gift",
+       "season": "Gift: Limited Series",
+       "weeks": 1
+      },
+      {
+       "rank": 8,
+       "title": "I am Solo",
+       "season": "I am Solo: Part 34",
+       "weeks": 9
+      },
+      {
+       "rank": 9,
+       "title": "The Devil's Plan B",
+       "season": "The Devil's Plan B: Season 1",
+       "weeks": 3
+      },
+      {
+       "rank": 10,
+       "title": "The Devil's Plan",
+       "season": "The Devil's Plan: Season 3",
+       "weeks": 4
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10 12:04"
   },
   {
    "id": "myvideo",
@@ -433,7 +858,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 11:05"
+   "fetched": "2026-12-10 12:04"
   },
   {
    "id": "friday",
@@ -1211,7 +1636,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 11:05"
+   "fetched": "2026-12-10 12:04"
   },
   {
    "id": "hami",
@@ -1501,7 +1926,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-10 11:05"
+   "fetched": "2026-12-10 12:04"
   }
  ]
 }
