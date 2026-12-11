@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:58",
+ "updated": "2026-12-11 22:59",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "netflix-us",
@@ -524,7 +524,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "netflix-jp",
@@ -786,7 +786,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "netflix-kr",
@@ -1048,7 +1048,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "myvideo",
@@ -1558,7 +1558,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   },
   {
    "id": "hami",
@@ -3575,6 +3575,17 @@
       },
       {
        "rank": 8,
+       "title": "屍速禁區",
+       "url": "https://hamivideo.hinet.net/product/334241.do?cs=1",
+       "tmdb": {
+        "id": 1375646,
+        "media_type": "movie",
+        "title": "屍速禁區",
+        "poster_path": "/9XHBlpDp9c60uNlhMyjMOymsCAn.jpg"
+       }
+      },
+      {
+       "rank": 9,
        "title": "野獸之心",
        "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
        "tmdb": {
@@ -3582,17 +3593,6 @@
         "media_type": "movie",
         "title": "野獸之心",
         "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
-       }
-      },
-      {
-       "rank": 9,
-       "title": "哈利波特：神秘的魔法石",
-       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1",
-       "tmdb": {
-        "id": 671,
-        "media_type": "movie",
-        "title": "哈利波特：神秘的魔法石",
-        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
        }
       },
       {
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-11 10:58"
+   "fetched": "2026-12-11 22:59"
   }
  ]
 }
