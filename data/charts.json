@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 10:59",
+ "updated": "2026-12-13 22:35",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "netflix-us",
@@ -524,7 +524,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "netflix-jp",
@@ -786,7 +786,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "netflix-kr",
@@ -1048,7 +1048,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "myvideo",
@@ -1558,7 +1558,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "friday",
@@ -3031,7 +3031,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   },
   {
    "id": "hami",
@@ -3536,17 +3536,6 @@
       },
       {
        "rank": 4,
-       "title": "真愛每一天",
-       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
-       "tmdb": {
-        "id": 122906,
-        "media_type": "movie",
-        "title": "真愛每一天",
-        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
-       }
-      },
-      {
-       "rank": 5,
        "title": "野獸之心",
        "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
        "tmdb": {
@@ -3554,6 +3543,17 @@
         "media_type": "movie",
         "title": "野獸之心",
         "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
+       }
+      },
+      {
+       "rank": 5,
+       "title": "真愛每一天",
+       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
+       "tmdb": {
+        "id": 122906,
+        "media_type": "movie",
+        "title": "真愛每一天",
+        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
        }
       },
       {
@@ -3591,24 +3591,24 @@
       },
       {
        "rank": 9,
-       "title": "傲慢與偏見",
-       "url": "https://hamivideo.hinet.net/product/210235.do?cs=1",
+       "title": "哈利波特：消失的密室",
+       "url": "https://hamivideo.hinet.net/product/99815.do?cs=1",
        "tmdb": {
-        "id": 4348,
+        "id": 672,
         "media_type": "movie",
-        "title": "傲慢與偏見",
-        "poster_path": "/gUKrIgoHHb5noFaTuD1qYBna9A1.jpg"
+        "title": "哈利波特：消失的密室",
+        "poster_path": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg"
        }
       },
       {
        "rank": 10,
-       "title": "哈利波特：火盃的考驗",
-       "url": "https://hamivideo.hinet.net/product/99818.do?cs=1",
+       "title": "蜘蛛人：重生日",
+       "url": "https://hamivideo.hinet.net/product/340279.do?cs=1",
        "tmdb": {
-        "id": 674,
+        "id": 969681,
         "media_type": "movie",
-        "title": "哈利波特：火盃的考驗",
-        "poster_path": "/hJjJ6kvcJkWkFc2gfgvwsLTDoGs.jpg"
+        "title": "蜘蛛人：重生日",
+        "poster_path": "/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg"
        }
       }
      ],
@@ -3616,7 +3616,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-13 10:59"
+   "fetched": "2026-12-13 22:35"
   }
  ]
 }
