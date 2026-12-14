@@ -919,19 +919,19 @@
 },
 "tv:童話的逆襲-第一部": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:汪汪隊立大功：高空噴射救援": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:汪汪隊立大功特輯：極速賽車救援": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:鯊魚寶寶玩具車": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:小海螺與大鯨魚": {
 "m": null,
@@ -943,11 +943,11 @@
 },
 "tv:醫生鯊魚寶寶的醫院遊戲": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:週末最強大 第二季 第12集": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:藍色星球III": {
 "m": {
@@ -960,7 +960,7 @@
 },
 "tv:週末最強大 第二季 第13集": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:我獨自生活 第617集": {
 "m": null,
@@ -968,7 +968,7 @@
 },
 "tv:我獨自生活 第674集": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:傑米的終極燒烤 第一季": {
 "m": null,
@@ -976,11 +976,11 @@
 },
 "tv:貝爾荒野求生全明星 第一季": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:小姐不熙娣 第1075集": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:天才衝衝衝 第八十季": {
 "m": {
@@ -1177,7 +1177,7 @@
 },
 "movie:殺手不開槍": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "movie:陽光女子合唱團": {
 "m": {
@@ -1478,7 +1478,7 @@
 },
 "tv:末班車後，與上司在膠囊旅館傳遞微熱之夜": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:黑色五葉草Season 2": {
 "m": {
@@ -1598,8 +1598,13 @@
 "d": "2026-12-10"
 },
 "movie:超級天兵之機車班長": {
-"m": null,
-"d": "2026-12-10"
+"m": {
+"id": 555954,
+"media_type": "movie",
+"title": "超級天兵之機車班長",
+"poster_path": null
+},
+"d": "2026-12-14"
 },
 "movie:跟蹤": {
 "m": {
@@ -2033,7 +2038,7 @@
 },
 "tv:對於我來說過於刻薄的經紀人-秘書鎮 第二季": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-14"
 },
 "tv:豐臣兄弟！": {
 "m": {
@@ -29632,6 +29637,123 @@
 "media_type": "tv",
 "title": "櫻蘭高校男公關部",
 "poster_path": "/wm7TJa30o40aSRhFXByShMi0BTx.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:10間敢死隊": {
+"m": {
+"id": 1492501,
+"media_type": "movie",
+"title": "10間敢死隊",
+"poster_path": "/pQOBGnCQoosi9VnlRsP8aEYPM9t.jpg"
+},
+"d": "2026-12-14"
+},
+"tv:安寶": {
+"m": {
+"id": 338600,
+"media_type": "tv",
+"title": "你的保安 李寶安",
+"poster_path": "/vyTq40Yadws6gOYRFH9Rzb6qdEK.jpg"
+},
+"d": "2026-12-14"
+},
+"tv:Love Me to Hurt Me 愛恨交織": {
+"m": {
+"id": 330168,
+"media_type": "tv",
+"title": "愛恨交織",
+"poster_path": "/jlilcOmW7gnWRHAiKynUJC4jXlS.jpg"
+},
+"d": "2026-12-14"
+},
+"tv:是偶然嗎？": {
+"m": {
+"id": 211065,
+"media_type": "tv",
+"title": "是偶然嗎?",
+"poster_path": "/qJ1tDqce6mb43Q9U6X6COoUq6LN.jpg"
+},
+"d": "2026-12-14"
+},
+"tv:我家的弟弟們真是讓您費心了": {
+"m": {
+"id": 307585,
+"media_type": "tv",
+"title": "我家的弟弟們真是讓您費心了",
+"poster_path": "/v1N1TEfAKdaPAsiJ0RwxMBYmRCU.jpg"
+},
+"d": "2026-12-14"
+},
+"tv:桃源暗鬼：日光·華嚴瀑布篇": {
+"m": {
+"id": 253811,
+"media_type": "tv",
+"title": "桃源暗鬼",
+"poster_path": "/aVG8MTcg6MdTPlbs3S5w5L2enSI.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:哆啦A夢：大雄與恐龍騎士": {
+"m": {
+"id": 72565,
+"media_type": "movie",
+"title": "哆啦A夢：大雄與恐龍騎士",
+"poster_path": "/lV6D2XMB1PfY0hopBqjGEtd1CoX.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:新次元！蠟筆小新電影超能力大決戰～飛吧！手卷壽司～": {
+"m": {
+"id": 1059572,
+"media_type": "movie",
+"title": "新次元！蠟筆小新電影超能力大決戰～飛吧！手卷壽司～",
+"poster_path": "/6BfZoGPwbj75I9Xc6jupvWgi7yE.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:蠟筆小新：黃金間諜大作戰": {
+"m": {
+"id": 163754,
+"media_type": "movie",
+"title": "蠟筆小新：黃金間諜大作戰",
+"poster_path": "/2keXWIvdUCboSi7nJEVrUhsUhES.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:哆啦A夢：大雄的人魚大海戰": {
+"m": {
+"id": 86184,
+"media_type": "movie",
+"title": "電影哆啦A夢：大雄的人魚大海戰",
+"poster_path": "/8MY9W4SG6CXe0fLQOCT9VooYgFJ.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:追殺武娘": {
+"m": {
+"id": 1127674,
+"media_type": "movie",
+"title": "追殺武娘",
+"poster_path": "/7dv3dacIywfBQc4Ba9PrC32w2Ne.jpg"
+},
+"d": "2026-12-14"
+},
+"movie:天使的復仇": {
+"m": {
+"id": 236242,
+"media_type": "movie",
+"title": "天使的復仇",
+"poster_path": "/p4FZKjzXJ9oWHBtfKFGRA05FNyX.jpg"
+},
+"d": "2026-12-14"
+},
+"mixed:國家元首": {
+"m": {
+"id": 749170,
+"media_type": "movie",
+"title": "國家元首",
+"poster_path": "/shTDTFuS9UgvyXcU1xl3ProTylw.jpg"
 },
 "d": "2026-12-14"
 }
