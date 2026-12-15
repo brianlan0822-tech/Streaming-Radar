@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 10:57",
+ "updated": "2026-12-15 23:03",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "netflix-us",
@@ -524,7 +524,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "netflix-jp",
@@ -786,7 +786,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "netflix-kr",
@@ -1048,7 +1048,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "myvideo",
@@ -1558,7 +1558,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   },
   {
    "id": "hami",
@@ -3575,17 +3575,6 @@
       },
       {
        "rank": 8,
-       "title": "傲慢與偏見",
-       "url": "https://hamivideo.hinet.net/product/210235.do?cs=1",
-       "tmdb": {
-        "id": 4348,
-        "media_type": "movie",
-        "title": "傲慢與偏見",
-        "poster_path": "/gUKrIgoHHb5noFaTuD1qYBna9A1.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "屍速禁區",
        "url": "https://hamivideo.hinet.net/product/334241.do?cs=1",
        "tmdb": {
@@ -3593,6 +3582,17 @@
         "media_type": "movie",
         "title": "屍速禁區",
         "poster_path": "/9XHBlpDp9c60uNlhMyjMOymsCAn.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "傲慢與偏見",
+       "url": "https://hamivideo.hinet.net/product/210235.do?cs=1",
+       "tmdb": {
+        "id": 4348,
+        "media_type": "movie",
+        "title": "傲慢與偏見",
+        "poster_path": "/gUKrIgoHHb5noFaTuD1qYBna9A1.jpg"
        }
       },
       {
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-15 10:57"
+   "fetched": "2026-12-15 23:03"
   }
  ]
 }
