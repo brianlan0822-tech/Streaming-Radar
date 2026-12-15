@@ -939,7 +939,7 @@
 },
 "tv:碰碰狐超級救援隊": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-15"
 },
 "tv:醫生鯊魚寶寶的醫院遊戲": {
 "m": null,
@@ -12756,7 +12756,7 @@
 },
 "tv:碰碰狐和鯊魚寶寶：宇宙大冒險": {
 "m": null,
-"d": "2026-12-11"
+"d": "2026-12-15"
 },
 "tv:跟貝貝彬一起來跳舞": {
 "m": null,
@@ -12768,11 +12768,11 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季 第9集": {
 "m": null,
-"d": "2026-12-11"
+"d": "2026-12-15"
 },
 "tv:葛雷漢諾頓秀 第三十四季": {
 "m": null,
-"d": "2026-12-11"
+"d": "2026-12-15"
 },
 "movie:紐倫堡": {
 "m": {
@@ -12879,7 +12879,7 @@
 },
 "movie:精彩旅程【奧德賽】": {
 "m": null,
-"d": "2026-12-11"
+"d": "2026-12-15"
 },
 "movie:角頭": {
 "m": {
@@ -35254,6 +35254,94 @@
 "media_type": "movie",
 "title": "鳳梧洞戰役",
 "poster_path": "/pHELwDxlWrmRldTgrTbDUn9iSMS.jpg"
+},
+"d": "2026-12-15"
+},
+"movie:惡爸警探": {
+"m": {
+"id": 64845,
+"media_type": "movie",
+"title": "惡爸警探",
+"poster_path": "/xbdOjufB7FYdcDHYs7HIBmUETWg.jpg"
+},
+"d": "2026-12-15"
+},
+"tv:超級蟲蟲": {
+"m": null,
+"d": "2026-12-15"
+},
+"tv:葛雷漢諾頓秀 第三十四季 第11集": {
+"m": null,
+"d": "2026-12-15"
+},
+"tv:天才衝衝衝 第八十季 第1042集": {
+"m": null,
+"d": "2026-12-15"
+},
+"tv:驚人的星期六": {
+"m": {
+"id": 78648,
+"media_type": "tv",
+"title": "驚人的星期六",
+"poster_path": "/y2LiJ7NZeOJyMiomaB6Yl2p9rJK.jpg"
+},
+"d": "2026-12-15"
+},
+"tv:赤裸的心": {
+"m": {
+"id": 333068,
+"media_type": "tv",
+"title": "赤裸的心",
+"poster_path": "/4qVBhYJttr3bL578rYfrbJGHaKz.jpg"
+},
+"d": "2026-12-15"
+},
+"tv:魔法★探險家": {
+"m": {
+"id": 335194,
+"media_type": "tv",
+"title": "魔法★探險家",
+"poster_path": "/7V70UHOfMRef1vlsNX396MJQMmT.jpg"
+},
+"d": "2026-12-15"
+},
+"tv:學生會也有洞！": {
+"m": {
+"id": 283938,
+"media_type": "tv",
+"title": "學生會也有洞！",
+"poster_path": "/4EgNPER5TRh2wrfM59gQF2BJGze.jpg"
+},
+"d": "2026-12-15"
+},
+"movie:四月物語": {
+"m": {
+"id": 72933,
+"media_type": "movie",
+"title": "四月物語",
+"poster_path": "/mnCYaCdZQdGuLKGL8OTH3QkIqPw.jpg"
+},
+"d": "2026-12-15"
+},
+"movie:名偵探柯南－紅之校外旅行 鮮紅篇和戀紅篇": {
+"m": null,
+"d": "2026-12-15"
+},
+"movie:劇場版 排球少年！！ 垃圾場的決戰": {
+"m": {
+"id": 1012201,
+"media_type": "movie",
+"title": "劇場版 排球少年!! 垃圾場的決戰",
+"poster_path": "/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg"
+},
+"d": "2026-12-15"
+},
+"movie:黃河水怪": {
+"m": {
+"id": 1316705,
+"media_type": "movie",
+"title": "黃河水怪",
+"poster_path": "/d70NGmVWduVD9hAEcsCYsuD2Zvm.jpg"
 },
 "d": "2026-12-15"
 }
