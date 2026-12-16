@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 10:08",
+ "updated": "2026-12-16 22:09",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -256,8 +256,9 @@
      ]
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "status": "stale",
+   "fetched": "2026-12-16 10:08",
+   "error": "下載 Netflix 資料失敗：IncompleteRead(33689521 bytes read, 66590 more expected)"
   },
   {
    "id": "netflix-us",
@@ -518,8 +519,9 @@
      ]
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "status": "stale",
+   "fetched": "2026-12-16 10:08",
+   "error": "下載 Netflix 資料失敗：IncompleteRead(33696880 bytes read, 59231 more expected)"
   },
   {
    "id": "netflix-jp",
@@ -776,7 +778,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "fetched": "2026-12-16 22:09"
   },
   {
    "id": "netflix-kr",
@@ -1038,7 +1040,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "fetched": "2026-12-16 22:09"
   },
   {
    "id": "myvideo",
@@ -1548,7 +1550,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "fetched": "2026-12-16 22:09"
   },
   {
    "id": "friday",
@@ -3016,7 +3018,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "fetched": "2026-12-16 22:09"
   },
   {
    "id": "hami",
@@ -3587,13 +3589,13 @@
       },
       {
        "rank": 10,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
+       "title": "哈利波特：消失的密室",
+       "url": "https://hamivideo.hinet.net/product/99815.do?cs=1",
        "tmdb": {
-        "id": 1101412,
+        "id": 672,
         "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
+        "title": "哈利波特：消失的密室",
+        "poster_path": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg"
        }
       }
      ],
@@ -3601,7 +3603,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-16 10:08"
+   "fetched": "2026-12-16 22:09"
   }
  ]
 }
