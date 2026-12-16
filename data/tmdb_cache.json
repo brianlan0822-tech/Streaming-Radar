@@ -1850,7 +1850,7 @@
 },
 "movie:鐵拳校園": {
 "m": null,
-"d": "2026-12-10"
+"d": "2026-12-16"
 },
 "movie:精彩預告【奧德賽】": {
 "m": null,
@@ -18832,7 +18832,7 @@
 },
 "tv:環遊世界大冒險 第六季": {
 "m": null,
-"d": "2026-12-12"
+"d": "2026-12-16"
 },
 "tv:週末最強大 第二季": {
 "m": null,
@@ -40803,6 +40803,274 @@
 },
 "strict:mixed:一拳超人(國語版) 第二季 15": {
 "m": null,
+"d": "2026-12-16"
+},
+"movie:Log in Survival Verdict": {
+"m": null,
+"d": "2026-12-16"
+},
+"movie:The Lychee Road": {
+"m": {
+"id": 1356587,
+"media_type": "movie",
+"title": "長安的荔枝",
+"poster_path": "/S8XM9nknYxBHCp1AO1TNpqwRzo.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Nobody": {
+"m": {
+"id": 615457,
+"media_type": "movie",
+"title": "無名弒",
+"poster_path": "/1FILqyN6vhfFPA1pAUz5j68ARMG.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Bad Day": {
+"m": {
+"id": 1515392,
+"media_type": "movie",
+"title": "鳥日子的小心願",
+"poster_path": "/1wKvphyZnAUqkW7mbh3DWm9zSH.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:Tantara": {
+"m": {
+"id": 256726,
+"media_type": "tv",
+"title": "夢響年代",
+"poster_path": "/wWsnm8H9BIshqiwRhdpm0eUSEGV.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:Special Ops: Lioness": {
+"m": {
+"id": 113962,
+"media_type": "tv",
+"title": "特種部隊：母獅",
+"poster_path": "/rl7ATWqKBKJQn7gZFDtQFWHDNm7.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Gifted": {
+"m": {
+"id": 400928,
+"media_type": "movie",
+"title": "天才的禮物",
+"poster_path": "/ncwNRnd4OmOBMn3ura1olw0bDEI.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:The Secret Life of Bees": {
+"m": {
+"id": 12837,
+"media_type": "movie",
+"title": "The Secret Life of Bees",
+"poster_path": "/m1LGEeoYfc6crbfG8WmTKg9SVqL.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Shrek 2": {
+"m": {
+"id": 809,
+"media_type": "movie",
+"title": "史瑞克2",
+"poster_path": "/8C2UUdusew8s5EB0PqF17zCl0UL.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:The Murder of JonBenét Ramsey": {
+"m": {
+"id": 270596,
+"media_type": "tv",
+"title": "頭條背後：瓊貝妮拉姆齊謀殺案",
+"poster_path": "/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:Selling Sunset": {
+"m": {
+"id": 87826,
+"media_type": "tv",
+"title": "日落豪宅",
+"poster_path": "/tncy23LyA3OXsVmyH1tlqjvL7eF.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:2 Broke Girls": {
+"m": {
+"id": 39340,
+"media_type": "tv",
+"title": "破產姐妹花",
+"poster_path": "/nDaR6ojAUtypTlvfmwpqiBV3io7.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Himeanole": {
+"m": {
+"id": 394448,
+"media_type": "movie",
+"title": "白晝之雨",
+"poster_path": "/iCuct26JTBTUeDuouLWoLzFJkqb.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Sisu: Road to Revenge": {
+"m": {
+"id": 1223601,
+"media_type": "movie",
+"title": "黃金硬漢：殺出血路",
+"poster_path": "/zYgVuiiqqMQ0MXxrwvYDJgqudR3.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Flight Risk": {
+"m": {
+"id": 1126166,
+"media_type": "movie",
+"title": "失速機劫",
+"poster_path": "/lnrUlIJD0fJbyCLbxxDXwkCDuyc.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:The Back of Shadow": {
+"m": {
+"id": 660064,
+"media_type": "movie",
+"title": "影裏",
+"poster_path": "/oArB1CRqcDpBWcND5OJF8DAnclk.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:SixTONES MILESixTONES (STADIUM)": {
+"m": null,
+"d": "2026-12-16"
+},
+"tv:PoliticaLupin": {
+"m": {
+"id": 332261,
+"media_type": "tv",
+"title": "政界怪盜",
+"poster_path": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:The Ramparts of Ice": {
+"m": {
+"id": 283428,
+"media_type": "tv",
+"title": "冰之城牆",
+"poster_path": "/dkAeZYl7gb1WSDHrx2sPcztHBPO.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:Hope": {
+"m": {
+"id": 9715,
+"media_type": "movie",
+"title": "真愛告白",
+"poster_path": "/6PRFM09xjGSWpXObW87CT5JELGJ.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:How to Train Your Dragon": {
+"m": {
+"id": 10191,
+"media_type": "movie",
+"title": "馴龍高手",
+"poster_path": "/okfQuNee1htOHTwst96H7swPco6.jpg"
+},
+"d": "2026-12-16"
+},
+"tv:她似巫山": {
+"m": {
+"id": 319087,
+"media_type": "tv",
+"title": "她似巫山",
+"poster_path": "/u0OI3mZPgcGGYOOZls6lPARHmFR.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:我的放電學妹": {
+"m": {
+"id": 363211,
+"media_type": "movie",
+"title": "我的放電學妹",
+"poster_path": "/t2BT1zVrbfmnjlq7vPVdNXBPVLI.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:普通的孩子": {
+"m": {
+"id": 1476988,
+"media_type": "movie",
+"title": "普通的孩子",
+"poster_path": "/3rNTtnQGU8dq4YBNqdiXVE5fc9E.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:FIGHTING！女孩們": {
+"m": {
+"id": 1091051,
+"media_type": "movie",
+"title": "Fighting！女孩們",
+"poster_path": "/o7ARPm95Onq7KVJYAx2TgYPSYzn.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:我要大聲唱": {
+"m": null,
+"d": "2026-12-16"
+},
+"movie:戀愛中感動禁止": {
+"m": {
+"id": 949648,
+"media_type": "movie",
+"title": "戀愛中感動禁止",
+"poster_path": "/1DrpXbTS77u0xWjMdcIk9HtVKKB.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:哆啦A夢：大雄在魔界大冒險": {
+"m": {
+"id": 161699,
+"media_type": "movie",
+"title": "哆啦A夢：大雄在魔界大冒險",
+"poster_path": "/upLkOiv3MR4DR6guGaL2fO0H2D9.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:艾曼紐1984": {
+"m": {
+"id": 24402,
+"media_type": "movie",
+"title": "艾曼紐",
+"poster_path": "/txdv53KCK59LXeQI9UpmZW01hw0.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:名偵探柯南 灰原哀物語〜黑鐵的神祕列車〜": {
+"m": null,
+"d": "2026-12-16"
+},
+"movie:名偵探柯南：緋色的不在場證明": {
+"m": {
+"id": 801293,
+"media_type": "movie",
+"title": "名偵探柯南：緋色的不在場證明",
+"poster_path": "/zQbg5vBcGU6EjKbTMg3fCgMx5yK.jpg"
+},
+"d": "2026-12-16"
+},
+"movie:墜2": {
+"m": {
+"id": 1101412,
+"media_type": "movie",
+"title": "墜2",
+"poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
+},
 "d": "2026-12-16"
 }
 }
