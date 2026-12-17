@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 10:00",
+ "updated": "2026-12-17 22:10",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -257,7 +257,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "netflix-jp",
@@ -776,7 +776,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "netflix-kr",
@@ -1038,7 +1038,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "myvideo",
@@ -1052,7 +1052,7 @@
       {
        "rank": 1,
        "title": "冰雪極限",
-       "url": "https://www.myvideo.net.tw/details/0/453791",
+       "url": "https://www.myvideo.net.tw/details/0/453791/",
        "tmdb": {
         "id": 889395,
         "media_type": "movie",
@@ -1063,7 +1063,7 @@
       {
        "rank": 2,
        "title": "10間敢死隊",
-       "url": "https://www.myvideo.net.tw/details/0/452219",
+       "url": "https://www.myvideo.net.tw/details/0/452219/",
        "tmdb": {
         "id": 1492501,
         "media_type": "movie",
@@ -1074,7 +1074,7 @@
       {
        "rank": 3,
        "title": "惡爸警探",
-       "url": "https://www.myvideo.net.tw/details/0/452215",
+       "url": "https://www.myvideo.net.tw/details/0/452215/",
        "tmdb": {
         "id": 64845,
         "media_type": "movie",
@@ -1085,7 +1085,7 @@
       {
        "rank": 4,
        "title": "天眼浩劫",
-       "url": "https://www.myvideo.net.tw/details/0/446757",
+       "url": "https://www.myvideo.net.tw/details/0/446757/",
        "tmdb": {
         "id": 1290821,
         "media_type": "movie",
@@ -1096,7 +1096,7 @@
       {
        "rank": 5,
        "title": "電影哆啦A夢：大雄的繪畫世界物語",
-       "url": "https://www.myvideo.net.tw/details/0/446747",
+       "url": "https://www.myvideo.net.tw/details/0/446747/",
        "tmdb": {
         "id": 1372489,
         "media_type": "movie",
@@ -1107,7 +1107,7 @@
       {
        "rank": 6,
        "title": "NO GOOD！歐吉桑",
-       "url": "https://www.myvideo.net.tw/details/0/452226",
+       "url": "https://www.myvideo.net.tw/details/0/452226/",
        "tmdb": {
         "id": 1509802,
         "media_type": "movie",
@@ -1118,7 +1118,7 @@
       {
        "rank": 7,
        "title": "哪吒之魔童鬧海",
-       "url": "https://www.myvideo.net.tw/details/0/443739",
+       "url": "https://www.myvideo.net.tw/details/0/443739/",
        "tmdb": {
         "id": 980477,
         "media_type": "movie",
@@ -1129,7 +1129,7 @@
       {
        "rank": 8,
        "title": "哭悲",
-       "url": "https://www.myvideo.net.tw/details/0/351303",
+       "url": "https://www.myvideo.net.tw/details/0/351303/",
        "tmdb": {
         "id": 776797,
         "media_type": "movie",
@@ -1140,7 +1140,7 @@
       {
        "rank": 9,
        "title": "超級瑪利歐兄弟電影版 (4K杜比)",
-       "url": "https://www.myvideo.net.tw/details/0/376717",
+       "url": "https://www.myvideo.net.tw/details/0/376717/",
        "tmdb": {
         "id": 502356,
         "media_type": "movie",
@@ -1151,7 +1151,7 @@
       {
        "rank": 10,
        "title": "飢餓遊戲：鳴鳥與游蛇之歌",
-       "url": "https://www.myvideo.net.tw/details/0/387221",
+       "url": "https://www.myvideo.net.tw/details/0/387221/",
        "tmdb": {
         "id": 695721,
         "media_type": "movie",
@@ -1168,7 +1168,7 @@
       {
        "rank": 1,
        "title": "有愛我們床上談 (OTT版)",
-       "url": "https://www.myvideo.net.tw/details/3/35084",
+       "url": "https://www.myvideo.net.tw/details/3/35084/",
        "tmdb": {
         "id": 293142,
         "media_type": "tv",
@@ -1179,7 +1179,7 @@
       {
        "rank": 2,
        "title": "好搭檔2",
-       "url": "https://www.myvideo.net.tw/details/3/34794",
+       "url": "https://www.myvideo.net.tw/details/3/34794/",
        "tmdb": {
         "id": 243761,
         "media_type": "tv",
@@ -1190,7 +1190,7 @@
       {
        "rank": 3,
        "title": "微醺大飯店1980s",
-       "url": "https://www.myvideo.net.tw/details/3/35139",
+       "url": "https://www.myvideo.net.tw/details/3/35139/",
        "tmdb": {
         "id": 290789,
         "media_type": "tv",
@@ -1201,7 +1201,7 @@
       {
        "rank": 4,
        "title": "庶女",
-       "url": "https://www.myvideo.net.tw/details/3/35238",
+       "url": "https://www.myvideo.net.tw/details/3/35238/",
        "tmdb": {
         "id": 342038,
         "media_type": "tv",
@@ -1212,7 +1212,7 @@
       {
        "rank": 5,
        "title": "有愛我們床上談(TV版)",
-       "url": "https://www.myvideo.net.tw/details/3/35069",
+       "url": "https://www.myvideo.net.tw/details/3/35069/",
        "tmdb": {
         "id": 293142,
         "media_type": "tv",
@@ -1223,7 +1223,7 @@
       {
        "rank": 6,
        "title": "好搭檔",
-       "url": "https://www.myvideo.net.tw/details/3/28006",
+       "url": "https://www.myvideo.net.tw/details/3/28006/",
        "tmdb": {
         "id": 243761,
         "media_type": "tv",
@@ -1234,7 +1234,7 @@
       {
        "rank": 7,
        "title": "她似巫山",
-       "url": "https://www.myvideo.net.tw/details/3/35275",
+       "url": "https://www.myvideo.net.tw/details/3/35275/",
        "tmdb": {
         "id": 319087,
         "media_type": "tv",
@@ -1245,7 +1245,7 @@
       {
        "rank": 8,
        "title": "警是個大佬",
-       "url": "https://www.myvideo.net.tw/details/3/35273",
+       "url": "https://www.myvideo.net.tw/details/3/35273/",
        "tmdb": {
         "id": 341265,
         "media_type": "tv",
@@ -1256,7 +1256,7 @@
       {
        "rank": 9,
        "title": "監所男子囚生記",
-       "url": "https://www.myvideo.net.tw/details/3/32079",
+       "url": "https://www.myvideo.net.tw/details/3/32079/",
        "tmdb": {
         "id": 301874,
         "media_type": "tv",
@@ -1267,7 +1267,7 @@
       {
        "rank": 10,
        "title": "不著邊際的你",
-       "url": "https://www.myvideo.net.tw/details/3/34427",
+       "url": "https://www.myvideo.net.tw/details/3/34427/",
        "tmdb": {
         "id": 334517,
         "media_type": "tv",
@@ -1284,7 +1284,7 @@
       {
        "rank": 1,
        "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-       "url": "https://www.myvideo.net.tw/details/3/34584",
+       "url": "https://www.myvideo.net.tw/details/3/34584/",
        "tmdb": {
         "id": 313346,
         "media_type": "tv",
@@ -1295,7 +1295,7 @@
       {
        "rank": 2,
        "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
-       "url": "https://www.myvideo.net.tw/details/3/34504",
+       "url": "https://www.myvideo.net.tw/details/3/34504/",
        "tmdb": {
         "id": 313068,
         "media_type": "tv",
@@ -1306,7 +1306,7 @@
       {
        "rank": 3,
        "title": "用【循環利息】強制收回借出的魔力",
-       "url": "https://www.myvideo.net.tw/details/3/34375",
+       "url": "https://www.myvideo.net.tw/details/3/34375/",
        "tmdb": {
         "id": 333622,
         "media_type": "tv",
@@ -1317,7 +1317,7 @@
       {
        "rank": 4,
        "title": "亂世千金倪亞．利斯頓轉生為嬌弱千金的弒神武人華麗無雙錄",
-       "url": "https://www.myvideo.net.tw/details/3/34377",
+       "url": "https://www.myvideo.net.tw/details/3/34377/",
        "tmdb": {
         "id": 312850,
         "media_type": "tv",
@@ -1328,7 +1328,7 @@
       {
        "rank": 5,
        "title": "凡人修仙傳 第五季",
-       "url": "https://www.myvideo.net.tw/details/3/33611",
+       "url": "https://www.myvideo.net.tw/details/3/33611/",
        "tmdb": {
         "id": 106449,
         "media_type": "tv",
@@ -1339,7 +1339,7 @@
       {
        "rank": 6,
        "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
-       "url": "https://www.myvideo.net.tw/details/3/34443",
+       "url": "https://www.myvideo.net.tw/details/3/34443/",
        "tmdb": {
         "id": 237150,
         "media_type": "tv",
@@ -1350,7 +1350,7 @@
       {
        "rank": 7,
        "title": "世界最強的魔女，就此開始",
-       "url": "https://www.myvideo.net.tw/details/3/34382",
+       "url": "https://www.myvideo.net.tw/details/3/34382/",
        "tmdb": {
         "id": 321518,
         "media_type": "tv",
@@ -1361,7 +1361,7 @@
       {
        "rank": 8,
        "title": "黑色五葉草 第二季",
-       "url": "https://www.myvideo.net.tw/details/3/34381",
+       "url": "https://www.myvideo.net.tw/details/3/34381/",
        "tmdb": {
         "id": 73223,
         "media_type": "tv",
@@ -1372,7 +1372,7 @@
       {
        "rank": 9,
        "title": "轉生哥布林有問題嗎？",
-       "url": "https://www.myvideo.net.tw/details/3/34564",
+       "url": "https://www.myvideo.net.tw/details/3/34564/",
        "tmdb": {
         "id": 316694,
         "media_type": "tv",
@@ -1383,7 +1383,7 @@
       {
        "rank": 10,
        "title": "和沒有信徒的女神大人一起攻略異世界",
-       "url": "https://www.myvideo.net.tw/details/3/34384",
+       "url": "https://www.myvideo.net.tw/details/3/34384/",
        "tmdb": {
         "id": 288588,
         "media_type": "tv",
@@ -1400,13 +1400,13 @@
       {
        "rank": 1,
        "title": "汪汪隊立大功：高空噴射救援",
-       "url": "https://www.myvideo.net.tw/details/0/438288",
+       "url": "https://www.myvideo.net.tw/details/0/438288/",
        "tmdb": null
       },
       {
        "rank": 2,
        "title": "妙妙犬布麗 第三季",
-       "url": "https://www.myvideo.net.tw/details/3/30546",
+       "url": "https://www.myvideo.net.tw/details/3/30546/",
        "tmdb": {
         "id": 82728,
         "media_type": "tv",
@@ -1417,7 +1417,7 @@
       {
        "rank": 3,
        "title": "妙妙犬布麗 第一季",
-       "url": "https://www.myvideo.net.tw/details/3/22189",
+       "url": "https://www.myvideo.net.tw/details/3/22189/",
        "tmdb": {
         "id": 82728,
         "media_type": "tv",
@@ -1428,13 +1428,13 @@
       {
        "rank": 4,
        "title": "汪汪隊立大功特輯：極速賽車救援",
-       "url": "https://www.myvideo.net.tw/details/0/403714",
+       "url": "https://www.myvideo.net.tw/details/0/403714/",
        "tmdb": null
       },
       {
        "rank": 5,
        "title": "妙妙犬布麗 第二季",
-       "url": "https://www.myvideo.net.tw/details/3/26031",
+       "url": "https://www.myvideo.net.tw/details/3/26031/",
        "tmdb": {
         "id": 82728,
         "media_type": "tv",
@@ -1445,31 +1445,31 @@
       {
        "rank": 6,
        "title": "童話的逆襲-第一部",
-       "url": "https://www.myvideo.net.tw/details/0/356835",
+       "url": "https://www.myvideo.net.tw/details/0/356835/",
        "tmdb": null
       },
       {
        "rank": 7,
        "title": "碰碰狐和鯊魚寶寶：宇宙大冒險",
-       "url": "https://www.myvideo.net.tw/details/0/402511",
+       "url": "https://www.myvideo.net.tw/details/0/402511/",
        "tmdb": null
       },
       {
        "rank": 8,
        "title": "鯊魚寶寶玩具車",
-       "url": "https://www.myvideo.net.tw/details/3/33613",
+       "url": "https://www.myvideo.net.tw/details/3/33613/",
        "tmdb": null
       },
       {
        "rank": 9,
        "title": "超級蟲蟲",
-       "url": "https://www.myvideo.net.tw/details/0/356809",
+       "url": "https://www.myvideo.net.tw/details/0/356809/",
        "tmdb": null
       },
       {
        "rank": 10,
        "title": "安寶",
-       "url": "https://www.myvideo.net.tw/details/3/28144",
+       "url": "https://www.myvideo.net.tw/details/3/28144/",
        "tmdb": {
         "id": 338600,
         "media_type": "tv",
@@ -1486,7 +1486,7 @@
       {
        "rank": 1,
        "title": "天才衝衝衝 第八十一季",
-       "url": "https://www.myvideo.net.tw/details/3/35349",
+       "url": "https://www.myvideo.net.tw/details/3/35349/",
        "tmdb": {
         "id": 48376,
         "media_type": "tv",
@@ -1497,7 +1497,7 @@
       {
        "rank": 2,
        "title": "藍色星球III",
-       "url": "https://www.myvideo.net.tw/details/3/34789",
+       "url": "https://www.myvideo.net.tw/details/3/34789/",
        "tmdb": {
         "id": 208929,
         "media_type": "tv",
@@ -1508,49 +1508,49 @@
       {
        "rank": 3,
        "title": "葛雷漢諾頓秀 第三十四季 第9集",
-       "url": "https://www.myvideo.net.tw/details/0/446850",
+       "url": "https://www.myvideo.net.tw/details/0/446850/",
        "tmdb": null
       },
       {
        "rank": 4,
        "title": "週末最強大 第二季 第13集",
-       "url": "https://www.myvideo.net.tw/details/0/440927",
+       "url": "https://www.myvideo.net.tw/details/0/440927/",
        "tmdb": null
       },
       {
        "rank": 5,
        "title": "葛雷漢諾頓秀 第三十四季 第11集",
-       "url": "https://www.myvideo.net.tw/details/0/456102",
+       "url": "https://www.myvideo.net.tw/details/0/456102/",
        "tmdb": null
       },
       {
        "rank": 6,
        "title": "葛雷漢諾頓秀 第三十四季",
-       "url": "https://www.myvideo.net.tw/details/3/34433",
+       "url": "https://www.myvideo.net.tw/details/3/34433/",
        "tmdb": null
       },
       {
        "rank": 7,
        "title": "貝爾荒野求生全明星 第一季",
-       "url": "https://www.myvideo.net.tw/details/3/35217",
+       "url": "https://www.myvideo.net.tw/details/3/35217/",
        "tmdb": null
       },
       {
        "rank": 8,
        "title": "我獨自生活 第675集",
-       "url": "https://www.myvideo.net.tw/details/0/442871",
+       "url": "https://www.myvideo.net.tw/details/0/442871/",
        "tmdb": null
       },
       {
        "rank": 9,
        "title": "週末最強大 第二季 第12集",
-       "url": "https://www.myvideo.net.tw/details/0/440928",
+       "url": "https://www.myvideo.net.tw/details/0/440928/",
        "tmdb": null
       },
       {
        "rank": 10,
        "title": "環遊世界大冒險 第六季",
-       "url": "https://www.myvideo.net.tw/details/3/34790",
+       "url": "https://www.myvideo.net.tw/details/3/34790/",
        "tmdb": null
       }
      ],
@@ -1558,7 +1558,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   },
   {
    "id": "hami",
@@ -3575,17 +3575,6 @@
       },
       {
        "rank": 8,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
-       "tmdb": {
-        "id": 1101412,
-        "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "屍速禁區",
        "url": "https://hamivideo.hinet.net/product/334241.do?cs=1",
        "tmdb": {
@@ -3596,14 +3585,25 @@
        }
       },
       {
-       "rank": 10,
-       "title": "傲慢與偏見",
-       "url": "https://hamivideo.hinet.net/product/210235.do?cs=1",
+       "rank": 9,
+       "title": "墜2",
+       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
        "tmdb": {
-        "id": 4348,
+        "id": 1101412,
         "media_type": "movie",
-        "title": "傲慢與偏見",
-        "poster_path": "/gUKrIgoHHb5noFaTuD1qYBna9A1.jpg"
+        "title": "墜2",
+        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "蜘蛛人：重生日",
+       "url": "https://hamivideo.hinet.net/product/340279.do?cs=1",
+       "tmdb": {
+        "id": 969681,
+        "media_type": "movie",
+        "title": "蜘蛛人：重生日",
+        "poster_path": "/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg"
        }
       }
      ],
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-17 10:00"
+   "fetched": "2026-12-17 22:10"
   }
  ]
 }
