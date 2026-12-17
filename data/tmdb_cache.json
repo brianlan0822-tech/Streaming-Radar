@@ -24347,7 +24347,7 @@
 },
 "tv:我獨自生活 第675集": {
 "m": null,
-"d": "2026-12-13"
+"d": "2026-12-17"
 },
 "movie:夢想出擊": {
 "m": {
@@ -24477,11 +24477,11 @@
 },
 "movie:喀布爾大行動": {
 "m": null,
-"d": "2026-12-13"
+"d": "2026-12-17"
 },
 "movie:追龍Ⅱ：賊王": {
 "m": null,
-"d": "2026-12-13"
+"d": "2026-12-17"
 },
 "movie:雞不可失": {
 "m": {
@@ -46416,6 +46416,78 @@
 },
 "strict:mixed:薩拉的單車夢": {
 "m": null,
+"d": "2026-12-17"
+},
+"movie:哭悲": {
+"m": {
+"id": 776797,
+"media_type": "movie",
+"title": "哭悲",
+"poster_path": "/d8Ip6MmPxeMAtNJtusbPaGCEsvh.jpg"
+},
+"d": "2026-12-17"
+},
+"tv:警是個大佬": {
+"m": {
+"id": 341265,
+"media_type": "tv",
+"title": "警是個大佬",
+"poster_path": "/iTMJykbJ8PpPhousAmpVnSYWlI5.jpg"
+},
+"d": "2026-12-17"
+},
+"tv:天才衝衝衝 第八十一季": {
+"m": {
+"id": 48376,
+"media_type": "tv",
+"title": "天才衝衝衝",
+"poster_path": "/fHKdavBGZnL49Gqt23JMXaGjKDq.jpg"
+},
+"d": "2026-12-17"
+},
+"movie:特別總集篇 名偵探柯南 vs. 怪盜基德": {
+"m": {
+"id": 1244064,
+"media_type": "movie",
+"title": "特別總集篇《名偵探柯南 vs. 怪盜基德》",
+"poster_path": "/blGHprMqqJA3eInJg1RNltaKHmB.jpg"
+},
+"d": "2026-12-17"
+},
+"movie:頭文字D Legend1 -覺醒-": {
+"m": {
+"id": 271709,
+"media_type": "movie",
+"title": "新劇場版 頭文字D Legend1 覺醒",
+"poster_path": "/lSH8d9RQzicRJGY19CfwjvuqJF4.jpg"
+},
+"d": "2026-12-17"
+},
+"movie:誰想當老大": {
+"m": {
+"id": 1053231,
+"media_type": "movie",
+"title": "誰想當老大",
+"poster_path": "/mHNRNtgMveKlZyXe50KMMXBwp7o.jpg"
+},
+"d": "2026-12-17"
+},
+"movie:漢城大劫案": {
+"m": {
+"id": 38002,
+"media_type": "movie",
+"title": "漢城大劫案",
+"poster_path": "/EO7XXbPhCFQ8ndCraIQj80hajY.jpg"
+},
+"d": "2026-12-17"
+},
+"movie:與神同行：最終審判": {
+"m": {
+"id": 518068,
+"media_type": "movie",
+"title": "與神同行：最終審判",
+"poster_path": "/nMjmOQ9gwKDJ340EePB3vrrTzhv.jpg"
+},
 "d": "2026-12-17"
 }
 }
