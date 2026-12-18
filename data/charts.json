@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 10:01",
+ "updated": "2026-12-18 22:03",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -256,9 +256,8 @@
      ]
     }
    ],
-   "status": "stale",
-   "fetched": "2026-12-17 22:10",
-   "error": "下載 Netflix 資料失敗：IncompleteRead(33699669 bytes read, 56442 more expected)"
+   "status": "ok",
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "netflix-us",
@@ -520,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "netflix-jp",
@@ -777,7 +776,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "netflix-kr",
@@ -1039,7 +1038,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "myvideo",
@@ -1554,7 +1553,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "friday",
@@ -3017,7 +3016,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   },
   {
    "id": "hami",
@@ -3555,17 +3554,6 @@
       },
       {
        "rank": 7,
-       "title": "真愛每一天",
-       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
-       "tmdb": {
-        "id": 122906,
-        "media_type": "movie",
-        "title": "真愛每一天",
-        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
-       }
-      },
-      {
-       "rank": 8,
        "title": "屍速禁區",
        "url": "https://hamivideo.hinet.net/product/334241.do?cs=1",
        "tmdb": {
@@ -3576,7 +3564,7 @@
        }
       },
       {
-       "rank": 9,
+       "rank": 8,
        "title": "墜2",
        "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
        "tmdb": {
@@ -3587,14 +3575,25 @@
        }
       },
       {
-       "rank": 10,
-       "title": "蜘蛛人：重生日",
-       "url": "https://hamivideo.hinet.net/product/340279.do?cs=1",
+       "rank": 9,
+       "title": "真愛每一天",
+       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
        "tmdb": {
-        "id": 969681,
+        "id": 122906,
         "media_type": "movie",
-        "title": "蜘蛛人：重生日",
-        "poster_path": "/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg"
+        "title": "真愛每一天",
+        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "哈利波特：消失的密室",
+       "url": "https://hamivideo.hinet.net/product/99815.do?cs=1",
+       "tmdb": {
+        "id": 672,
+        "media_type": "movie",
+        "title": "哈利波特：消失的密室",
+        "poster_path": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg"
        }
       }
      ],
@@ -3602,7 +3601,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-18 10:01"
+   "fetched": "2026-12-18 22:03"
   }
  ]
 }
