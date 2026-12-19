@@ -947,7 +947,7 @@
 },
 "tv:週末最強大 第二季 第12集": {
 "m": null,
-"d": "2026-12-14"
+"d": "2026-12-19"
 },
 "tv:藍色星球III": {
 "m": {
@@ -12756,7 +12756,7 @@
 },
 "tv:碰碰狐和鯊魚寶寶：宇宙大冒險": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-19"
 },
 "tv:跟貝貝彬一起來跳舞": {
 "m": null,
@@ -35268,7 +35268,7 @@
 },
 "tv:超級蟲蟲": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-19"
 },
 "tv:葛雷漢諾頓秀 第三十四季 第11集": {
 "m": null,
@@ -51907,5 +51907,134 @@
 "poster_path": "/mquDrtC2fYm9WGdbEVdFJCTh4Ms.jpg"
 },
 "d": "2026-12-18"
+},
+"movie:你能吃到媽媽煮的飯的次數，還剩365次": {
+"m": {
+"id": 1411577,
+"media_type": "movie",
+"title": "你能吃到媽媽煮的飯的次數，還剩365次",
+"poster_path": "/usynA8KwU8fBx6ZoIAxPKoFarM0.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:電影版女王偵訊室 THE FINAL": {
+"m": {
+"id": 1063020,
+"media_type": "movie",
+"title": "電影版女王偵訊室 THE FINAL",
+"poster_path": "/gVNAJ4Ej6KwpbvVHSGliyqQe5IY.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:恐怖冰友": {
+"m": {
+"id": 1477712,
+"media_type": "movie",
+"title": "恐怖冰友",
+"poster_path": "/lf89jx4ob718OZAMvxWoxwkIf1O.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:救贖": {
+"m": {
+"id": 534,
+"media_type": "movie",
+"title": "魔鬼終結者：未來救贖",
+"poster_path": "/cPN3Zbwm95p9tP3lUyZ8TPGt2Pn.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:超人力霸王．起源": {
+"m": {
+"id": 1677118,
+"media_type": "movie",
+"title": "超人力霸王．起源",
+"poster_path": "/qqDn5zPaHnqBWsWo8rx8yYUW57x.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:人生海海": {
+"m": {
+"id": 421,
+"media_type": "movie",
+"title": "海海人生",
+"poster_path": "/BXhBZoPBsIfWYbl0LXSH4GMvXy.jpg"
+},
+"d": "2026-12-19"
+},
+"tv:執法者們": {
+"m": {
+"id": 283770,
+"media_type": "tv",
+"title": "執法者們",
+"poster_path": "/2FIB188fJvA90ABMMX6UHuknpL4.jpg"
+},
+"d": "2026-12-19"
+},
+"tv:瓦舍說金庸": {
+"m": null,
+"d": "2026-12-19"
+},
+"tv:天才衝衝衝 第八十季 第1040集": {
+"m": null,
+"d": "2026-12-19"
+},
+"tv:戰國廁前傳": {
+"m": null,
+"d": "2026-12-19"
+},
+"movie:解語花": {
+"m": {
+"id": 385261,
+"media_type": "movie",
+"title": "解語花",
+"poster_path": "/t739aGYFlSvsxLxjG4dzFN98MjM.jpg"
+},
+"d": "2026-12-19"
+},
+"tv:直到T恤乾了為止": {
+"m": {
+"id": 322570,
+"media_type": "tv",
+"title": "直到T恤乾了為止",
+"poster_path": "/vdulPvBCv3RzH4smvp4hu2n78i8.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:陰陽師0": {
+"m": {
+"id": 1201210,
+"media_type": "movie",
+"title": "陰陽師0",
+"poster_path": "/kKUvr84eyeFYBu9m5b3ZiPe6ji1.jpg"
+},
+"d": "2026-12-19"
+},
+"movie:與神同行": {
+"m": {
+"id": 397567,
+"media_type": "movie",
+"title": "與神同行",
+"poster_path": "/b7b0sst1kc1mIkFHdSJ98mSfLRH.jpg"
+},
+"d": "2026-12-19"
+},
+"mixed:電影哆啦A夢：新．大雄的海底鬼岩城": {
+"m": {
+"id": 1542261,
+"media_type": "movie",
+"title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
+"poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
+},
+"d": "2026-12-19"
+},
+"mixed:沙丘": {
+"m": {
+"id": 1170608,
+"media_type": "movie",
+"title": "沙丘：第三部",
+"poster_path": "/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
+},
+"d": "2026-12-19"
 }
 }
