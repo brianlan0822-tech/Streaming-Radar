@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 10:00",
+ "updated": "2026-12-19 21:52",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -257,7 +257,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "netflix-jp",
@@ -776,7 +776,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "netflix-kr",
@@ -1038,7 +1038,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "myvideo",
@@ -1553,7 +1553,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   },
   {
    "id": "hami",
@@ -3531,28 +3531,6 @@
       },
       {
        "rank": 4,
-       "title": "冠軍之路",
-       "url": "https://hamivideo.hinet.net/product/327133.do?cs=1",
-       "tmdb": {
-        "id": 1546166,
-        "media_type": "movie",
-        "title": "冠軍之路",
-        "poster_path": "/gcI0YAg7qXr61H2LSj9rFtPzVXF.jpg"
-       }
-      },
-      {
-       "rank": 5,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
-       "tmdb": {
-        "id": 1263337,
-        "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "汪汪隊立大功：恐龍大電影",
        "url": "https://hamivideo.hinet.net/product/339140.do?cs=1",
        "tmdb": {
@@ -3563,18 +3541,29 @@
        }
       },
       {
-       "rank": 7,
-       "title": "真愛每一天",
-       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
+       "rank": 5,
+       "title": "冠軍之路",
+       "url": "https://hamivideo.hinet.net/product/327133.do?cs=1",
        "tmdb": {
-        "id": 122906,
+        "id": 1546166,
         "media_type": "movie",
-        "title": "真愛每一天",
-        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
+        "title": "冠軍之路",
+        "poster_path": "/gcI0YAg7qXr61H2LSj9rFtPzVXF.jpg"
        }
       },
       {
-       "rank": 8,
+       "rank": 6,
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
+       "tmdb": {
+        "id": 1263337,
+        "media_type": "movie",
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
+       }
+      },
+      {
+       "rank": 7,
        "title": "哈利波特：消失的密室",
        "url": "https://hamivideo.hinet.net/product/99815.do?cs=1",
        "tmdb": {
@@ -3582,6 +3571,17 @@
         "media_type": "movie",
         "title": "哈利波特：消失的密室",
         "poster_path": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "真愛每一天",
+       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1",
+       "tmdb": {
+        "id": 122906,
+        "media_type": "movie",
+        "title": "真愛每一天",
+        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
        }
       },
       {
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-19 10:00"
+   "fetched": "2026-12-19 21:52"
   }
  ]
 }
