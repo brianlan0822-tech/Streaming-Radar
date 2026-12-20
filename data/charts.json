@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 09:55",
+ "updated": "2026-12-20 22:02",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -257,7 +257,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "netflix-jp",
@@ -776,7 +776,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "netflix-kr",
@@ -1038,7 +1038,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "myvideo",
@@ -1553,7 +1553,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "friday",
@@ -3016,7 +3016,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   },
   {
    "id": "hami",
@@ -3532,39 +3532,6 @@
       },
       {
        "rank": 5,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
-       "tmdb": {
-        "id": 1263337,
-        "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
-       }
-      },
-      {
-       "rank": 6,
-       "title": "蜘蛛人：重生日",
-       "url": "https://hamivideo.hinet.net/product/340279.do?cs=1",
-       "tmdb": {
-        "id": 969681,
-        "media_type": "movie",
-        "title": "蜘蛛人：重生日",
-        "poster_path": "/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg"
-       }
-      },
-      {
-       "rank": 7,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
-       "tmdb": {
-        "id": 1101412,
-        "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
-       }
-      },
-      {
-       "rank": 8,
        "title": "汪汪隊立大功：恐龍大電影",
        "url": "https://hamivideo.hinet.net/product/339140.do?cs=1",
        "tmdb": {
@@ -3575,7 +3542,51 @@
        }
       },
       {
+       "rank": 6,
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1",
+       "tmdb": {
+        "id": 1263337,
+        "media_type": "movie",
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "哈利波特：神秘的魔法石",
+       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1",
+       "tmdb": {
+        "id": 671,
+        "media_type": "movie",
+        "title": "哈利波特：神秘的魔法石",
+        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "蜘蛛人：重生日",
+       "url": "https://hamivideo.hinet.net/product/340279.do?cs=1",
+       "tmdb": {
+        "id": 969681,
+        "media_type": "movie",
+        "title": "蜘蛛人：重生日",
+        "poster_path": "/2ECnnHWCdDOOWVxepZ4KVyZeFso.jpg"
+       }
+      },
+      {
        "rank": 9,
+       "title": "墜2",
+       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1",
+       "tmdb": {
+        "id": 1101412,
+        "media_type": "movie",
+        "title": "墜2",
+        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
+       }
+      },
+      {
+       "rank": 10,
        "title": "哈利波特：消失的密室",
        "url": "https://hamivideo.hinet.net/product/99815.do?cs=1",
        "tmdb": {
@@ -3584,24 +3595,13 @@
         "title": "哈利波特：消失的密室",
         "poster_path": "/bzKQHuKvkuD4Mm0k3TPup5hv9DL.jpg"
        }
-      },
-      {
-       "rank": 10,
-       "title": "屍速禁區",
-       "url": "https://hamivideo.hinet.net/product/334241.do?cs=1",
-       "tmdb": {
-        "id": 1375646,
-        "media_type": "movie",
-        "title": "屍速禁區",
-        "poster_path": "/9XHBlpDp9c60uNlhMyjMOymsCAn.jpg"
-       }
       }
      ],
      "kind": "movie"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-20 09:55"
+   "fetched": "2026-12-20 22:02"
   }
  ]
 }
