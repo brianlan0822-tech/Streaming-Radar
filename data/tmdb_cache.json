@@ -1850,7 +1850,7 @@
 },
 "movie:鐵拳校園": {
 "m": null,
-"d": "2026-12-16"
+"d": "2026-12-20"
 },
 "movie:精彩預告【奧德賽】": {
 "m": null,
@@ -12772,7 +12772,7 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-20"
 },
 "movie:紐倫堡": {
 "m": {
@@ -12830,7 +12830,7 @@
 },
 "movie:艾曼紐1974 修復版導演版": {
 "m": null,
-"d": "2026-12-11"
+"d": "2026-12-20"
 },
 "movie:棄寶之島：遙與魔法鏡": {
 "m": {
@@ -35325,7 +35325,7 @@
 },
 "movie:名偵探柯南－紅之校外旅行 鮮紅篇和戀紅篇": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-20"
 },
 "movie:劇場版 排球少年！！ 垃圾場的決戰": {
 "m": {
@@ -40807,7 +40807,7 @@
 },
 "movie:Log in Survival Verdict": {
 "m": null,
-"d": "2026-12-16"
+"d": "2026-12-20"
 },
 "movie:The Lychee Road": {
 "m": {
@@ -40946,7 +40946,7 @@
 },
 "tv:SixTONES MILESixTONES (STADIUM)": {
 "m": null,
-"d": "2026-12-16"
+"d": "2026-12-20"
 },
 "tv:PoliticaLupin": {
 "m": {
@@ -57564,6 +57564,139 @@
 "media_type": "movie",
 "title": "百慕達異戰",
 "poster_path": "/pMJwQJ1sZgIHSnlwv7cgupiz8f3.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:沙丘：第二部(4K 杜比)": {
+"m": {
+"id": 693134,
+"media_type": "movie",
+"title": "沙丘：第二部",
+"poster_path": "/1p25wDEdFRRTtwtPFbtPHISefzG.jpg"
+},
+"d": "2026-12-20"
+},
+"tv:我獨自生活 第676集": {
+"m": null,
+"d": "2026-12-20"
+},
+"tv:花甲少年趣旅行 第十四季 第203集": {
+"m": null,
+"d": "2026-12-20"
+},
+"tv:家族計劃２": {
+"m": {
+"id": 236356,
+"media_type": "tv",
+"title": "家族計劃",
+"poster_path": "/fYe8nLMmk33ENxHIqyRRsEutC7C.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:明日的過客": {
+"m": {
+"id": 1537151,
+"media_type": "movie",
+"title": "明日的過客",
+"poster_path": "/iw2b17PHcKUojuQ5uK4eo4Kv9Pu.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:貪婪：慾望之島": {
+"m": {
+"id": 458083,
+"media_type": "movie",
+"title": "縱慾島",
+"poster_path": "/xnr7ad5006wMEIo6A0k3Rds6TB0.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:世界的主人": {
+"m": {
+"id": 1317512,
+"media_type": "movie",
+"title": "世界的主人",
+"poster_path": "/5rlHFvTQ2BnnWtFo0uPRw6S2kTz.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:盜音天才": {
+"m": {
+"id": 1340206,
+"media_type": "movie",
+"title": "盜音天才",
+"poster_path": "/nwoP8tsFcmCrvvbXq7xKMeFnZCz.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:感官世界（數位修復全見版）【4K】": {
+"m": {
+"id": 5879,
+"media_type": "movie",
+"title": "感官世界",
+"poster_path": "/d4TmtgOKDoRrdACNPonMrL8ILA4.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:情書4K數位修復版【4K】": {
+"m": null,
+"d": "2026-12-20"
+},
+"movie:聖誕五告讚！": {
+"m": {
+"id": 978102,
+"media_type": "movie",
+"title": "聖誕五告讚！",
+"poster_path": "/oKUnG3nDsXBkmsb0QP5VOqRkdu4.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:葉問3": {
+"m": {
+"id": 365222,
+"media_type": "movie",
+"title": "葉問3",
+"poster_path": "/he0o3zgWPXr8K7lhd5hzX9aHaXn.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:狄仁傑·通天人偶": {
+"m": {
+"id": 1316205,
+"media_type": "movie",
+"title": "狄仁傑·通天人偶",
+"poster_path": "/4RXf1jMHQTJCJCEkplpLnohCnMC.jpg"
+},
+"d": "2026-12-20"
+},
+"movie:聖誕大劫案": {
+"m": null,
+"d": "2026-12-20"
+},
+"movie:我的女大佬": {
+"m": {
+"id": 1380356,
+"media_type": "movie",
+"title": "我的女大佬",
+"poster_path": "/iCXGcf17popICEjdeJ4BNmtnuVp.jpg"
+},
+"d": "2026-12-20"
+},
+"mixed:金劫任務": {
+"m": {
+"id": 1122573,
+"media_type": "movie",
+"title": "金劫任務",
+"poster_path": "/rpWtiPEzeKWjMslwIf4f9ZOfNNL.jpg"
+},
+"d": "2026-12-20"
+},
+"mixed:沙丘：第二部": {
+"m": {
+"id": 693134,
+"media_type": "movie",
+"title": "沙丘：第二部",
+"poster_path": "/1p25wDEdFRRTtwtPFbtPHISefzG.jpg"
 },
 "d": "2026-12-20"
 }
