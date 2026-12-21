@@ -939,7 +939,7 @@
 },
 "tv:碰碰狐超級救援隊": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-21"
 },
 "tv:醫生鯊魚寶寶的醫院遊戲": {
 "m": null,
@@ -12879,7 +12879,7 @@
 },
 "movie:精彩旅程【奧德賽】": {
 "m": null,
-"d": "2026-12-15"
+"d": "2026-12-21"
 },
 "movie:角頭": {
 "m": {
@@ -24477,7 +24477,7 @@
 },
 "movie:喀布爾大行動": {
 "m": null,
-"d": "2026-12-17"
+"d": "2026-12-21"
 },
 "movie:追龍Ⅱ：賊王": {
 "m": null,
@@ -63012,6 +63012,64 @@
 "media_type": "movie",
 "title": "翻雲覆雨",
 "poster_path": "/yTYqDxTUGU9APS9GBcCmVbQNWuB.jpg"
+},
+"d": "2026-12-21"
+},
+"tv:葛雷漢諾頓秀 第三十四季 第12集": {
+"m": null,
+"d": "2026-12-21"
+},
+"tv:夫婦交歡～回不去的夜晚～": {
+"m": {
+"id": 212568,
+"media_type": "tv",
+"title": "夫婦交歡～回不去的夜晚～",
+"poster_path": "/sSTfcrwuY7GMko5DeN8zuoBAYlH.jpg"
+},
+"d": "2026-12-21"
+},
+"movie:殭屍先生": {
+"m": {
+"id": 67342,
+"media_type": "movie",
+"title": "暫時停止呼吸",
+"poster_path": "/iqJW0Cfd7khY5t8wVTQ1jyrnHRJ.jpg"
+},
+"d": "2026-12-21"
+},
+"movie:哆啦A夢：大雄與宇宙小戰爭": {
+"m": {
+"id": 161704,
+"media_type": "movie",
+"title": "哆啦A夢：大雄與宇宙小戰爭",
+"poster_path": "/V6PPgr249uMV5ySY9fTnBybwbn.jpg"
+},
+"d": "2026-12-21"
+},
+"movie:神隱少女": {
+"m": {
+"id": 129,
+"media_type": "movie",
+"title": "神隱少女",
+"poster_path": "/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
+},
+"d": "2026-12-21"
+},
+"movie:大畫特務2": {
+"m": {
+"id": 1129923,
+"media_type": "movie",
+"title": "大畫特務2",
+"poster_path": "/dQ2Ius2HVopymvOrj2xpf0Rvo9r.jpg"
+},
+"d": "2026-12-21"
+},
+"tv:蘭香如故": {
+"m": {
+"id": 282326,
+"media_type": "tv",
+"title": "蘭香如故",
+"poster_path": "/mNDy9L4OqpCuIly0cOVXR7xaCRz.jpg"
 },
 "d": "2026-12-21"
 }
