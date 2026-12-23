@@ -947,7 +947,7 @@
 },
 "tv:週末最強大 第二季 第12集": {
 "m": null,
-"d": "2026-12-19"
+"d": "2026-12-23"
 },
 "tv:藍色星球III": {
 "m": {
@@ -12756,7 +12756,7 @@
 },
 "tv:碰碰狐和鯊魚寶寶：宇宙大冒險": {
 "m": null,
-"d": "2026-12-19"
+"d": "2026-12-23"
 },
 "tv:跟貝貝彬一起來跳舞": {
 "m": null,
@@ -35268,7 +35268,7 @@
 },
 "tv:超級蟲蟲": {
 "m": null,
-"d": "2026-12-19"
+"d": "2026-12-23"
 },
 "tv:葛雷漢諾頓秀 第三十四季 第11集": {
 "m": null,
@@ -73745,6 +73745,280 @@
 "media_type": "movie",
 "title": "歡迎來到食人小鎮",
 "poster_path": "/5C7xKEnAaawcHf4cUXcmgw17zVZ.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Kungfu (International Cut)": {
+"m": {
+"id": 1463857,
+"media_type": "movie",
+"title": "KungFu",
+"poster_path": null
+},
+"d": "2026-12-23"
+},
+"movie:Proxies": {
+"m": {
+"id": 623318,
+"media_type": "movie",
+"title": "Proxies",
+"poster_path": "/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Give Me Some Sugah": {
+"m": {
+"id": 1559982,
+"media_type": "movie",
+"title": "Give Me Some Sugah",
+"poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Insidious: Out of the Further": {
+"m": {
+"id": 1291595,
+"media_type": "movie",
+"title": "陰兒房：穿越陰深處",
+"poster_path": "/4iWnb67ay2UeGNURe4WmF4MEwtO.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Dune": {
+"m": {
+"id": 438631,
+"media_type": "movie",
+"title": "沙丘",
+"poster_path": "/qtSzr3bY8wP3lUDfTx2Qg5y5Qri.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:A Deadly Affair: The Pamela Smart Story": {
+"m": {
+"id": 1831555,
+"media_type": "movie",
+"title": "A Deadly Affair: The Pamela Smart Story",
+"poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:All the Money in the World": {
+"m": {
+"id": 446791,
+"media_type": "movie",
+"title": "金錢世界",
+"poster_path": "/oNiLnGNu6CvHFRScopyS6TtNfZ1.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Raising The Cannons": {
+"m": {
+"id": 342511,
+"media_type": "tv",
+"title": "Raising the Cannons",
+"poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:WWE Raw: John Cena Classic": {
+"m": null,
+"d": "2026-12-23"
+},
+"tv:Eastbound & Down": {
+"m": {
+"id": 8624,
+"media_type": "tv",
+"title": "Eastbound & Down",
+"poster_path": "/z8urEcscCYugJzu5jGwcVdZAGOw.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Ms. Rachel": {
+"m": {
+"id": 282238,
+"media_type": "tv",
+"title": "Ms. Rachel",
+"poster_path": "/bylLFLb56ZJsZTgvFC6D1EH4xU9.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:AnyMart": {
+"m": {
+"id": 1616908,
+"media_type": "movie",
+"title": "全家就弒你家",
+"poster_path": "/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Frontline - Yokohama Bay": {
+"m": {
+"id": 1406357,
+"media_type": "movie",
+"title": "戰疫前線",
+"poster_path": "/k2kwGIz3c6G7cv9ahHHu6RZoC8w.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:EVANGELION:1.11 You Are (Not) Alone.": {
+"m": {
+"id": 15137,
+"media_type": "movie",
+"title": "福音戰士新劇場版：序",
+"poster_path": "/hEu9QLy1a7ieHydN1LNvAEkYAgS.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:Kandahar": {
+"m": {
+"id": 717930,
+"media_type": "movie",
+"title": "坎達哈行動",
+"poster_path": "/ntD9oKZ544C7cawUzWrBkrXqgbh.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:EVANGELION:3.0+1.01 Thrice Upon a Time": {
+"m": {
+"id": 283566,
+"media_type": "movie",
+"title": "新世紀福音戰士新劇場版：終",
+"poster_path": "/97a4m8UDcQZ4poL0bjo8rM4gWlv.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Quiztopia": {
+"m": {
+"id": 283220,
+"media_type": "tv",
+"title": "國民Quiz",
+"poster_path": "/mThG1g4sGys1Os3kciE6VDwiErq.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Lucky Seven": {
+"m": {
+"id": 51239,
+"media_type": "tv",
+"title": "Lucky 7",
+"poster_path": "/ryrY2yV7y1RnWpFTsNnc0dMLpCr.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Scream": {
+"m": {
+"id": 62046,
+"media_type": "tv",
+"title": "尖叫女王",
+"poster_path": "/yeayXZYSU8xdmC8i5g5jTdxeggp.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:Signal": {
+"m": {
+"id": 241473,
+"media_type": "tv",
+"title": "深空餘訊",
+"poster_path": "/6E5QxtEdqlRbTXAIoAffMlIpwJ3.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:傲慢與偏見": {
+"m": {
+"id": 288672,
+"media_type": "tv",
+"title": "傲慢與偏見",
+"poster_path": "/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:聖誕鼠迷藏": {
+"m": {
+"id": 1427833,
+"media_type": "movie",
+"title": "聖誕鼠迷藏",
+"poster_path": "/suVq9kNKTdlSFxMx7GMGxy3BvOj.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:初戀33次": {
+"m": {
+"id": 1397790,
+"media_type": "movie",
+"title": "初戀33次",
+"poster_path": "/cgMTqbWGAazoLzkjg7k7ItFM4WB.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:留給你的甜度": {
+"m": {
+"id": 1325556,
+"media_type": "movie",
+"title": "留給你的甜度",
+"poster_path": "/4eZC1FJe1kKCcrZnTgDwyMfgPXW.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:吸血鬼羅曼史": {
+"m": {
+"id": 538235,
+"media_type": "movie",
+"title": "吸血鬼羅曼史",
+"poster_path": "/1bryCDc1UExz7eLrNxbj0wOh5aP.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:鋼琴之子": {
+"m": {
+"id": 1306284,
+"media_type": "movie",
+"title": "鋼琴之子",
+"poster_path": "/vBiSayRruqDfx0VzXRZxXdZ4qjF.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:告解": {
+"m": {
+"id": 342307,
+"media_type": "tv",
+"title": "告解",
+"poster_path": "/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg"
+},
+"d": "2026-12-23"
+},
+"tv:要我和你交往也不是不行": {
+"m": {
+"id": 327493,
+"media_type": "tv",
+"title": "要我和你交往也不是不行",
+"poster_path": "/gISb6GZTOuEcHOhrwk8f9169RRE.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:哆啦A夢：大雄與小恐龍": {
+"m": {
+"id": 64789,
+"media_type": "movie",
+"title": "哆啦A夢：大雄與小恐龍",
+"poster_path": "/35mLasbyLVPh7XF62rVDzLKEMFx.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:殭屍叔叔": {
+"m": {
+"id": 67345,
+"media_type": "movie",
+"title": "殭屍叔叔",
+"poster_path": "/vXBXzWfOJWgryOJMUjnqW701UB6.jpg"
+},
+"d": "2026-12-23"
+},
+"movie:當地球停止轉動": {
+"m": {
+"id": 10200,
+"media_type": "movie",
+"title": "當地球停止轉動",
+"poster_path": "/aHJp7L7TryJWkSsKe6Cd6FY5b6q.jpg"
 },
 "d": "2026-12-23"
 }
