@@ -1850,7 +1850,7 @@
 },
 "movie:鐵拳校園": {
 "m": null,
-"d": "2026-12-20"
+"d": "2026-12-24"
 },
 "movie:精彩預告【奧德賽】": {
 "m": null,
@@ -12772,7 +12772,7 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季": {
 "m": null,
-"d": "2026-12-20"
+"d": "2026-12-24"
 },
 "movie:紐倫堡": {
 "m": {
@@ -79504,6 +79504,45 @@
 "d": "2026-12-24"
 },
 "strict:tv:全球探險衝衝衝 第二季": {
+"m": null,
+"d": "2026-12-24"
+},
+"movie:【WIND BREAKER—防風少年—】電影版": {
+"m": {
+"id": 378064,
+"media_type": "movie",
+"title": "電影版聲之形",
+"poster_path": "/iLsboa8ZXX38hudHCbJ10zTNviW.jpg"
+},
+"d": "2026-12-24"
+},
+"tv:熊貓寶寶去上學 第一季": {
+"m": null,
+"d": "2026-12-24"
+},
+"tv:《THE BEAST》傳奇球星林志傑生涯紀錄片": {
+"m": null,
+"d": "2026-12-24"
+},
+"movie:我的英雄學院劇場版：You’re Next": {
+"m": {
+"id": 1159311,
+"media_type": "movie",
+"title": "我的英雄學院 YOU'RE NEXT",
+"poster_path": "/2F2UK1PaTDisRwRBkcSy4qn4vlu.jpg"
+},
+"d": "2026-12-24"
+},
+"movie:新世紀福音戰士新劇場版：序": {
+"m": {
+"id": 15137,
+"media_type": "movie",
+"title": "福音戰士新劇場版：序",
+"poster_path": "/hEu9QLy1a7ieHydN1LNvAEkYAgS.jpg"
+},
+"d": "2026-12-24"
+},
+"movie:烏龍派出所特別篇：網走往東京的爆走火車！兩津VS功夫老奶奶！": {
 "m": null,
 "d": "2026-12-24"
 }
