@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:13",
+ "updated": "2026-12-24 22:12",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "netflix-jp",
@@ -781,7 +781,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "netflix-kr",
@@ -1043,7 +1043,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "myvideo",
@@ -1558,7 +1558,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "friday",
@@ -3031,7 +3031,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   },
   {
    "id": "hami",
@@ -3055,17 +3055,6 @@
       },
       {
        "rank": 2,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=2&aplId=catCardId_2030&menuId=139",
-       "tmdb": {
-        "id": 1101412,
-        "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "金劫任務",
        "url": "https://hamivideo.hinet.net/product/343913.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3073,6 +3062,17 @@
         "media_type": "movie",
         "title": "金劫任務",
         "poster_path": "/rpWtiPEzeKWjMslwIf4f9ZOfNNL.jpg"
+       }
+      },
+      {
+       "rank": 3,
+       "title": "墜2",
+       "url": "https://hamivideo.hinet.net/product/343430.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "tmdb": {
+        "id": 1101412,
+        "media_type": "movie",
+        "title": "墜2",
+        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
        }
       },
       {
@@ -3143,13 +3143,13 @@
       },
       {
        "rank": 10,
-       "title": "陽光女子合唱團",
-       "url": "https://hamivideo.hinet.net/product/341651.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "title": "世界的主人",
+       "url": "https://hamivideo.hinet.net/product/343914.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
-        "id": 1481955,
+        "id": 1317512,
         "media_type": "movie",
-        "title": "陽光女子合唱團",
-        "poster_path": "/ryCanTADyAo7bqRr1aca2ThuTeE.jpg"
+        "title": "世界的主人",
+        "poster_path": "/5rlHFvTQ2BnnWtFo0uPRw6S2kTz.jpg"
        }
       }
      ],
@@ -3171,13 +3171,13 @@
       },
       {
        "rank": 2,
-       "title": "好搭檔2",
-       "url": "https://hamivideo.hinet.net/product/340286.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
+       "url": "https://hamivideo.hinet.net/product/344805.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
-        "id": 243761,
-        "media_type": "tv",
-        "title": "好搭檔",
-        "poster_path": "/iCMQX2PN0943XD5iKf3fOAlsgHi.jpg"
+        "id": 1542261,
+        "media_type": "movie",
+        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
+        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
        }
       },
       {
@@ -3193,17 +3193,28 @@
       },
       {
        "rank": 4,
-       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
-       "url": "https://hamivideo.hinet.net/product/344805.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "title": "好搭檔2",
+       "url": "https://hamivideo.hinet.net/product/340286.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
-        "id": 1542261,
-        "media_type": "movie",
-        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
-        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
+        "id": 243761,
+        "media_type": "tv",
+        "title": "好搭檔",
+        "poster_path": "/iCMQX2PN0943XD5iKf3fOAlsgHi.jpg"
        }
       },
       {
        "rank": 5,
+       "title": "大嘻哈時代3",
+       "url": "https://hamivideo.hinet.net/product/345193.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "tmdb": {
+        "id": 129336,
+        "media_type": "tv",
+        "title": "大嘻哈時代",
+        "poster_path": "/lquzveAVoKiIqWgV29L4so6sxBQ.jpg"
+       }
+      },
+      {
+       "rank": 6,
        "title": "特務搞飛機2",
        "url": "https://hamivideo.hinet.net/product/342028.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
@@ -3214,7 +3225,7 @@
        }
       },
       {
-       "rank": 6,
+       "rank": 7,
        "title": "陽光女子合唱團",
        "url": "https://hamivideo.hinet.net/product/341651.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
@@ -3222,17 +3233,6 @@
         "media_type": "movie",
         "title": "陽光女子合唱團",
         "poster_path": "/ryCanTADyAo7bqRr1aca2ThuTeE.jpg"
-       }
-      },
-      {
-       "rank": 7,
-       "title": "大嘻哈時代3",
-       "url": "https://hamivideo.hinet.net/product/345193.do?cs=2&aplId=catCardId_1392&menuId=139",
-       "tmdb": {
-        "id": 129336,
-        "media_type": "tv",
-        "title": "大嘻哈時代",
-        "poster_path": "/lquzveAVoKiIqWgV29L4so6sxBQ.jpg"
        }
       },
       {
@@ -3287,28 +3287,6 @@
       },
       {
        "rank": 2,
-       "title": "只是異性朋友",
-       "url": "https://hamivideo.hinet.net/product/342112.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 340978,
-        "media_type": "tv",
-        "title": "只是異性朋友",
-        "poster_path": "/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg"
-       }
-      },
-      {
-       "rank": 3,
-       "title": "綁架遊戲 kiDnap GAME",
-       "url": "https://hamivideo.hinet.net/product/337838.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 320513,
-        "media_type": "tv",
-        "title": "綁架遊戲 kiDnap GAME",
-        "poster_path": "/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg"
-       }
-      },
-      {
-       "rank": 4,
        "title": "蘭香如故",
        "url": "https://hamivideo.hinet.net/product/344934.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3319,18 +3297,29 @@
        }
       },
       {
-       "rank": 5,
-       "title": "神之珠",
-       "url": "https://hamivideo.hinet.net/product/342702.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "rank": 3,
+       "title": "只是異性朋友",
+       "url": "https://hamivideo.hinet.net/product/342112.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
-        "id": 258862,
+        "id": 340978,
         "media_type": "tv",
-        "title": "神之珠",
-        "poster_path": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg"
+        "title": "只是異性朋友",
+        "poster_path": "/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg"
        }
       },
       {
-       "rank": 6,
+       "rank": 4,
+       "title": "綁架遊戲 kiDnap GAME",
+       "url": "https://hamivideo.hinet.net/product/337838.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": {
+        "id": 320513,
+        "media_type": "tv",
+        "title": "綁架遊戲 kiDnap GAME",
+        "poster_path": "/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg"
+       }
+      },
+      {
+       "rank": 5,
        "title": "LOST10",
        "url": "https://hamivideo.hinet.net/product/339635.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3341,18 +3330,18 @@
        }
       },
       {
-       "rank": 7,
-       "title": "拜託了冰箱",
-       "url": "https://hamivideo.hinet.net/product/281426.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "rank": 6,
+       "title": "神之珠",
+       "url": "https://hamivideo.hinet.net/product/342702.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
-        "id": 73036,
+        "id": 258862,
         "media_type": "tv",
-        "title": "拜託了冰箱",
-        "poster_path": "/gsaODMdzCBM9LXUu4afOd7mqGQo.jpg"
+        "title": "神之珠",
+        "poster_path": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg"
        }
       },
       {
-       "rank": 8,
+       "rank": 7,
        "title": "老派護理師",
        "url": "https://hamivideo.hinet.net/product/339766.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3360,6 +3349,17 @@
         "media_type": "tv",
         "title": "老派護理師",
         "poster_path": "/g2NgLD2h0YUJtexglYz4CO0cqUl.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "拜託了冰箱",
+       "url": "https://hamivideo.hinet.net/product/281426.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": {
+        "id": 73036,
+        "media_type": "tv",
+        "title": "拜託了冰箱",
+        "poster_path": "/gsaODMdzCBM9LXUu4afOd7mqGQo.jpg"
        }
       },
       {
@@ -3431,17 +3431,6 @@
       },
       {
        "rank": 5,
-       "title": "七龍珠超：比魯斯",
-       "url": "https://hamivideo.hinet.net/product/339222.do?cs=2&aplId=catCardId_2031&menuId=139",
-       "tmdb": {
-        "id": 312359,
-        "media_type": "tv",
-        "title": "七龍珠超：比魯斯",
-        "poster_path": "/tqGllDDRU81CLhiCAcJkaEFjVFb.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "轉生貴族憑鑑定技能扭轉人生S3",
        "url": "https://hamivideo.hinet.net/product/338123.do?cs=2&aplId=catCardId_2031&menuId=139",
        "tmdb": {
@@ -3452,7 +3441,7 @@
        }
       },
       {
-       "rank": 7,
+       "rank": 6,
        "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
        "url": "https://hamivideo.hinet.net/product/338785.do?cs=2&aplId=catCardId_2031&menuId=139",
        "tmdb": {
@@ -3460,6 +3449,17 @@
         "media_type": "tv",
         "title": "你好,身為魔女的我,被心上人委託製作迷情藥",
         "poster_path": "/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "七龍珠超：比魯斯",
+       "url": "https://hamivideo.hinet.net/product/339222.do?cs=2&aplId=catCardId_2031&menuId=139",
+       "tmdb": {
+        "id": 312359,
+        "media_type": "tv",
+        "title": "七龍珠超：比魯斯",
+        "poster_path": "/tqGllDDRU81CLhiCAcJkaEFjVFb.jpg"
        }
       },
       {
@@ -3569,13 +3569,13 @@
       },
       {
        "rank": 7,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
+       "title": "哈利波特：神秘的魔法石",
+       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
-        "id": 1263337,
+        "id": 671,
         "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
+        "title": "哈利波特：神秘的魔法石",
+        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
        }
       },
       {
@@ -3591,13 +3591,13 @@
       },
       {
        "rank": 9,
-       "title": "哈利波特：神秘的魔法石",
-       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
-        "id": 671,
+        "id": 1263337,
         "media_type": "movie",
-        "title": "哈利波特：神秘的魔法石",
-        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
        }
       },
       {
@@ -3616,7 +3616,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-24 10:13"
+   "fetched": "2026-12-24 22:12"
   }
  ]
 }
