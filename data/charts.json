@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:13",
+ "updated": "2026-12-25 22:02",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "netflix-jp",
@@ -781,7 +781,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "netflix-kr",
@@ -1043,7 +1043,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "myvideo",
@@ -1553,7 +1553,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   },
   {
    "id": "hami",
@@ -3509,17 +3509,6 @@
       },
       {
        "rank": 2,
-       "title": "真愛每一天",
-       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 122906,
-        "media_type": "movie",
-        "title": "真愛每一天",
-        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "惡靈古堡：爆發夜",
        "url": "https://hamivideo.hinet.net/product/342474.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3530,7 +3519,7 @@
        }
       },
       {
-       "rank": 4,
+       "rank": 3,
        "title": "哈利波特：神秘的魔法石",
        "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3538,6 +3527,17 @@
         "media_type": "movie",
         "title": "哈利波特：神秘的魔法石",
         "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
+       }
+      },
+      {
+       "rank": 4,
+       "title": "真愛每一天",
+       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 122906,
+        "media_type": "movie",
+        "title": "真愛每一天",
+        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
        }
       },
       {
@@ -3553,6 +3553,17 @@
       },
       {
        "rank": 6,
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1263337,
+        "media_type": "movie",
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
+       }
+      },
+      {
+       "rank": 7,
        "title": "冠軍之路",
        "url": "https://hamivideo.hinet.net/product/327133.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3563,7 +3574,7 @@
        }
       },
       {
-       "rank": 7,
+       "rank": 8,
        "title": "墜2",
        "url": "https://hamivideo.hinet.net/product/343430.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3571,17 +3582,6 @@
         "media_type": "movie",
         "title": "墜2",
         "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
-       }
-      },
-      {
-       "rank": 8,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1263337,
-        "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
        }
       },
       {
@@ -3597,13 +3597,13 @@
       },
       {
        "rank": 10,
-       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
-       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
+       "title": "名偵探柯南 高速公路的墮天使",
+       "url": "https://hamivideo.hinet.net/product/345591.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
-        "id": 1542261,
+        "id": 1545621,
         "media_type": "movie",
-        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
-        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
+        "title": "名偵探柯南：高速公路的墮天使",
+        "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
        }
       }
      ],
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-25 10:13"
+   "fetched": "2026-12-25 22:02"
   }
  ]
 }
