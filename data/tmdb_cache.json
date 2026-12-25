@@ -12879,7 +12879,7 @@
 },
 "movie:精彩旅程【奧德賽】": {
 "m": null,
-"d": "2026-12-21"
+"d": "2026-12-25"
 },
 "movie:角頭": {
 "m": {
@@ -24477,7 +24477,7 @@
 },
 "movie:喀布爾大行動": {
 "m": null,
-"d": "2026-12-21"
+"d": "2026-12-25"
 },
 "movie:追龍Ⅱ：賊王": {
 "m": null,
@@ -57671,7 +57671,7 @@
 },
 "movie:聖誕大劫案": {
 "m": null,
-"d": "2026-12-20"
+"d": "2026-12-25"
 },
 "movie:我的女大佬": {
 "m": {
@@ -63017,7 +63017,7 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季 第12集": {
 "m": null,
-"d": "2026-12-21"
+"d": "2026-12-25"
 },
 "tv:夫婦交歡～回不去的夜晚～": {
 "m": {
@@ -84797,6 +84797,94 @@
 "media_type": "movie",
 "title": "最熟悉的陌生人",
 "poster_path": "/4DI4Rm4POVbKUFdkELcVomGt9VI.jpg"
+},
+"d": "2026-12-25"
+},
+"movie:愛是您．愛是我(數位修復一刀未剪版)": {
+"m": {
+"id": 508,
+"media_type": "movie",
+"title": "愛是您・愛是我",
+"poster_path": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg"
+},
+"d": "2026-12-25"
+},
+"tv:師兄啊師兄 實在太穩健了 第二季": {
+"m": {
+"id": 218642,
+"media_type": "tv",
+"title": "師兄啊師兄",
+"poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
+},
+"d": "2026-12-25"
+},
+"tv:師兄啊師兄 實在太穩健了": {
+"m": {
+"id": 218642,
+"media_type": "tv",
+"title": "師兄啊師兄",
+"poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
+},
+"d": "2026-12-25"
+},
+"tv:米米與莎莎：奇幻聖誕夜": {
+"m": null,
+"d": "2026-12-25"
+},
+"tv:天才衝衝衝 第八十一季 第1048集": {
+"m": null,
+"d": "2026-12-25"
+},
+"tv:天才衝衝衝 第八十一季 第1047集": {
+"m": null,
+"d": "2026-12-25"
+},
+"tv:小姐不熙娣 第1086集": {
+"m": null,
+"d": "2026-12-25"
+},
+"movie:超完美狗保姆": {
+"m": {
+"id": 610249,
+"media_type": "movie",
+"title": "超完美狗保姆",
+"poster_path": "/ybLgRfC8REp9SQw0McFwtm9UVQt.jpg"
+},
+"d": "2026-12-25"
+},
+"movie:哆啦A夢：大雄與日本的誕生": {
+"m": {
+"id": 142527,
+"media_type": "movie",
+"title": "哆啦A夢：大雄與日本的誕生",
+"poster_path": "/zL8c4znCMLASG9JmZgDAZyVriTw.jpg"
+},
+"d": "2026-12-25"
+},
+"movie:東京教父": {
+"m": {
+"id": 13398,
+"media_type": "movie",
+"title": "東京教父",
+"poster_path": "/mnW3DcMh63tUcwHOwpNfE0KPhii.jpg"
+},
+"d": "2026-12-25"
+},
+"movie:魁星踢斗": {
+"m": {
+"id": 143217,
+"media_type": "movie",
+"title": "魁星踢斗",
+"poster_path": "/zCvWVPdjGDhIvafWkuRiRQelV4n.jpg"
+},
+"d": "2026-12-25"
+},
+"movie:誤闖遺忘島": {
+"m": {
+"id": 1465063,
+"media_type": "movie",
+"title": "誤闖遺忘島",
+"poster_path": "/7m66kXWc767whPoBl0vTTmvsqa3.jpg"
 },
 "d": "2026-12-25"
 }
