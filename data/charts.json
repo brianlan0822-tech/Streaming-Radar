@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 10:05",
+ "updated": "2026-12-26 21:54",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "netflix-jp",
@@ -781,7 +781,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "netflix-kr",
@@ -1043,7 +1043,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "myvideo",
@@ -1553,7 +1553,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "friday",
@@ -3021,7 +3021,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   },
   {
    "id": "hami",
@@ -3509,17 +3509,6 @@
       },
       {
        "rank": 2,
-       "title": "真愛每一天",
-       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 122906,
-        "media_type": "movie",
-        "title": "真愛每一天",
-        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "哈利波特：神秘的魔法石",
        "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3530,18 +3519,7 @@
        }
       },
       {
-       "rank": 4,
-       "title": "惡靈古堡：爆發夜",
-       "url": "https://hamivideo.hinet.net/product/342474.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1423191,
-        "media_type": "movie",
-        "title": "惡靈古堡：爆發夜",
-        "poster_path": "/xSWenPGqkt3Bt8Kd8iqKFMhhmHN.jpg"
-       }
-      },
-      {
-       "rank": 5,
+       "rank": 3,
        "title": "名偵探柯南 高速公路的墮天使",
        "url": "https://hamivideo.hinet.net/product/345591.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3549,6 +3527,28 @@
         "media_type": "movie",
         "title": "名偵探柯南：高速公路的墮天使",
         "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+       }
+      },
+      {
+       "rank": 4,
+       "title": "真愛每一天",
+       "url": "https://hamivideo.hinet.net/product/216756.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 122906,
+        "media_type": "movie",
+        "title": "真愛每一天",
+        "poster_path": "/rgYQIlpIAipsfAq2qOu0vSa1KqE.jpg"
+       }
+      },
+      {
+       "rank": 5,
+       "title": "惡靈古堡：爆發夜",
+       "url": "https://hamivideo.hinet.net/product/342474.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1423191,
+        "media_type": "movie",
+        "title": "惡靈古堡：爆發夜",
+        "poster_path": "/xSWenPGqkt3Bt8Kd8iqKFMhhmHN.jpg"
        }
       },
       {
@@ -3564,17 +3564,6 @@
       },
       {
        "rank": 7,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1263337,
-        "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
-       }
-      },
-      {
-       "rank": 8,
        "title": "汪汪隊立大功：恐龍大電影",
        "url": "https://hamivideo.hinet.net/product/339140.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3582,6 +3571,17 @@
         "media_type": "movie",
         "title": "汪汪隊立大功：恐龍大電影",
         "poster_path": "/sRw9z1lzOHGE5ocOvNWbM8O5QEV.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1263337,
+        "media_type": "movie",
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
        }
       },
       {
@@ -3597,13 +3597,13 @@
       },
       {
        "rank": 10,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=1&aplId=catCardId_222&menuId=139",
+       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
+       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
-        "id": 1101412,
+        "id": 1542261,
         "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
+        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
+        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
        }
       }
      ],
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 10:05"
+   "fetched": "2026-12-26 21:54"
   }
  ]
 }
