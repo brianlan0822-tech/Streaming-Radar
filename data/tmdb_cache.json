@@ -919,19 +919,19 @@
 },
 "tv:童話的逆襲-第一部": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:汪汪隊立大功：高空噴射救援": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:汪汪隊立大功特輯：極速賽車救援": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:鯊魚寶寶玩具車": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:小海螺與大鯨魚": {
 "m": null,
@@ -960,7 +960,7 @@
 },
 "tv:週末最強大 第二季 第13集": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:我獨自生活 第617集": {
 "m": null,
@@ -976,7 +976,7 @@
 },
 "tv:貝爾荒野求生全明星 第一季": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:小姐不熙娣 第1075集": {
 "m": null,
@@ -1177,7 +1177,7 @@
 },
 "movie:殺手不開槍": {
 "m": null,
-"d": "2026-12-18"
+"d": "2026-12-26"
 },
 "movie:陽光女子合唱團": {
 "m": {
@@ -1478,7 +1478,7 @@
 },
 "tv:末班車後，與上司在膠囊旅館傳遞微熱之夜": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-26"
 },
 "tv:黑色五葉草Season 2": {
 "m": {
@@ -90355,6 +90355,103 @@
 },
 "strict:mixed:逃出絕命屋": {
 "m": null,
+"d": "2026-12-26"
+},
+"movie:死亡賭局": {
+"m": {
+"id": 1461383,
+"media_type": "movie",
+"title": "死亡賭局",
+"poster_path": "/pV5ha7kF0vKCXMKrGbFWbyCEx0V.jpg"
+},
+"d": "2026-12-26"
+},
+"movie:三清：有祢我不怕": {
+"m": {
+"id": 1502602,
+"media_type": "movie",
+"title": "三清：有祢我不怕！",
+"poster_path": "/nadIQIDx6H3tdmoqplrF3mM3hUX.jpg"
+},
+"d": "2026-12-26"
+},
+"movie:帶我去月球": {
+"m": {
+"id": 487734,
+"media_type": "movie",
+"title": "帶我去月球",
+"poster_path": "/rowltwM9SkIukPVj9BwRab7mAUH.jpg"
+},
+"d": "2026-12-26"
+},
+"tv:名偵探柯南 警察學校篇 Wild Police Story CASE": {
+"m": null,
+"d": "2026-12-26"
+},
+"tv:我獨自生活 第585集": {
+"m": null,
+"d": "2026-12-26"
+},
+"tv:天才衝衝衝 第八十季 第1046集": {
+"m": null,
+"d": "2026-12-26"
+},
+"tv:大叔與美少年": {
+"m": {
+"id": 346323,
+"media_type": "tv",
+"title": "大叔與美少年",
+"poster_path": "/8LLiRojL5GczGz5W4vgnSvF3Wwo.jpg"
+},
+"d": "2026-12-26"
+},
+"movie:新娘百分百": {
+"m": {
+"id": 509,
+"media_type": "movie",
+"title": "新娘百分百",
+"poster_path": "/nS2veoAHMBwZTcmkSksmreHXOQR.jpg"
+},
+"d": "2026-12-26"
+},
+"movie:情書4K數位修復版": {
+"m": null,
+"d": "2026-12-26"
+},
+"movie:機動戰士鋼彈SEED FREEDOM": {
+"m": {
+"id": 1695893,
+"media_type": "movie",
+"title": "機動戰士鋼彈SEED FREEDOM ZERO",
+"poster_path": "/q4CBbeeJ3l7yacIHgICzNGP2FXp.jpg"
+},
+"d": "2026-12-26"
+},
+"movie:極凍之城": {
+"m": {
+"id": 341013,
+"media_type": "movie",
+"title": "極凍之城",
+"poster_path": "/tjTbZJg3aclFWy4TeWCopj0upaN.jpg"
+},
+"d": "2026-12-26"
+},
+"mixed:名偵探柯南 高速公路的墮天使": {
+"m": {
+"id": 1545621,
+"media_type": "movie",
+"title": "名偵探柯南：高速公路的墮天使",
+"poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+},
+"d": "2026-12-26"
+},
+"tv:小孩才做選擇": {
+"m": {
+"id": 316616,
+"media_type": "tv",
+"title": "小孩才做選擇",
+"poster_path": "/j6trSLdBF1jVZu1gbvuINgHFd0O.jpg"
+},
 "d": "2026-12-26"
 }
 }
