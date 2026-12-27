@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 21:54",
+ "updated": "2026-12-27 10:06",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "netflix-jp",
@@ -781,7 +781,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "netflix-kr",
@@ -1043,7 +1043,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "myvideo",
@@ -1056,6 +1056,17 @@
      "items": [
       {
        "rank": 1,
+       "title": "名偵探柯南 獨眼的殘像",
+       "url": "https://www.myvideo.net.tw/details/0/446676/",
+       "tmdb": {
+        "id": 1396965,
+        "media_type": "movie",
+        "title": "名偵探柯南：獨眼的殘像",
+        "poster_path": "/2q27TnpLrxW7lsT3V5AKF9Dt7aG.jpg"
+       }
+      },
+      {
+       "rank": 2,
        "title": "死亡賭局",
        "url": "https://www.myvideo.net.tw/details/0/448479/",
        "tmdb": {
@@ -1066,29 +1077,7 @@
        }
       },
       {
-       "rank": 2,
-       "title": "哪吒之魔童鬧海",
-       "url": "https://www.myvideo.net.tw/details/0/443739/",
-       "tmdb": {
-        "id": 980477,
-        "media_type": "movie",
-        "title": "哪吒之魔童鬧海",
-        "poster_path": "/9T23cEYRyk9Nn38tO0M4WzfGxZj.jpg"
-       }
-      },
-      {
        "rank": 3,
-       "title": "你能吃到媽媽煮的飯的次數，還剩365次",
-       "url": "https://www.myvideo.net.tw/details/0/454260/",
-       "tmdb": {
-        "id": 1411577,
-        "media_type": "movie",
-        "title": "你能吃到媽媽煮的飯的次數，還剩365次",
-        "poster_path": "/usynA8KwU8fBx6ZoIAxPKoFarM0.jpg"
-       }
-      },
-      {
-       "rank": 4,
        "title": "沙丘：第二部(4K 杜比)",
        "url": "https://www.myvideo.net.tw/details/0/393497/",
        "tmdb": {
@@ -1096,6 +1085,17 @@
         "media_type": "movie",
         "title": "沙丘：第二部",
         "poster_path": "/1p25wDEdFRRTtwtPFbtPHISefzG.jpg"
+       }
+      },
+      {
+       "rank": 4,
+       "title": "哪吒之魔童鬧海",
+       "url": "https://www.myvideo.net.tw/details/0/443739/",
+       "tmdb": {
+        "id": 980477,
+        "media_type": "movie",
+        "title": "哪吒之魔童鬧海",
+        "poster_path": "/9T23cEYRyk9Nn38tO0M4WzfGxZj.jpg"
        }
       },
       {
@@ -1122,6 +1122,17 @@
       },
       {
        "rank": 7,
+       "title": "你能吃到媽媽煮的飯的次數，還剩365次",
+       "url": "https://www.myvideo.net.tw/details/0/454260/",
+       "tmdb": {
+        "id": 1411577,
+        "media_type": "movie",
+        "title": "你能吃到媽媽煮的飯的次數，還剩365次",
+        "poster_path": "/usynA8KwU8fBx6ZoIAxPKoFarM0.jpg"
+       }
+      },
+      {
+       "rank": 8,
        "title": "帶我去月球",
        "url": "https://www.myvideo.net.tw/details/0/454188/",
        "tmdb": {
@@ -1132,36 +1143,20 @@
        }
       },
       {
-       "rank": 8,
-       "title": "愛是您．愛是我(數位修復一刀未剪版)",
-       "url": "https://www.myvideo.net.tw/details/0/406443/",
-       "tmdb": {
-        "id": 508,
-        "media_type": "movie",
-        "title": "愛是您・愛是我",
-        "poster_path": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg"
-       }
-      },
-      {
        "rank": 9,
-       "title": "蜘蛛人：無家日",
-       "url": "https://www.myvideo.net.tw/details/0/347889/",
-       "tmdb": {
-        "id": 634649,
-        "media_type": "movie",
-        "title": "蜘蛛人：無家日",
-        "poster_path": "/fm3fiiKCTJip2UAn78XJ8Avo49i.jpg"
-       }
+       "title": "沙丘 二部電影套裝",
+       "url": "https://www.myvideo.net.tw/details/1/35228/",
+       "tmdb": null
       },
       {
        "rank": 10,
-       "title": "救贖",
-       "url": "https://www.myvideo.net.tw/details/0/454186/",
+       "title": "電影哆啦A夢：大雄的繪畫世界物語",
+       "url": "https://www.myvideo.net.tw/details/0/446747/",
        "tmdb": {
-        "id": 534,
+        "id": 1372489,
         "media_type": "movie",
-        "title": "魔鬼終結者：未來救贖",
-        "poster_path": "/cPN3Zbwm95p9tP3lUyZ8TPGt2Pn.jpg"
+        "title": "電影哆啦A夢：大雄的繪畫世界物語",
+        "poster_path": "/puAxWoIq2AIEHsZpQZzOXng8JvC.jpg"
        }
       }
      ],
@@ -1238,17 +1233,6 @@
       },
       {
        "rank": 7,
-       "title": "傲慢與偏見",
-       "url": "https://www.myvideo.net.tw/details/3/32271/",
-       "tmdb": {
-        "id": 288672,
-        "media_type": "tv",
-        "title": "傲慢與偏見",
-        "poster_path": "/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg"
-       }
-      },
-      {
-       "rank": 8,
        "title": "警是個大佬",
        "url": "https://www.myvideo.net.tw/details/3/35273/",
        "tmdb": {
@@ -1259,18 +1243,7 @@
        }
       },
       {
-       "rank": 9,
-       "title": "她似巫山",
-       "url": "https://www.myvideo.net.tw/details/3/35275/",
-       "tmdb": {
-        "id": 319087,
-        "media_type": "tv",
-        "title": "她似巫山",
-        "poster_path": "/u0OI3mZPgcGGYOOZls6lPARHmFR.jpg"
-       }
-      },
-      {
-       "rank": 10,
+       "rank": 8,
        "title": "有愛我們床上談(TV版)",
        "url": "https://www.myvideo.net.tw/details/3/35069/",
        "tmdb": {
@@ -1279,6 +1252,23 @@
         "title": "有愛我們床上談",
         "poster_path": "/1rsGxyd8bIHzNkMnYSbc2dNRozP.jpg"
        }
+      },
+      {
+       "rank": 9,
+       "title": "傲慢與偏見",
+       "url": "https://www.myvideo.net.tw/details/3/32271/",
+       "tmdb": {
+        "id": 288672,
+        "media_type": "tv",
+        "title": "傲慢與偏見",
+        "poster_path": "/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "超越天堂島疑雲 聖誕特輯第2026季",
+       "url": "https://www.myvideo.net.tw/details/0/457258/",
+       "tmdb": null
       }
      ],
      "kind": "tv"
@@ -1288,28 +1278,6 @@
      "items": [
       {
        "rank": 1,
-       "title": "師兄啊師兄 實在太穩健了 第二季",
-       "url": "https://www.myvideo.net.tw/details/3/35268/",
-       "tmdb": {
-        "id": 218642,
-        "media_type": "tv",
-        "title": "師兄啊師兄",
-        "poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
-       }
-      },
-      {
-       "rank": 2,
-       "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-       "url": "https://www.myvideo.net.tw/details/3/33838/",
-       "tmdb": {
-        "id": 270603,
-        "media_type": "tv",
-        "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-        "poster_path": "/wAmAm8pLe7TNUal8GWYa9Z2mm4Z.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
        "url": "https://www.myvideo.net.tw/details/3/34584/",
        "tmdb": {
@@ -1320,29 +1288,7 @@
        }
       },
       {
-       "rank": 4,
-       "title": "師兄啊師兄 實在太穩健了",
-       "url": "https://www.myvideo.net.tw/details/3/35091/",
-       "tmdb": {
-        "id": 218642,
-        "media_type": "tv",
-        "title": "師兄啊師兄",
-        "poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
-       }
-      },
-      {
-       "rank": 5,
-       "title": "用【循環利息】強制收回借出的魔力",
-       "url": "https://www.myvideo.net.tw/details/3/34375/",
-       "tmdb": {
-        "id": 333622,
-        "media_type": "tv",
-        "title": "用【循環利息】強制收回借出的魔力",
-        "poster_path": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg"
-       }
-      },
-      {
-       "rank": 6,
+       "rank": 2,
        "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
        "url": "https://www.myvideo.net.tw/details/3/34504/",
        "tmdb": {
@@ -1353,18 +1299,29 @@
        }
       },
       {
-       "rank": 7,
-       "title": "世界最強的魔女，就此開始",
-       "url": "https://www.myvideo.net.tw/details/3/34382/",
+       "rank": 3,
+       "title": "用【循環利息】強制收回借出的魔力",
+       "url": "https://www.myvideo.net.tw/details/3/34375/",
        "tmdb": {
-        "id": 321518,
+        "id": 333622,
         "media_type": "tv",
-        "title": "世界最強的魔女，就此開始",
-        "poster_path": "/bPyxZhy9ikgICgCw5RomKNs22u3.jpg"
+        "title": "用【循環利息】強制收回借出的魔力",
+        "poster_path": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg"
        }
       },
       {
-       "rank": 8,
+       "rank": 4,
+       "title": "師兄啊師兄 實在太穩健了 第二季",
+       "url": "https://www.myvideo.net.tw/details/3/35268/",
+       "tmdb": {
+        "id": 218642,
+        "media_type": "tv",
+        "title": "師兄啊師兄",
+        "poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
+       }
+      },
+      {
+       "rank": 5,
        "title": "亂世千金倪亞．利斯頓轉生為嬌弱千金的弒神武人華麗無雙錄",
        "url": "https://www.myvideo.net.tw/details/3/34377/",
        "tmdb": {
@@ -1372,6 +1329,39 @@
         "media_type": "tv",
         "title": "亂世千金倪亞·利斯頓 轉生為嬌弱千金的弒神武人華麗無雙錄",
         "poster_path": "/3Wc5CjF7cJabDdN1hmwOfhUFaHu.jpg"
+       }
+      },
+      {
+       "rank": 6,
+       "title": "螢火蟲的出嫁",
+       "url": "https://www.myvideo.net.tw/details/3/34383/",
+       "tmdb": {
+        "id": 320909,
+        "media_type": "tv",
+        "title": "螢火蟲的出嫁",
+        "poster_path": "/njCYbVS3kWauZF9sRoRxm004s20.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "黑色五葉草 第二季",
+       "url": "https://www.myvideo.net.tw/details/3/34381/",
+       "tmdb": {
+        "id": 73223,
+        "media_type": "tv",
+        "title": "黑色五葉草",
+        "poster_path": "/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "世界最強的魔女，就此開始",
+       "url": "https://www.myvideo.net.tw/details/3/34382/",
+       "tmdb": {
+        "id": 321518,
+        "media_type": "tv",
+        "title": "世界最強的魔女，就此開始",
+        "poster_path": "/bPyxZhy9ikgICgCw5RomKNs22u3.jpg"
        }
       },
       {
@@ -1387,9 +1377,14 @@
       },
       {
        "rank": 10,
-       "title": "名偵探柯南 警察學校篇 Wild Police Story CASE",
-       "url": "https://www.myvideo.net.tw/details/3/22133/",
-       "tmdb": null
+       "title": "師兄啊師兄 實在太穩健了",
+       "url": "https://www.myvideo.net.tw/details/3/35091/",
+       "tmdb": {
+        "id": 218642,
+        "media_type": "tv",
+        "title": "師兄啊師兄",
+        "poster_path": "/xVjWvorankXeJBMUnzYywlHpwfe.jpg"
+       }
       }
      ],
      "kind": "tv"
@@ -1410,12 +1405,6 @@
       },
       {
        "rank": 2,
-       "title": "汪汪隊立大功：高空噴射救援",
-       "url": "https://www.myvideo.net.tw/details/0/438288/",
-       "tmdb": null
-      },
-      {
-       "rank": 3,
        "title": "妙妙犬布麗 第一季",
        "url": "https://www.myvideo.net.tw/details/3/22189/",
        "tmdb": {
@@ -1426,7 +1415,19 @@
        }
       },
       {
+       "rank": 3,
+       "title": "汪汪隊立大功：高空噴射救援",
+       "url": "https://www.myvideo.net.tw/details/0/438288/",
+       "tmdb": null
+      },
+      {
        "rank": 4,
+       "title": "汪汪隊立大功特輯：極速賽車救援",
+       "url": "https://www.myvideo.net.tw/details/0/403714/",
+       "tmdb": null
+      },
+      {
+       "rank": 5,
        "title": "妙妙犬布麗 第二季",
        "url": "https://www.myvideo.net.tw/details/3/26031/",
        "tmdb": {
@@ -1435,12 +1436,6 @@
         "title": "妙妙犬布麗",
         "poster_path": "/svH4CnVdgiF7LpDCBjJZSKYPUl7.jpg"
        }
-      },
-      {
-       "rank": 5,
-       "title": "汪汪隊立大功特輯：極速賽車救援",
-       "url": "https://www.myvideo.net.tw/details/0/403714/",
-       "tmdb": null
       },
       {
        "rank": 6,
@@ -1462,14 +1457,14 @@
       },
       {
        "rank": 9,
-       "title": "超級蟲蟲",
-       "url": "https://www.myvideo.net.tw/details/0/356809/",
+       "title": "童話的逆襲-第一部",
+       "url": "https://www.myvideo.net.tw/details/0/356835/",
        "tmdb": null
       },
       {
        "rank": 10,
-       "title": "童話的逆襲-第一部",
-       "url": "https://www.myvideo.net.tw/details/0/356835/",
+       "title": "超級蟲蟲",
+       "url": "https://www.myvideo.net.tw/details/0/356809/",
        "tmdb": null
       }
      ],
@@ -1503,18 +1498,30 @@
       },
       {
        "rank": 4,
+       "title": "傑米20分鐘聖誕上菜",
+       "url": "https://www.myvideo.net.tw/details/0/457262/",
+       "tmdb": null
+      },
+      {
+       "rank": 5,
+       "title": "週末最強大 第二季 第13集",
+       "url": "https://www.myvideo.net.tw/details/0/440927/",
+       "tmdb": null
+      },
+      {
+       "rank": 6,
        "title": "天才衝衝衝 第八十一季 第1047集",
        "url": "https://www.myvideo.net.tw/details/0/457180/",
        "tmdb": null
       },
       {
-       "rank": 5,
+       "rank": 7,
        "title": "葛雷漢諾頓秀 第三十四季 第12集",
        "url": "https://www.myvideo.net.tw/details/0/456103/",
        "tmdb": null
       },
       {
-       "rank": 6,
+       "rank": 8,
        "title": "藍色星球III",
        "url": "https://www.myvideo.net.tw/details/3/34789/",
        "tmdb": {
@@ -1525,27 +1532,15 @@
        }
       },
       {
-       "rank": 7,
-       "title": "我獨自生活 第585集",
-       "url": "https://www.myvideo.net.tw/details/0/422517/",
-       "tmdb": null
-      },
-      {
-       "rank": 8,
-       "title": "週末最強大 第二季 第12集",
-       "url": "https://www.myvideo.net.tw/details/0/440928/",
-       "tmdb": null
-      },
-      {
        "rank": 9,
-       "title": "週末最強大 第二季 第13集",
-       "url": "https://www.myvideo.net.tw/details/0/440927/",
+       "title": "熊貓寶寶去上學 第一季",
+       "url": "https://www.myvideo.net.tw/details/3/35257/",
        "tmdb": null
       },
       {
        "rank": 10,
-       "title": "天才衝衝衝 第八十季 第1046集",
-       "url": "https://www.myvideo.net.tw/details/0/442891/",
+       "title": "週末最強大 第二季 第12集",
+       "url": "https://www.myvideo.net.tw/details/0/440928/",
        "tmdb": null
       }
      ],
@@ -1553,7 +1548,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "friday",
@@ -1566,42 +1561,6 @@
      "items": [
       {
        "rank": 1,
-       "title": "只要有空，第五季",
-       "url": "https://video.friday.tw/show/detail/5231",
-       "kind": "tv",
-       "tmdb": {
-        "id": 247805,
-        "media_type": "tv",
-        "title": "只要有空，",
-        "poster_path": "/lhFKOaM0kmyxjyMXOvZhJsjda8i.jpg"
-       }
-      },
-      {
-       "rank": 2,
-       "title": "碰撞搜查線２",
-       "url": "https://video.friday.tw/drama/detail/5429",
-       "kind": "tv",
-       "tmdb": {
-        "id": 226102,
-        "media_type": "tv",
-        "title": "碰撞搜查線",
-        "poster_path": "/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg"
-       }
-      },
-      {
-       "rank": 3,
-       "title": "Running Man",
-       "url": "https://video.friday.tw/show/detail/1127",
-       "kind": "tv",
-       "tmdb": {
-        "id": 33238,
-        "media_type": "tv",
-        "title": "RUNNING MAN",
-        "poster_path": "/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
-       }
-      },
-      {
-       "rank": 4,
        "title": "好搭檔２",
        "url": "https://video.friday.tw/drama/detail/5431",
        "kind": "tv",
@@ -1613,19 +1572,7 @@
        }
       },
       {
-       "rank": 5,
-       "title": "拜託了冰箱",
-       "url": "https://video.friday.tw/show/detail/3861",
-       "kind": "tv",
-       "tmdb": {
-        "id": 73036,
-        "media_type": "tv",
-        "title": "拜託了冰箱",
-        "poster_path": "/gsaODMdzCBM9LXUu4afOd7mqGQo.jpg"
-       }
-      },
-      {
-       "rank": 6,
+       "rank": 2,
        "title": "大逃脫：都市怪談",
        "url": "https://video.friday.tw/show/detail/5483",
        "kind": "tv",
@@ -1637,19 +1584,7 @@
        }
       },
       {
-       "rank": 7,
-       "title": "對於我來説過於刻薄的經紀人－秘書鎮 第二季",
-       "url": "https://video.friday.tw/show/detail/5250",
-       "kind": "tv",
-       "tmdb": {
-        "id": 302173,
-        "media_type": "tv",
-        "title": "對於我來説過於刻薄的經紀人－秘書鎮",
-        "poster_path": "/7H2hHWyYTR0nnlsvqxLYfrhw21m.jpg"
-       }
-      },
-      {
-       "rank": 8,
+       "rank": 3,
        "title": "戀愛兄妹２",
        "url": "https://video.friday.tw/show/detail/5468",
        "kind": "tv",
@@ -1661,19 +1596,55 @@
        }
       },
       {
-       "rank": 9,
-       "title": "大叔與美少年",
-       "url": "https://video.friday.tw/show/detail/5498",
+       "rank": 4,
+       "title": "碰撞搜查線２",
+       "url": "https://video.friday.tw/drama/detail/5429",
        "kind": "tv",
        "tmdb": {
-        "id": 346323,
+        "id": 226102,
         "media_type": "tv",
-        "title": "大叔與美少年",
-        "poster_path": "/8LLiRojL5GczGz5W4vgnSvF3Wwo.jpg"
+        "title": "碰撞搜查線",
+        "poster_path": "/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg"
        }
       },
       {
-       "rank": 10,
+       "rank": 5,
+       "title": "只要有空，第五季",
+       "url": "https://video.friday.tw/show/detail/5231",
+       "kind": "tv",
+       "tmdb": {
+        "id": 247805,
+        "media_type": "tv",
+        "title": "只要有空，",
+        "poster_path": "/lhFKOaM0kmyxjyMXOvZhJsjda8i.jpg"
+       }
+      },
+      {
+       "rank": 6,
+       "title": "Running Man",
+       "url": "https://video.friday.tw/show/detail/1127",
+       "kind": "tv",
+       "tmdb": {
+        "id": 33238,
+        "media_type": "tv",
+        "title": "RUNNING MAN",
+        "poster_path": "/15SMnscZqd7HZ0bzruatOcKUlOV.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "拜託了冰箱",
+       "url": "https://video.friday.tw/show/detail/3861",
+       "kind": "tv",
+       "tmdb": {
+        "id": 73036,
+        "media_type": "tv",
+        "title": "拜託了冰箱",
+        "poster_path": "/gsaODMdzCBM9LXUu4afOd7mqGQo.jpg"
+       }
+      },
+      {
+       "rank": 8,
        "title": "家族計劃２",
        "url": "https://video.friday.tw/drama/detail/5470",
        "kind": "tv",
@@ -1682,6 +1653,30 @@
         "media_type": "tv",
         "title": "家族計劃",
         "poster_path": "/fYe8nLMmk33ENxHIqyRRsEutC7C.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "對於我來説過於刻薄的經紀人－秘書鎮 第二季",
+       "url": "https://video.friday.tw/show/detail/5250",
+       "kind": "tv",
+       "tmdb": {
+        "id": 302173,
+        "media_type": "tv",
+        "title": "對於我來説過於刻薄的經紀人－秘書鎮",
+        "poster_path": "/7H2hHWyYTR0nnlsvqxLYfrhw21m.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "宛如粼光夫婦日和（2026）",
+       "url": "https://video.friday.tw/drama/detail/5398",
+       "kind": "tv",
+       "tmdb": {
+        "id": 287338,
+        "media_type": "tv",
+        "title": "宛如粼光夫婦日和",
+        "poster_path": "/DHkQLS1Ol9zGGwuLcufssmt93w.jpg"
        }
       },
       {
@@ -1698,18 +1693,6 @@
       },
       {
        "rank": 12,
-       "title": "兩天一夜第4季",
-       "url": "https://video.friday.tw/show/detail/2068",
-       "kind": "tv",
-       "tmdb": {
-        "id": 30801,
-        "media_type": "tv",
-        "title": "兩天一夜",
-        "poster_path": "/id8DadRLPgv38eMVgqFruKbJ112.jpg"
-       }
-      },
-      {
-       "rank": 13,
        "title": "劉QUIZ ON THE BLOCK",
        "url": "https://video.friday.tw/show/detail/2110",
        "kind": "tv",
@@ -1721,27 +1704,39 @@
        }
       },
       {
-       "rank": 14,
-       "title": "我獨自生活",
-       "url": "https://video.friday.tw/show/detail/2069",
+       "rank": 13,
+       "title": "大叔與美少年",
+       "url": "https://video.friday.tw/show/detail/5498",
        "kind": "tv",
        "tmdb": {
-        "id": 65282,
+        "id": 346323,
         "media_type": "tv",
-        "title": "我獨自生活",
-        "poster_path": "/hbwDXXETI0QUGA14rPYfNVG46KL.jpg"
+        "title": "大叔與美少年",
+        "poster_path": "/8LLiRojL5GczGz5W4vgnSvF3Wwo.jpg"
+       }
+      },
+      {
+       "rank": 14,
+       "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+       "url": "https://video.friday.tw/anime/detail/5077",
+       "kind": "tv",
+       "tmdb": {
+        "id": 270603,
+        "media_type": "tv",
+        "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+        "poster_path": "/wAmAm8pLe7TNUal8GWYa9Z2mm4Z.jpg"
        }
       },
       {
        "rank": 15,
-       "title": "電影版女王偵訊室 THE FINAL",
-       "url": "https://video.friday.tw/movie/detail/151741",
+       "title": "水餃皇后",
+       "url": "https://video.friday.tw/movie/detail/151747",
        "kind": "movie",
        "tmdb": {
-        "id": 1063020,
+        "id": 1241924,
         "media_type": "movie",
-        "title": "電影版女王偵訊室 THE FINAL",
-        "poster_path": "/gVNAJ4Ej6KwpbvVHSGliyqQe5IY.jpg"
+        "title": "水餃皇后",
+        "poster_path": "/3xfohHcBHB1tkgG8wqUmvo7Qklp.jpg"
        }
       }
      ],
@@ -1752,6 +1747,30 @@
      "items": [
       {
        "rank": 1,
+       "title": "水餃皇后",
+       "url": "https://video.friday.tw/movie/detail/151747",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1241924,
+        "media_type": "movie",
+        "title": "水餃皇后",
+        "poster_path": "/3xfohHcBHB1tkgG8wqUmvo7Qklp.jpg"
+       }
+      },
+      {
+       "rank": 2,
+       "title": "死亡賭局",
+       "url": "https://video.friday.tw/movie/detail/151757",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1461383,
+        "media_type": "movie",
+        "title": "死亡賭局",
+        "poster_path": "/pV5ha7kF0vKCXMKrGbFWbyCEx0V.jpg"
+       }
+      },
+      {
+       "rank": 3,
        "title": "電影版女王偵訊室 THE FINAL",
        "url": "https://video.friday.tw/movie/detail/151741",
        "kind": "movie",
@@ -1763,7 +1782,7 @@
        }
       },
       {
-       "rank": 2,
+       "rank": 4,
        "title": "夢想出擊",
        "url": "https://video.friday.tw/movie/detail/151740",
        "kind": "movie",
@@ -1775,43 +1794,7 @@
        }
       },
       {
-       "rank": 3,
-       "title": "貪婪：慾望之島",
-       "url": "https://video.friday.tw/movie/detail/151595",
-       "kind": "movie",
-       "tmdb": {
-        "id": 458083,
-        "media_type": "movie",
-        "title": "縱慾島",
-        "poster_path": "/xnr7ad5006wMEIo6A0k3Rds6TB0.jpg"
-       }
-      },
-      {
-       "rank": 4,
-       "title": "聖誕鼠迷藏",
-       "url": "https://video.friday.tw/movie/detail/150844",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1427833,
-        "media_type": "movie",
-        "title": "聖誕鼠迷藏",
-        "poster_path": "/suVq9kNKTdlSFxMx7GMGxy3BvOj.jpg"
-       }
-      },
-      {
        "rank": 5,
-       "title": "明日的過客",
-       "url": "https://video.friday.tw/movie/detail/151753",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1537151,
-        "media_type": "movie",
-        "title": "明日的過客",
-        "poster_path": "/iw2b17PHcKUojuQ5uK4eo4Kv9Pu.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "奧德賽",
        "url": "https://video.friday.tw/movie/detail/151095",
        "kind": "movie",
@@ -1820,6 +1803,18 @@
         "media_type": "movie",
         "title": "奧德賽",
         "poster_path": "/d7MiRRamaAe58DacYEo2ZgziBBv.jpg"
+       }
+      },
+      {
+       "rank": 6,
+       "title": "貪婪：慾望之島",
+       "url": "https://video.friday.tw/movie/detail/151595",
+       "kind": "movie",
+       "tmdb": {
+        "id": 458083,
+        "media_type": "movie",
+        "title": "縱慾島",
+        "poster_path": "/xnr7ad5006wMEIo6A0k3Rds6TB0.jpg"
        }
       },
       {
@@ -1836,18 +1831,42 @@
       },
       {
        "rank": 8,
-       "title": "初戀33次",
-       "url": "https://video.friday.tw/movie/detail/138931",
+       "title": "那些山教我的事",
+       "url": "https://video.friday.tw/movie/detail/151583",
        "kind": "movie",
        "tmdb": {
-        "id": 1397790,
+        "id": 1532481,
         "media_type": "movie",
-        "title": "初戀33次",
-        "poster_path": "/cgMTqbWGAazoLzkjg7k7ItFM4WB.jpg"
+        "title": "那些山教我的事",
+        "poster_path": "/tGO9kkgjXbGQhLXYKd3I5ujl9EJ.jpg"
        }
       },
       {
        "rank": 9,
+       "title": "聖誕鼠迷藏",
+       "url": "https://video.friday.tw/movie/detail/150844",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1427833,
+        "media_type": "movie",
+        "title": "聖誕鼠迷藏",
+        "poster_path": "/suVq9kNKTdlSFxMx7GMGxy3BvOj.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "明日的過客",
+       "url": "https://video.friday.tw/movie/detail/151753",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1537151,
+        "media_type": "movie",
+        "title": "明日的過客",
+        "poster_path": "/iw2b17PHcKUojuQ5uK4eo4Kv9Pu.jpg"
+       }
+      },
+      {
+       "rank": 11,
        "title": "地鐵終結站",
        "url": "https://video.friday.tw/movie/detail/151227",
        "kind": "movie",
@@ -1859,43 +1878,7 @@
        }
       },
       {
-       "rank": 10,
-       "title": "世界的主人",
-       "url": "https://video.friday.tw/movie/detail/151553",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1317512,
-        "media_type": "movie",
-        "title": "世界的主人",
-        "poster_path": "/5rlHFvTQ2BnnWtFo0uPRw6S2kTz.jpg"
-       }
-      },
-      {
-       "rank": 11,
-       "title": "自殺通告",
-       "url": "https://video.friday.tw/movie/detail/151748",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1543753,
-        "media_type": "movie",
-        "title": "自殺通告",
-        "poster_path": "/4T9rajICr1KHscEH3lYP493Zq3L.jpg"
-       }
-      },
-      {
        "rank": 12,
-       "title": "留給你的甜度",
-       "url": "https://video.friday.tw/movie/detail/136076",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1325556,
-        "media_type": "movie",
-        "title": "留給你的甜度",
-        "poster_path": "/4eZC1FJe1kKCcrZnTgDwyMfgPXW.jpg"
-       }
-      },
-      {
-       "rank": 13,
        "title": "野獸之心",
        "url": "https://video.friday.tw/movie/detail/151092",
        "kind": "movie",
@@ -1907,23 +1890,35 @@
        }
       },
       {
+       "rank": 13,
+       "title": "我的房客有鬼",
+       "url": "https://video.friday.tw/movie/detail/151743",
+       "kind": "movie",
+       "tmdb": null
+      },
+      {
        "rank": 14,
-       "title": "超人力霸王．起源",
-       "url": "https://video.friday.tw/movie/detail/151576",
+       "title": "自殺通告",
+       "url": "https://video.friday.tw/movie/detail/151748",
        "kind": "movie",
        "tmdb": {
-        "id": 1677118,
+        "id": 1543753,
         "media_type": "movie",
-        "title": "超人力霸王．起源",
-        "poster_path": "/qqDn5zPaHnqBWsWo8rx8yYUW57x.jpg"
+        "title": "自殺通告",
+        "poster_path": "/4T9rajICr1KHscEH3lYP493Zq3L.jpg"
        }
       },
       {
        "rank": 15,
-       "title": "殺手不開槍",
-       "url": "https://video.friday.tw/movie/detail/151559",
+       "title": "愛是您・愛是我(數位修復一刀未剪版)",
+       "url": "https://video.friday.tw/movie/detail/63316",
        "kind": "movie",
-       "tmdb": null
+       "tmdb": {
+        "id": 508,
+        "media_type": "movie",
+        "title": "愛是您・愛是我",
+        "poster_path": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg"
+       }
       }
      ],
      "kind": "movie"
@@ -1933,18 +1928,6 @@
      "items": [
       {
        "rank": 1,
-       "title": "碰撞搜查線２",
-       "url": "https://video.friday.tw/drama/detail/5429",
-       "kind": "tv",
-       "tmdb": {
-        "id": 226102,
-        "media_type": "tv",
-        "title": "碰撞搜查線",
-        "poster_path": "/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg"
-       }
-      },
-      {
-       "rank": 2,
        "title": "好搭檔２",
        "url": "https://video.friday.tw/drama/detail/5431",
        "kind": "tv",
@@ -1953,6 +1936,18 @@
         "media_type": "tv",
         "title": "好搭檔",
         "poster_path": "/iCMQX2PN0943XD5iKf3fOAlsgHi.jpg"
+       }
+      },
+      {
+       "rank": 2,
+       "title": "碰撞搜查線２",
+       "url": "https://video.friday.tw/drama/detail/5429",
+       "kind": "tv",
+       "tmdb": {
+        "id": 226102,
+        "media_type": "tv",
+        "title": "碰撞搜查線",
+        "poster_path": "/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg"
        }
       },
       {
@@ -2017,18 +2012,6 @@
       },
       {
        "rank": 8,
-       "title": "BOSS的甜蜜誘惑",
-       "url": "https://video.friday.tw/drama/detail/5427",
-       "kind": "tv",
-       "tmdb": {
-        "id": 326975,
-        "media_type": "tv",
-        "title": "BOSS的甜蜜誘惑",
-        "poster_path": "/peQVEJPOdAAi6b0TTNusyddhVTX.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "家族計劃",
        "url": "https://video.friday.tw/drama/detail/3833",
        "kind": "tv",
@@ -2037,6 +2020,18 @@
         "media_type": "tv",
         "title": "家族計劃",
         "poster_path": "/fYe8nLMmk33ENxHIqyRRsEutC7C.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "BOSS的甜蜜誘惑",
+       "url": "https://video.friday.tw/drama/detail/5427",
+       "kind": "tv",
+       "tmdb": {
+        "id": 326975,
+        "media_type": "tv",
+        "title": "BOSS的甜蜜誘惑",
+        "poster_path": "/peQVEJPOdAAi6b0TTNusyddhVTX.jpg"
        }
       },
       {
@@ -2053,18 +2048,6 @@
       },
       {
        "rank": 11,
-       "title": "模範計程車２",
-       "url": "https://video.friday.tw/drama/detail/2846",
-       "kind": "tv",
-       "tmdb": {
-        "id": 119769,
-        "media_type": "tv",
-        "title": "模範計程車",
-        "poster_path": "/ruMu7StmFaZwCS0dxTC4wNAzhwd.jpg"
-       }
-      },
-      {
-       "rank": 12,
        "title": "冬季",
        "url": "https://video.friday.tw/drama/detail/5469",
        "kind": "tv",
@@ -2073,6 +2056,18 @@
         "media_type": "tv",
         "title": "冬季",
         "poster_path": "/guAldOWM7aInGOPZWOKQuF5fuJs.jpg"
+       }
+      },
+      {
+       "rank": 12,
+       "title": "模範計程車２",
+       "url": "https://video.friday.tw/drama/detail/2846",
+       "kind": "tv",
+       "tmdb": {
+        "id": 119769,
+        "media_type": "tv",
+        "title": "模範計程車",
+        "poster_path": "/ruMu7StmFaZwCS0dxTC4wNAzhwd.jpg"
        }
       },
       {
@@ -2089,6 +2084,18 @@
       },
       {
        "rank": 14,
+       "title": "現在不是外遇的問題",
+       "url": "https://video.friday.tw/drama/detail/5113",
+       "kind": "tv",
+       "tmdb": {
+        "id": 301418,
+        "media_type": "tv",
+        "title": "現在不是外遇的問題",
+        "poster_path": "/xBSDiZJ2DBrgkxugSV6xD4ZomW1.jpg"
+       }
+      },
+      {
+       "rank": 15,
        "title": "獨一無二的浪漫",
        "url": "https://video.friday.tw/drama/detail/5430",
        "kind": "tv",
@@ -2097,18 +2104,6 @@
         "media_type": "tv",
         "title": "獨一無二的浪漫",
         "poster_path": "/i30NhBPA1Fh7yvZ0dNWtWHBFmh1.jpg"
-       }
-      },
-      {
-       "rank": 15,
-       "title": "給你夢想",
-       "url": "https://video.friday.tw/drama/detail/5044",
-       "kind": "tv",
-       "tmdb": {
-        "id": 301412,
-        "media_type": "tv",
-        "title": "給你夢想",
-        "poster_path": "/AoSrsUluuXcXZOO1IrZPnIqESQd.jpg"
        }
       }
      ],
@@ -2167,18 +2162,6 @@
       },
       {
        "rank": 5,
-       "title": "伊呂波的戀愛穿越時空",
-       "url": "https://video.friday.tw/drama/detail/5352",
-       "kind": "tv",
-       "tmdb": {
-        "id": 334678,
-        "media_type": "tv",
-        "title": "伊呂波的戀愛穿越時空",
-        "poster_path": "/gj1OBd3OYOpg2Dxs6fNqZGM2eIS.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "VIVANT（2026）",
        "url": "https://video.friday.tw/drama/detail/5039",
        "kind": "tv",
@@ -2190,15 +2173,27 @@
        }
       },
       {
-       "rank": 7,
-       "title": "十六夜膳房",
-       "url": "https://video.friday.tw/drama/detail/5328",
+       "rank": 6,
+       "title": "伊呂波的戀愛穿越時空",
+       "url": "https://video.friday.tw/drama/detail/5352",
        "kind": "tv",
        "tmdb": {
-        "id": 334351,
+        "id": 334678,
         "media_type": "tv",
-        "title": "十六夜膳房",
-        "poster_path": "/zDNTcpvyWeOUetZFUmRxGKUuZJm.jpg"
+        "title": "伊呂波的戀愛穿越時空",
+        "poster_path": "/gj1OBd3OYOpg2Dxs6fNqZGM2eIS.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "由你主動吻我吧",
+       "url": "https://video.friday.tw/drama/detail/5331",
+       "kind": "tv",
+       "tmdb": {
+        "id": 330370,
+        "media_type": "tv",
+        "title": "由你主動吻我吧",
+        "poster_path": "/wjN2jseW7RIuTWAJw4U5iqEJIIJ.jpg"
        }
       },
       {
@@ -2215,14 +2210,14 @@
       },
       {
        "rank": 9,
-       "title": "由你主動吻我吧",
-       "url": "https://video.friday.tw/drama/detail/5331",
+       "title": "十六夜膳房",
+       "url": "https://video.friday.tw/drama/detail/5328",
        "kind": "tv",
        "tmdb": {
-        "id": 330370,
+        "id": 334351,
         "media_type": "tv",
-        "title": "由你主動吻我吧",
-        "poster_path": "/wjN2jseW7RIuTWAJw4U5iqEJIIJ.jpg"
+        "title": "十六夜膳房",
+        "poster_path": "/zDNTcpvyWeOUetZFUmRxGKUuZJm.jpg"
        }
       },
       {
@@ -2263,18 +2258,6 @@
       },
       {
        "rank": 13,
-       "title": "青與碧",
-       "url": "https://video.friday.tw/drama/detail/5330",
-       "kind": "tv",
-       "tmdb": {
-        "id": 333121,
-        "media_type": "tv",
-        "title": "青與碧",
-        "poster_path": "/yeDirYyR95be0mSKJOxJeUIUaIT.jpg"
-       }
-      },
-      {
-       "rank": 14,
        "title": "我在學校旅行中被分到了一個糟糕的小組 第2季",
        "url": "https://video.friday.tw/drama/detail/5442",
        "kind": "tv",
@@ -2286,15 +2269,27 @@
        }
       },
       {
-       "rank": 15,
-       "title": "寵我男友養成記～從炮友變本命的女孩心事～",
-       "url": "https://video.friday.tw/drama/detail/5326",
+       "rank": 14,
+       "title": "青與碧",
+       "url": "https://video.friday.tw/drama/detail/5330",
        "kind": "tv",
        "tmdb": {
-        "id": 333358,
+        "id": 333121,
         "media_type": "tv",
-        "title": "寵我男友養成記～從炮友變本命的女孩心事～",
-        "poster_path": "/vRJOWXG6pEwfdlkga8eLRdZ9VB.jpg"
+        "title": "青與碧",
+        "poster_path": "/yeDirYyR95be0mSKJOxJeUIUaIT.jpg"
+       }
+      },
+      {
+       "rank": 15,
+       "title": "夠了爸爸！",
+       "url": "https://video.friday.tw/drama/detail/5329",
+       "kind": "tv",
+       "tmdb": {
+        "id": 331304,
+        "media_type": "tv",
+        "title": "夠了爸爸！",
+        "poster_path": "/2R82jYrmrN4ksrc14ITM4xoXzoo.jpg"
        }
       }
      ],
@@ -2305,14 +2300,14 @@
      "items": [
       {
        "rank": 1,
-       "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-       "url": "https://video.friday.tw/anime/detail/5363",
+       "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+       "url": "https://video.friday.tw/anime/detail/5077",
        "kind": "tv",
        "tmdb": {
-        "id": 313346,
+        "id": 270603,
         "media_type": "tv",
-        "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-        "poster_path": "/o9H7ilP8QoNBTxTOF7ojWbbqbQl.jpg"
+        "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+        "poster_path": "/wAmAm8pLe7TNUal8GWYa9Z2mm4Z.jpg"
        }
       },
       {
@@ -2329,26 +2324,26 @@
       },
       {
        "rank": 3,
-       "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-       "url": "https://video.friday.tw/anime/detail/5077",
+       "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+       "url": "https://video.friday.tw/anime/detail/5363",
        "kind": "tv",
        "tmdb": {
-        "id": 270603,
+        "id": 313346,
         "media_type": "tv",
-        "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-        "poster_path": "/wAmAm8pLe7TNUal8GWYa9Z2mm4Z.jpg"
+        "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+        "poster_path": "/o9H7ilP8QoNBTxTOF7ojWbbqbQl.jpg"
        }
       },
       {
        "rank": 4,
-       "title": "世界最強的魔女，就此開始",
-       "url": "https://video.friday.tw/anime/detail/5391",
+       "title": "凡人修仙傳 第5季",
+       "url": "https://video.friday.tw/anime/detail/5012",
        "kind": "tv",
        "tmdb": {
-        "id": 321518,
+        "id": 106449,
         "media_type": "tv",
-        "title": "世界最強的魔女，就此開始",
-        "poster_path": "/bPyxZhy9ikgICgCw5RomKNs22u3.jpg"
+        "title": "凡人修仙傳",
+        "poster_path": "/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg"
        }
       },
       {
@@ -2365,14 +2360,14 @@
       },
       {
        "rank": 6,
-       "title": "凡人修仙傳 第5季",
-       "url": "https://video.friday.tw/anime/detail/5012",
+       "title": "世界最強的魔女，就此開始",
+       "url": "https://video.friday.tw/anime/detail/5391",
        "kind": "tv",
        "tmdb": {
-        "id": 106449,
+        "id": 321518,
         "media_type": "tv",
-        "title": "凡人修仙傳",
-        "poster_path": "/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg"
+        "title": "世界最強的魔女，就此開始",
+        "poster_path": "/bPyxZhy9ikgICgCw5RomKNs22u3.jpg"
        }
       },
       {
@@ -2389,61 +2384,13 @@
       },
       {
        "rank": 8,
-       "title": "佐佐木與文鳥小嗶 Season2",
-       "url": "https://video.friday.tw/anime/detail/5386",
-       "kind": "tv",
-       "tmdb": {
-        "id": 206630,
-        "media_type": "tv",
-        "title": "佐佐木與文鳥小嗶",
-        "poster_path": "/kfUIFZwVWZwcE06cdqc4OkPL1nQ.jpg"
-       }
-      },
-      {
-       "rank": 9,
-       "title": "用【循環利息】強制收回借出的魔力",
-       "url": "https://video.friday.tw/anime/detail/5388",
-       "kind": "tv",
-       "tmdb": {
-        "id": 333622,
-        "media_type": "tv",
-        "title": "用【循環利息】強制收回借出的魔力",
-        "poster_path": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg"
-       }
-      },
-      {
-       "rank": 10,
-       "title": "黑色五葉草Season 2",
-       "url": "https://video.friday.tw/anime/detail/5361",
-       "kind": "tv",
-       "tmdb": {
-        "id": 73223,
-        "media_type": "tv",
-        "title": "黑色五葉草",
-        "poster_path": "/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg"
-       }
-      },
-      {
-       "rank": 11,
        "title": "末班車後，與上司在膠囊旅館傳遞微熱之夜",
        "url": "https://video.friday.tw/anime/detail/5418",
        "kind": "tv",
        "tmdb": null
       },
       {
-       "rank": 12,
-       "title": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
-       "url": "https://video.friday.tw/anime/detail/5372",
-       "kind": "tv",
-       "tmdb": {
-        "id": 283692,
-        "media_type": "tv",
-        "title": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
-        "poster_path": "/ccLkKM9nZ4eR2ZjDg2vpOCInZro.jpg"
-       }
-      },
-      {
-       "rank": 13,
+       "rank": 9,
        "title": "名偵探柯南（803－）",
        "url": "https://video.friday.tw/anime/detail/1535",
        "kind": "tv",
@@ -2455,15 +2402,63 @@
        }
       },
       {
-       "rank": 14,
-       "title": "轉生哥布林有問題嗎？",
-       "url": "https://video.friday.tw/anime/detail/5365",
+       "rank": 10,
+       "title": "用【循環利息】強制收回借出的魔力",
+       "url": "https://video.friday.tw/anime/detail/5388",
        "kind": "tv",
        "tmdb": {
-        "id": 316694,
+        "id": 333622,
         "media_type": "tv",
-        "title": "轉生哥布林有問題嗎？",
-        "poster_path": "/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg"
+        "title": "用【循環利息】強制收回借出的魔力",
+        "poster_path": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg"
+       }
+      },
+      {
+       "rank": 11,
+       "title": "冰劍的魔術師將要統一世界 2",
+       "url": "https://video.friday.tw/anime/detail/5369",
+       "kind": "tv",
+       "tmdb": {
+        "id": 200777,
+        "media_type": "tv",
+        "title": "冰劍的魔術師將要統一世界",
+        "poster_path": "/tswtiGOKsWkNESayKuGPzI4B2g9.jpg"
+       }
+      },
+      {
+       "rank": 12,
+       "title": "黑色五葉草Season 2",
+       "url": "https://video.friday.tw/anime/detail/5361",
+       "kind": "tv",
+       "tmdb": {
+        "id": 73223,
+        "media_type": "tv",
+        "title": "黑色五葉草",
+        "poster_path": "/5J7D0bA6fCFnrJeiCwJvR4TSeg5.jpg"
+       }
+      },
+      {
+       "rank": 13,
+       "title": "轉生貴族憑鑑定技能扭轉人生 第3季",
+       "url": "https://video.friday.tw/anime/detail/5370",
+       "kind": "tv",
+       "tmdb": {
+        "id": 237150,
+        "media_type": "tv",
+        "title": "轉生貴族憑鑑定技能扭轉人生～繼承弱小領土後，招募優秀人才打造最強領土～",
+        "poster_path": "/iE4LPS2fizaXrKb5mIluByJahin.jpg"
+       }
+      },
+      {
+       "rank": 14,
+       "title": "佐佐木與文鳥小嗶 Season2",
+       "url": "https://video.friday.tw/anime/detail/5386",
+       "kind": "tv",
+       "tmdb": {
+        "id": 206630,
+        "media_type": "tv",
+        "title": "佐佐木與文鳥小嗶",
+        "poster_path": "/kfUIFZwVWZwcE06cdqc4OkPL1nQ.jpg"
        }
       },
       {
@@ -2510,26 +2505,26 @@
       },
       {
        "rank": 3,
-       "title": "一一【4K】",
-       "url": "https://video.friday.tw/movie/detail/143385",
+       "title": "俘虜",
+       "url": "https://video.friday.tw/movie/detail/63315",
        "kind": "movie",
        "tmdb": {
-        "id": 25538,
+        "id": 11948,
         "media_type": "movie",
-        "title": "一一",
-        "poster_path": "/mlgapXNnBuApMzBc2jVKZQvuFMY.jpg"
+        "title": "俘虜",
+        "poster_path": "/fnBZHBDMam4QNRimp9Z2k5q2AaZ.jpg"
        }
       },
       {
        "rank": 4,
-       "title": "碧海藍天",
-       "url": "https://video.friday.tw/movie/detail/11521",
+       "title": "青春電幻物語",
+       "url": "https://video.friday.tw/movie/detail/88408",
        "kind": "movie",
        "tmdb": {
-        "id": 175,
+        "id": 16664,
         "media_type": "movie",
-        "title": "碧海藍天",
-        "poster_path": "/ikD0ORv6IXkupSEwXlgMDm5fPeX.jpg"
+        "title": "青春電幻物語",
+        "poster_path": "/1sDlfRHu4DaGaV54WAs90Ki8etL.jpg"
        }
       },
       {
@@ -2546,6 +2541,42 @@
       },
       {
        "rank": 6,
+       "title": "一一【4K】",
+       "url": "https://video.friday.tw/movie/detail/143385",
+       "kind": "movie",
+       "tmdb": {
+        "id": 25538,
+        "media_type": "movie",
+        "title": "一一",
+        "poster_path": "/mlgapXNnBuApMzBc2jVKZQvuFMY.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "碧海藍天",
+       "url": "https://video.friday.tw/movie/detail/11521",
+       "kind": "movie",
+       "tmdb": {
+        "id": 175,
+        "media_type": "movie",
+        "title": "碧海藍天",
+        "poster_path": "/ikD0ORv6IXkupSEwXlgMDm5fPeX.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "哆啦A夢：大雄在魔界大冒險",
+       "url": "https://video.friday.tw/movie/detail/143085",
+       "kind": "movie",
+       "tmdb": {
+        "id": 161699,
+        "media_type": "movie",
+        "title": "哆啦A夢：大雄在魔界大冒險",
+        "poster_path": "/upLkOiv3MR4DR6guGaL2fO0H2D9.jpg"
+       }
+      },
+      {
+       "rank": 9,
        "title": "人狼",
        "url": "https://video.friday.tw/movie/detail/16043",
        "kind": "movie",
@@ -2557,43 +2588,31 @@
        }
       },
       {
-       "rank": 7,
-       "title": "四月物語",
-       "url": "https://video.friday.tw/movie/detail/98142",
-       "kind": "movie",
-       "tmdb": {
-        "id": 72933,
-        "media_type": "movie",
-        "title": "四月物語",
-        "poster_path": "/mnCYaCdZQdGuLKGL8OTH3QkIqPw.jpg"
-       }
-      },
-      {
-       "rank": 8,
-       "title": "俘虜",
-       "url": "https://video.friday.tw/movie/detail/63315",
-       "kind": "movie",
-       "tmdb": {
-        "id": 11948,
-        "media_type": "movie",
-        "title": "俘虜",
-        "poster_path": "/fnBZHBDMam4QNRimp9Z2k5q2AaZ.jpg"
-       }
-      },
-      {
-       "rank": 9,
-       "title": "感官世界（數位修復全見版）【4K】",
-       "url": "https://video.friday.tw/movie/detail/60320",
-       "kind": "movie",
-       "tmdb": {
-        "id": 5879,
-        "media_type": "movie",
-        "title": "感官世界",
-        "poster_path": "/d4TmtgOKDoRrdACNPonMrL8ILA4.jpg"
-       }
-      },
-      {
        "rank": 10,
+       "title": "哆啦A夢：大雄與銀河超特快列車",
+       "url": "https://video.friday.tw/movie/detail/143092",
+       "kind": "movie",
+       "tmdb": {
+        "id": 106164,
+        "media_type": "movie",
+        "title": "哆啦A夢：大雄與銀河超特快列車",
+        "poster_path": "/vVoaSWENxD3A239alWEzl2FQ6WC.jpg"
+       }
+      },
+      {
+       "rank": 11,
+       "title": "哆啦A夢：大雄西遊記",
+       "url": "https://video.friday.tw/movie/detail/143089",
+       "kind": "movie",
+       "tmdb": {
+        "id": 136241,
+        "media_type": "movie",
+        "title": "哆啦A夢：大雄西遊記",
+        "poster_path": "/4zyar9UmWp5yFOXf0YzHN6p72VR.jpg"
+       }
+      },
+      {
+       "rank": 12,
        "title": "新娘百分百",
        "url": "https://video.friday.tw/movie/detail/4150",
        "kind": "movie",
@@ -2605,19 +2624,31 @@
        }
       },
       {
-       "rank": 11,
-       "title": "殭屍先生",
-       "url": "https://video.friday.tw/movie/detail/114292",
+       "rank": 13,
+       "title": "感官世界（數位修復全見版）【4K】",
+       "url": "https://video.friday.tw/movie/detail/60320",
        "kind": "movie",
        "tmdb": {
-        "id": 67342,
+        "id": 5879,
         "media_type": "movie",
-        "title": "暫時停止呼吸",
-        "poster_path": "/iqJW0Cfd7khY5t8wVTQ1jyrnHRJ.jpg"
+        "title": "感官世界",
+        "poster_path": "/d4TmtgOKDoRrdACNPonMrL8ILA4.jpg"
        }
       },
       {
-       "rank": 12,
+       "rank": 14,
+       "title": "跟蹤",
+       "url": "https://video.friday.tw/movie/detail/146966",
+       "kind": "movie",
+       "tmdb": {
+        "id": 37984,
+        "media_type": "movie",
+        "title": "跟蹤",
+        "poster_path": "/7dbbZ3l857CP4z1XPJHnPxaI7fJ.jpg"
+       }
+      },
+      {
+       "rank": 15,
        "title": "哆啦A夢：大雄的南海大冒險",
        "url": "https://video.friday.tw/movie/detail/143094",
        "kind": "movie",
@@ -2626,37 +2657,6 @@
         "media_type": "movie",
         "title": "哆啦A夢：大雄的南海大冒險",
         "poster_path": "/vINaCTJPbDTs0vrTKLp5DkzGH7h.jpg"
-       }
-      },
-      {
-       "rank": 13,
-       "title": "哆啦A夢：大雄與鐵人兵團",
-       "url": "https://video.friday.tw/movie/detail/143087",
-       "kind": "movie",
-       "tmdb": {
-        "id": 88625,
-        "media_type": "movie",
-        "title": "哆啦A夢：大雄與鐵人兵團",
-        "poster_path": "/umX6dp0rdzPp2Jny2eUysdqhzdb.jpg"
-       }
-      },
-      {
-       "rank": 14,
-       "title": "情書4K數位修復版",
-       "url": "https://video.friday.tw/movie/detail/138943",
-       "kind": "movie",
-       "tmdb": null
-      },
-      {
-       "rank": 15,
-       "title": "青春電幻物語",
-       "url": "https://video.friday.tw/movie/detail/88408",
-       "kind": "movie",
-       "tmdb": {
-        "id": 16664,
-        "media_type": "movie",
-        "title": "青春電幻物語",
-        "poster_path": "/1sDlfRHu4DaGaV54WAs90Ki8etL.jpg"
        }
       }
      ],
@@ -2703,18 +2703,6 @@
       },
       {
        "rank": 4,
-       "title": "誤闖遺忘島",
-       "url": "https://video.friday.tw/movie/detail/151094",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1465063,
-        "media_type": "movie",
-        "title": "誤闖遺忘島",
-        "poster_path": "/7m66kXWc767whPoBl0vTTmvsqa3.jpg"
-       }
-      },
-      {
-       "rank": 5,
        "title": "東京教父",
        "url": "https://video.friday.tw/movie/detail/9506",
        "kind": "movie",
@@ -2726,43 +2714,7 @@
        }
       },
       {
-       "rank": 6,
-       "title": "劇場版 排球少年！！ 垃圾場的決戰",
-       "url": "https://video.friday.tw/movie/detail/131992",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1012201,
-        "media_type": "movie",
-        "title": "劇場版 排球少年!! 垃圾場的決戰",
-        "poster_path": "/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg"
-       }
-      },
-      {
-       "rank": 7,
-       "title": "神隱少女",
-       "url": "https://video.friday.tw/movie/detail/57148",
-       "kind": "movie",
-       "tmdb": {
-        "id": 129,
-        "media_type": "movie",
-        "title": "神隱少女",
-        "poster_path": "/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
-       }
-      },
-      {
-       "rank": 8,
-       "title": "劇場版 咒術迴戰 懷玉·玉折",
-       "url": "https://video.friday.tw/movie/detail/151746",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1338799,
-        "media_type": "movie",
-        "title": "劇場版 咒術迴戰 懷玉‧玉折",
-        "poster_path": "/6ba0v6ukqfn1eNx2clquCCtzCQA.jpg"
-       }
-      },
-      {
-       "rank": 9,
+       "rank": 5,
        "title": "小小兵＆大怪獸",
        "url": "https://video.friday.tw/movie/detail/146539",
        "kind": "movie",
@@ -2774,7 +2726,31 @@
        }
       },
       {
-       "rank": 10,
+       "rank": 6,
+       "title": "劇場版 咒術迴戰 懷玉·玉折",
+       "url": "https://video.friday.tw/movie/detail/151746",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1338799,
+        "media_type": "movie",
+        "title": "劇場版 咒術迴戰 懷玉‧玉折",
+        "poster_path": "/6ba0v6ukqfn1eNx2clquCCtzCQA.jpg"
+       }
+      },
+      {
+       "rank": 7,
+       "title": "誤闖遺忘島",
+       "url": "https://video.friday.tw/movie/detail/151094",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1465063,
+        "media_type": "movie",
+        "title": "誤闖遺忘島",
+        "poster_path": "/7m66kXWc767whPoBl0vTTmvsqa3.jpg"
+       }
+      },
+      {
+       "rank": 8,
        "title": "超級瑪利歐銀河電影版",
        "url": "https://video.friday.tw/movie/detail/139628",
        "kind": "movie",
@@ -2783,6 +2759,30 @@
         "media_type": "movie",
         "title": "超級瑪利歐銀河電影版",
         "poster_path": "/yAI5H1T6qzFPHml5PFC7rthjRU3.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "親愛的星上人",
+       "url": "https://video.friday.tw/movie/detail/152027",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1404169,
+        "media_type": "movie",
+        "title": "親愛的星上人",
+        "poster_path": "/zv6l9di3R8CwEnp9HO9UJsWken7.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "劇場版 排球少年！！ 垃圾場的決戰",
+       "url": "https://video.friday.tw/movie/detail/131992",
+       "kind": "movie",
+       "tmdb": {
+        "id": 1012201,
+        "media_type": "movie",
+        "title": "劇場版 排球少年!! 垃圾場的決戰",
+        "poster_path": "/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg"
        }
       },
       {
@@ -2799,18 +2799,6 @@
       },
       {
        "rank": 12,
-       "title": "人狼",
-       "url": "https://video.friday.tw/movie/detail/16043",
-       "kind": "movie",
-       "tmdb": {
-        "id": 823,
-        "media_type": "movie",
-        "title": "人狼",
-        "poster_path": "/nC1PUOAWUirtCdnBJ0W34arU18d.jpg"
-       }
-      },
-      {
-       "rank": 13,
        "title": "汪汪隊立大功：恐龍大電影",
        "url": "https://video.friday.tw/movie/detail/147039",
        "kind": "movie",
@@ -2822,28 +2810,35 @@
        }
       },
       {
-       "rank": 14,
-       "title": "劇場版 咒術迴戰 0",
-       "url": "https://video.friday.tw/movie/detail/131991",
+       "rank": 13,
+       "title": "新次元！蠟筆小新電影超能力大決戰～飛吧！手卷壽司～",
+       "url": "https://video.friday.tw/movie/detail/103851",
        "kind": "movie",
        "tmdb": {
-        "id": 810693,
+        "id": 1059572,
         "media_type": "movie",
-        "title": "劇場版 咒術迴戰 0",
-        "poster_path": "/cLECtzDB07Q4SMaMXic9jQPGpI8.jpg"
+        "title": "新次元！蠟筆小新電影超能力大決戰～飛吧！手卷壽司～",
+        "poster_path": "/6BfZoGPwbj75I9Xc6jupvWgi7yE.jpg"
+       }
+      },
+      {
+       "rank": 14,
+       "title": "喵的奇幻漂流",
+       "url": "https://video.friday.tw/movie/detail/125016",
+       "kind": "movie",
+       "tmdb": {
+        "id": 823219,
+        "media_type": "movie",
+        "title": "喵的奇幻漂流",
+        "poster_path": "/myG36fCGf6AMRQdWASJ66izCn7C.jpg"
        }
       },
       {
        "rank": 15,
-       "title": "機動戰士鋼彈SEED FREEDOM",
-       "url": "https://video.friday.tw/movie/detail/131990",
+       "title": "名偵探柯南－紅之校外旅行 鮮紅篇和戀紅篇",
+       "url": "https://video.friday.tw/movie/detail/69455",
        "kind": "movie",
-       "tmdb": {
-        "id": 1695893,
-        "media_type": "movie",
-        "title": "機動戰士鋼彈SEED FREEDOM ZERO",
-        "poster_path": "/q4CBbeeJ3l7yacIHgICzNGP2FXp.jpg"
-       }
+       "tmdb": null
       }
      ],
      "kind": "movie"
@@ -2889,14 +2884,14 @@
       },
       {
        "rank": 4,
-       "title": "葉問3",
-       "url": "https://video.friday.tw/movie/detail/60941",
+       "title": "G風暴",
+       "url": "https://video.friday.tw/movie/detail/151580",
        "kind": "movie",
        "tmdb": {
-        "id": 365222,
+        "id": 814785,
         "media_type": "movie",
-        "title": "葉問3",
-        "poster_path": "/he0o3zgWPXr8K7lhd5hzX9aHaXn.jpg"
+        "title": "G風暴",
+        "poster_path": "/yruef1g3yuPr8ed6v5uqTIV5dvf.jpg"
        }
       },
       {
@@ -2913,18 +2908,42 @@
       },
       {
        "rank": 6,
-       "title": "殺戮重生犬屋敷",
-       "url": "https://video.friday.tw/movie/detail/30246",
+       "title": "偵防危機",
+       "url": "https://video.friday.tw/movie/detail/81702",
        "kind": "movie",
        "tmdb": {
-        "id": 447743,
+        "id": 118683,
         "media_type": "movie",
-        "title": "殺戮重生犬屋敷",
-        "poster_path": "/1jCVG0KXD6f0HmDJmQETy9r5E2o.jpg"
+        "title": "偵防危機",
+        "poster_path": "/uVzFbz7WTjXTt7c9L41oNeyhc8K.jpg"
        }
       },
       {
        "rank": 7,
+       "title": "葉問外傳：張天志",
+       "url": "https://video.friday.tw/movie/detail/151581",
+       "kind": "movie",
+       "tmdb": {
+        "id": 450001,
+        "media_type": "movie",
+        "title": "葉問外傳：張天志",
+        "poster_path": "/7hdwhd7eZUZEwYat0AxlbPEGLX6.jpg"
+       }
+      },
+      {
+       "rank": 8,
+       "title": "暴戾夜",
+       "url": "https://video.friday.tw/movie/detail/91660",
+       "kind": "movie",
+       "tmdb": {
+        "id": 899112,
+        "media_type": "movie",
+        "title": "暴戾夜",
+        "poster_path": "/aXDa3kwFhS5e8fZmQ9J9NSmS3qa.jpg"
+       }
+      },
+      {
+       "rank": 9,
        "title": "全知讀者視角",
        "url": "https://video.friday.tw/movie/detail/132332",
        "kind": "movie",
@@ -2936,64 +2955,14 @@
        }
       },
       {
-       "rank": 8,
+       "rank": 10,
        "title": "聖誕大劫案",
        "url": "https://video.friday.tw/movie/detail/151521",
        "kind": "movie",
        "tmdb": null
       },
       {
-       "rank": 9,
-       "title": "尋秦記",
-       "url": "https://video.friday.tw/movie/detail/150825",
-       "kind": "movie",
-       "tmdb": {
-        "id": 650524,
-        "media_type": "movie",
-        "title": "尋秦記",
-        "poster_path": "/e1RmParkuc0hCrR6GwoX9Q1Grvz.jpg"
-       }
-      },
-      {
-       "rank": 10,
-       "title": "喀布爾大行動",
-       "url": "https://video.friday.tw/movie/detail/151592",
-       "kind": "movie",
-       "tmdb": null
-      },
-      {
        "rank": 11,
-       "title": "狄仁傑·通天人偶",
-       "url": "https://video.friday.tw/movie/detail/151736",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1316205,
-        "media_type": "movie",
-        "title": "狄仁傑·通天人偶",
-        "poster_path": "/4RXf1jMHQTJCJCEkplpLnohCnMC.jpg"
-       }
-      },
-      {
-       "rank": 12,
-       "title": "精彩旅程【奧德賽】",
-       "url": "https://video.friday.tw/movie/detail/151563",
-       "kind": "movie",
-       "tmdb": null
-      },
-      {
-       "rank": 13,
-       "title": "捕風追影",
-       "url": "https://video.friday.tw/movie/detail/147522",
-       "kind": "movie",
-       "tmdb": {
-        "id": 1419406,
-        "media_type": "movie",
-        "title": "捕風追影",
-        "poster_path": "/31peMoZb4UN6jv7OB2i4yXdCiQj.jpg"
-       }
-      },
-      {
-       "rank": 14,
        "title": "天使的復仇",
        "url": "https://video.friday.tw/movie/detail/146543",
        "kind": "movie",
@@ -3005,15 +2974,46 @@
        }
       },
       {
-       "rank": 15,
-       "title": "極凍之城",
-       "url": "https://video.friday.tw/movie/detail/31864",
+       "rank": 12,
+       "title": "牧野詭事之卸嶺力士",
+       "url": "https://video.friday.tw/movie/detail/151738",
        "kind": "movie",
        "tmdb": {
-        "id": 341013,
+        "id": 1053949,
         "media_type": "movie",
-        "title": "極凍之城",
-        "poster_path": "/tjTbZJg3aclFWy4TeWCopj0upaN.jpg"
+        "title": "牧野诡事之卸岭力士",
+        "poster_path": "/x66g6zQqmAFOAH2VGlcjNyTjhpm.jpg"
+       }
+      },
+      {
+       "rank": 13,
+       "title": "殺戮重生犬屋敷",
+       "url": "https://video.friday.tw/movie/detail/30246",
+       "kind": "movie",
+       "tmdb": {
+        "id": 447743,
+        "media_type": "movie",
+        "title": "殺戮重生犬屋敷",
+        "poster_path": "/1jCVG0KXD6f0HmDJmQETy9r5E2o.jpg"
+       }
+      },
+      {
+       "rank": 14,
+       "title": "喀布爾大行動",
+       "url": "https://video.friday.tw/movie/detail/151592",
+       "kind": "movie",
+       "tmdb": null
+      },
+      {
+       "rank": 15,
+       "title": "葉問3",
+       "url": "https://video.friday.tw/movie/detail/60941",
+       "kind": "movie",
+       "tmdb": {
+        "id": 365222,
+        "media_type": "movie",
+        "title": "葉問3",
+        "poster_path": "/he0o3zgWPXr8K7lhd5hzX9aHaXn.jpg"
        }
       }
      ],
@@ -3021,7 +3021,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   },
   {
    "id": "hami",
@@ -3045,17 +3045,6 @@
       },
       {
        "rank": 2,
-       "title": "金劫任務",
-       "url": "https://hamivideo.hinet.net/product/343913.do?cs=2&aplId=catCardId_2030&menuId=139",
-       "tmdb": {
-        "id": 1122573,
-        "media_type": "movie",
-        "title": "金劫任務",
-        "poster_path": "/rpWtiPEzeKWjMslwIf4f9ZOfNNL.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "名偵探柯南 高速公路的墮天使",
        "url": "https://hamivideo.hinet.net/product/345591.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3063,6 +3052,17 @@
         "media_type": "movie",
         "title": "名偵探柯南：高速公路的墮天使",
         "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+       }
+      },
+      {
+       "rank": 3,
+       "title": "金劫任務",
+       "url": "https://hamivideo.hinet.net/product/343913.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "tmdb": {
+        "id": 1122573,
+        "media_type": "movie",
+        "title": "金劫任務",
+        "poster_path": "/rpWtiPEzeKWjMslwIf4f9ZOfNNL.jpg"
        }
       },
       {
@@ -3078,17 +3078,6 @@
       },
       {
        "rank": 5,
-       "title": "成人童話",
-       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_2030&menuId=139",
-       "tmdb": {
-        "id": 1213243,
-        "media_type": "movie",
-        "title": "有毒：成人童話",
-        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "沙丘：第二部",
        "url": "https://hamivideo.hinet.net/product/332998.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3096,6 +3085,17 @@
         "media_type": "movie",
         "title": "沙丘：第二部",
         "poster_path": "/1p25wDEdFRRTtwtPFbtPHISefzG.jpg"
+       }
+      },
+      {
+       "rank": 6,
+       "title": "成人童話",
+       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "tmdb": {
+        "id": 1213243,
+        "media_type": "movie",
+        "title": "有毒：成人童話",
+        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
        }
       },
       {
@@ -3205,6 +3205,17 @@
       },
       {
        "rank": 6,
+       "title": "名偵探柯南 高速公路的墮天使",
+       "url": "https://hamivideo.hinet.net/product/345591.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "tmdb": {
+        "id": 1545621,
+        "media_type": "movie",
+        "title": "名偵探柯南：高速公路的墮天使",
+        "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+       }
+      },
+      {
+       "rank": 7,
        "title": "神之珠",
        "url": "https://hamivideo.hinet.net/product/342702.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
@@ -3212,17 +3223,6 @@
         "media_type": "tv",
         "title": "神之珠",
         "poster_path": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg"
-       }
-      },
-      {
-       "rank": 7,
-       "title": "陽光女子合唱團",
-       "url": "https://hamivideo.hinet.net/product/341651.do?cs=2&aplId=catCardId_1392&menuId=139",
-       "tmdb": {
-        "id": 1481955,
-        "media_type": "movie",
-        "title": "陽光女子合唱團",
-        "poster_path": "/ryCanTADyAo7bqRr1aca2ThuTeE.jpg"
        }
       },
       {
@@ -3249,13 +3249,13 @@
       },
       {
        "rank": 10,
-       "title": "特務搞飛機2",
-       "url": "https://hamivideo.hinet.net/product/342028.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "title": "陽光女子合唱團",
+       "url": "https://hamivideo.hinet.net/product/341651.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
-        "id": 1307247,
+        "id": 1481955,
         "media_type": "movie",
-        "title": "特務搞飛機2",
-        "poster_path": "/5DVu86dq8afvR0Wp4eXsRsxgGa6.jpg"
+        "title": "陽光女子合唱團",
+        "poster_path": "/ryCanTADyAo7bqRr1aca2ThuTeE.jpg"
        }
       }
      ],
@@ -3310,17 +3310,6 @@
       },
       {
        "rank": 5,
-       "title": "LOST10",
-       "url": "https://hamivideo.hinet.net/product/339635.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 329490,
-        "media_type": "tv",
-        "title": "LOST10",
-        "poster_path": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg"
-       }
-      },
-      {
-       "rank": 6,
        "title": "拜託了冰箱",
        "url": "https://hamivideo.hinet.net/product/281426.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3331,29 +3320,18 @@
        }
       },
       {
+       "rank": 6,
+       "title": "小孩才做選擇",
+       "url": "https://hamivideo.hinet.net/product/345207.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": {
+        "id": 316616,
+        "media_type": "tv",
+        "title": "小孩才做選擇",
+        "poster_path": "/j6trSLdBF1jVZu1gbvuINgHFd0O.jpg"
+       }
+      },
+      {
        "rank": 7,
-       "title": "綁架遊戲 kiDnap GAME",
-       "url": "https://hamivideo.hinet.net/product/337838.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 320513,
-        "media_type": "tv",
-        "title": "綁架遊戲 kiDnap GAME",
-        "poster_path": "/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg"
-       }
-      },
-      {
-       "rank": 8,
-       "title": "老派護理師",
-       "url": "https://hamivideo.hinet.net/product/339766.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 334253,
-        "media_type": "tv",
-        "title": "老派護理師",
-        "poster_path": "/g2NgLD2h0YUJtexglYz4CO0cqUl.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "微醺大飯店1980s",
        "url": "https://hamivideo.hinet.net/product/342824.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3364,14 +3342,31 @@
        }
       },
       {
-       "rank": 10,
-       "title": "小孩才做選擇",
-       "url": "https://hamivideo.hinet.net/product/345207.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "rank": 8,
+       "title": "對於我來說過於刻薄的經紀人-秘書鎮 第二季",
+       "url": "https://hamivideo.hinet.net/product/334272.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": null
+      },
+      {
+       "rank": 9,
+       "title": "LOST10",
+       "url": "https://hamivideo.hinet.net/product/339635.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
-        "id": 316616,
+        "id": 329490,
         "media_type": "tv",
-        "title": "小孩才做選擇",
-        "poster_path": "/j6trSLdBF1jVZu1gbvuINgHFd0O.jpg"
+        "title": "LOST10",
+        "poster_path": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "綁架遊戲 kiDnap GAME",
+       "url": "https://hamivideo.hinet.net/product/337838.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": {
+        "id": 320513,
+        "media_type": "tv",
+        "title": "綁架遊戲 kiDnap GAME",
+        "poster_path": "/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg"
        }
       }
      ],
@@ -3509,17 +3504,6 @@
       },
       {
        "rank": 2,
-       "title": "哈利波特：神秘的魔法石",
-       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 671,
-        "media_type": "movie",
-        "title": "哈利波特：神秘的魔法石",
-        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "名偵探柯南 高速公路的墮天使",
        "url": "https://hamivideo.hinet.net/product/345591.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3527,6 +3511,17 @@
         "media_type": "movie",
         "title": "名偵探柯南：高速公路的墮天使",
         "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+       }
+      },
+      {
+       "rank": 3,
+       "title": "哈利波特：神秘的魔法石",
+       "url": "https://hamivideo.hinet.net/product/99814.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 671,
+        "media_type": "movie",
+        "title": "哈利波特：神秘的魔法石",
+        "poster_path": "/iGLY7oD6yMcGmBGD4aOsKvknce2.jpg"
        }
       },
       {
@@ -3575,17 +3570,6 @@
       },
       {
        "rank": 8,
-       "title": "野獸之心",
-       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1263337,
-        "media_type": "movie",
-        "title": "野獸之心",
-        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "冠軍之路",
        "url": "https://hamivideo.hinet.net/product/327133.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3593,6 +3577,17 @@
         "media_type": "movie",
         "title": "冠軍之路",
         "poster_path": "/gcI0YAg7qXr61H2LSj9rFtPzVXF.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "野獸之心",
+       "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1263337,
+        "media_type": "movie",
+        "title": "野獸之心",
+        "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
        }
       },
       {
@@ -3611,7 +3606,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26 21:54"
+   "fetched": "2026-12-27 10:06"
   }
  ]
 }
