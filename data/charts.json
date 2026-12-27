@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 10:06",
+ "updated": "2026-12-27 21:56",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "netflix-us",
@@ -519,7 +519,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "netflix-jp",
@@ -781,7 +781,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "netflix-kr",
@@ -1043,7 +1043,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "myvideo",
@@ -1548,7 +1548,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "friday",
@@ -3021,7 +3021,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   },
   {
    "id": "hami",
@@ -3570,6 +3570,17 @@
       },
       {
        "rank": 8,
+       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
+       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1542261,
+        "media_type": "movie",
+        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
+        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
+       }
+      },
+      {
+       "rank": 9,
        "title": "冠軍之路",
        "url": "https://hamivideo.hinet.net/product/327133.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3580,7 +3591,7 @@
        }
       },
       {
-       "rank": 9,
+       "rank": 10,
        "title": "野獸之心",
        "url": "https://hamivideo.hinet.net/product/342645.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3589,24 +3600,13 @@
         "title": "野獸之心",
         "poster_path": "/kY3pGqJu62TPDINS2KZ0uQbTkz4.jpg"
        }
-      },
-      {
-       "rank": 10,
-       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
-       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1542261,
-        "media_type": "movie",
-        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
-        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
-       }
       }
      ],
      "kind": "movie"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-27 10:06"
+   "fetched": "2026-12-27 21:56"
   }
  ]
 }
