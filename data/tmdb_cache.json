@@ -12772,7 +12772,7 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季": {
 "m": null,
-"d": "2026-12-24"
+"d": "2026-12-28"
 },
 "movie:紐倫堡": {
 "m": {
@@ -35272,7 +35272,7 @@
 },
 "tv:葛雷漢諾頓秀 第三十四季 第11集": {
 "m": null,
-"d": "2026-12-22"
+"d": "2026-12-28"
 },
 "tv:天才衝衝衝 第八十季 第1042集": {
 "m": null,
@@ -100914,6 +100914,42 @@
 },
 "strict:mixed:比基尼大作戰": {
 "m": null,
+"d": "2026-12-28"
+},
+"movie:私刑母親": {
+"m": {
+"id": 137547,
+"media_type": "movie",
+"title": "공정사회",
+"poster_path": "/5gA9s4571F1jlSmS3Px0xYVT4XC.jpg"
+},
+"d": "2026-12-28"
+},
+"movie:非常警探": {
+"m": {
+"id": 269494,
+"media_type": "movie",
+"title": "非常警探",
+"poster_path": "/eZjxkLO1fEafCEQZCRjkz0ogEo0.jpg"
+},
+"d": "2026-12-28"
+},
+"tv:暗部共生少女": {
+"m": {
+"id": 284580,
+"media_type": "tv",
+"title": "暗部共生少女",
+"poster_path": "/kQXLVoblDVyBXf1vRxDmR1Ln27M.jpg"
+},
+"d": "2026-12-28"
+},
+"mixed:駭速劫案": {
+"m": {
+"id": 938150,
+"media_type": "movie",
+"title": "駭速劫案",
+"poster_path": "/dQ39Potjp9A94TlJgqUQVdUX9mI.jpg"
+},
 "d": "2026-12-28"
 }
 }
