@@ -919,19 +919,19 @@
 },
 "tv:童話的逆襲-第一部": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:汪汪隊立大功：高空噴射救援": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:汪汪隊立大功特輯：極速賽車救援": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:鯊魚寶寶玩具車": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:小海螺與大鯨魚": {
 "m": null,
@@ -960,7 +960,7 @@
 },
 "tv:週末最強大 第二季 第13集": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:我獨自生活 第617集": {
 "m": null,
@@ -976,7 +976,7 @@
 },
 "tv:貝爾荒野求生全明星 第一季": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:小姐不熙娣 第1075集": {
 "m": null,
@@ -1478,7 +1478,7 @@
 },
 "tv:末班車後，與上司在膠囊旅館傳遞微熱之夜": {
 "m": null,
-"d": "2026-12-26"
+"d": "2026-12-30"
 },
 "tv:黑色五葉草Season 2": {
 "m": {
@@ -12879,7 +12879,7 @@
 },
 "movie:精彩旅程【奧德賽】": {
 "m": null,
-"d": "2026-12-25"
+"d": "2026-12-30"
 },
 "movie:角頭": {
 "m": {
@@ -111224,6 +111224,283 @@
 "media_type": "tv",
 "title": "歌聲是法式千層酥",
 "poster_path": "/skIrjDGHhCEOLOGCocYK9YsRuUK.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:Mission: Cross 2": {
+"m": {
+"id": 1579433,
+"media_type": "movie",
+"title": "Cross：跨界任務 2",
+"poster_path": "/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH": {
+"m": {
+"id": 1457866,
+"media_type": "movie",
+"title": "後來，有個克里夫",
+"poster_path": "/vY9rs67NYNvcKX2xddxox3SH3iW.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:Greenland": {
+"m": {
+"id": 524047,
+"media_type": "movie",
+"title": "天劫倒數",
+"poster_path": "/6n9aTXyYrizykEGKXnPfdKrPMMz.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Purple Dahlia": {
+"m": {
+"id": 297430,
+"media_type": "tv",
+"title": "紫色大麗花",
+"poster_path": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Emily in Paris": {
+"m": {
+"id": 82596,
+"media_type": "tv",
+"title": "艾蜜莉在巴黎",
+"poster_path": "/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Blossom in Darkness": {
+"m": {
+"id": 261315,
+"media_type": "tv",
+"title": "十萬狂花入夢來",
+"poster_path": "/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:One Last Shot": {
+"m": {
+"id": 1607127,
+"media_type": "movie",
+"title": "終極殺機",
+"poster_path": "/hrQtIH3eJPwJXo3XO472L7DH4gM.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:Ray Gunn": {
+"m": {
+"id": 940009,
+"media_type": "movie",
+"title": "雷岡恩：黑暗星城",
+"poster_path": "/2UOL88AhAiy7NMu1efZzQR7Wfao.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:The Christmas Chronicles": {
+"m": {
+"id": 527435,
+"media_type": "movie",
+"title": "聖誕急救隊",
+"poster_path": "/q6PUc05qFiHKU1G8MQSz3ThL1iq.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Goliath": {
+"m": {
+"id": 67384,
+"media_type": "tv",
+"title": "《歌利亞》",
+"poster_path": "/Agr1CId69UdE8DcGiyL1iNsCYlo.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Gabriel Iglesias: Lone Star Fluffy": {
+"m": null,
+"d": "2026-12-30"
+},
+"tv:Oz Pearlman: Magic of the Mind": {
+"m": null,
+"d": "2026-12-30"
+},
+"movie:Rental Family": {
+"m": {
+"id": 1208348,
+"media_type": "movie",
+"title": "日租家庭",
+"poster_path": "/msX6Gv6MzP9IMbuV6XbUC9U2xCu.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:The Supernatural Sweet Shop: The Movie": {
+"m": {
+"id": 1300790,
+"media_type": "movie",
+"title": "電影版 神奇柑仔店 錢天堂",
+"poster_path": "/mX4kXR5vB0KuSgqpVEp4FoxXuNO.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:EVANGELION:2.22 You Can (Not) Advance.": {
+"m": {
+"id": 22843,
+"media_type": "movie",
+"title": "福音戰士新劇場版：破",
+"poster_path": "/li5ydxCkufz1MuOHyoph2xVKWBV.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:The Locked Room Murders": {
+"m": {
+"id": 46084,
+"media_type": "tv",
+"title": "上鎖的房間",
+"poster_path": "/uKmtPSOSSr5Z6zMPoz1rEebeRyg.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:Trust": {
+"m": {
+"id": 44945,
+"media_type": "movie",
+"title": "獵狼連線",
+"poster_path": "/pRjhynBqerGzQEoyvlbdVZid4pa.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:Mission: Cross": {
+"m": {
+"id": 1579433,
+"media_type": "movie",
+"title": "Cross：跨界任務 2",
+"poster_path": "/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Unknown": {
+"m": {
+"id": 61833,
+"media_type": "tv",
+"title": "Expedition Unknown",
+"poster_path": "/4OiM6apNckkqo04I7TO5VmQl65R.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:Campfire Cooking in Another World with My Absurd Skill": {
+"m": {
+"id": 213402,
+"media_type": "tv",
+"title": "擁有超常技能的異世界流浪美食家",
+"poster_path": "/evtcX8htFSLg2OFXUMdmlAd468A.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:葛雷漢諾頓秀 第三十四季 第13集": {
+"m": null,
+"d": "2026-12-30"
+},
+"tv:小姐不熙娣 第1059集": {
+"m": null,
+"d": "2026-12-30"
+},
+"movie:快打旋風": {
+"m": {
+"id": 1153576,
+"media_type": "movie",
+"title": "快打旋風",
+"poster_path": "/6DTLKFQFldVHzcoGqxDxWPgKcsy.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:抓鬼少女團": {
+"m": {
+"id": 1707874,
+"media_type": "movie",
+"title": "抓鬼少女團",
+"poster_path": "/tpQ3umS7QHiafWIfBf1G66wulvO.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:一天": {
+"m": {
+"id": 21964,
+"media_type": "movie",
+"title": "天下第一拳",
+"poster_path": "/cyWea3HgvNpuFkTfoKKxjamfQW1.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:怪醫黑傑克 2024": {
+"m": {
+"id": 1310984,
+"media_type": "movie",
+"title": "怪醫黑傑克 2024",
+"poster_path": "/5fxiP5gLDjAwAXqOgES7eI23gI4.jpg"
+},
+"d": "2026-12-30"
+},
+"tv:流浪神差": {
+"m": {
+"id": 64710,
+"media_type": "tv",
+"title": "流浪神差",
+"poster_path": "/sMZs7G2oTDbmvWWKZvIftk3Y8U6.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:辛德勒的名單": {
+"m": {
+"id": 424,
+"media_type": "movie",
+"title": "辛德勒的名單",
+"poster_path": "/kukYu89yda6NrifW5kpLoOTU7YH.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:賭俠2之上海灘賭聖": {
+"m": {
+"id": 53658,
+"media_type": "movie",
+"title": "賭俠II：上海灘賭聖",
+"poster_path": "/y9lX3fQZTquRHS6fLqGopdM4rKs.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:純潔龐克 發條少女": {
+"m": {
+"id": 1360829,
+"media_type": "movie",
+"title": "純潔龐克發條少女",
+"poster_path": "/oARmiq6Lar4RNAlPzsuRf8cqL8j.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:名偵探柯南：大怪獸哥梅拉VS假面超人": {
+"m": {
+"id": 925492,
+"media_type": "movie",
+"title": "名偵探柯南：大怪獸哥梅拉VS假面超人",
+"poster_path": "/uyiRtcWKUpAR8adqvf3j4sd0lT3.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:虛擬城市": {
+"m": {
+"id": 435366,
+"media_type": "movie",
+"title": "虛擬城市",
+"poster_path": "/dWcUk0uHRe3sjxFeHm2HYDqe1jz.jpg"
+},
+"d": "2026-12-30"
+},
+"movie:哈利波特：阿茲卡班的逃犯": {
+"m": {
+"id": 673,
+"media_type": "movie",
+"title": "哈利波特：阿茲卡班的逃犯",
+"poster_path": "/1fkeuOQ2VwzmR8FjXDrGCIKLcTz.jpg"
 },
 "d": "2026-12-30"
 }
