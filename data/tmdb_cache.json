@@ -12830,7 +12830,7 @@
 },
 "movie:艾曼紐1974 修復版導演版": {
 "m": null,
-"d": "2026-12-20"
+"d": "2027-01-01"
 },
 "movie:棄寶之島：遙與魔法鏡": {
 "m": {
@@ -95665,7 +95665,7 @@
 },
 "tv:超越天堂島疑雲 聖誕特輯第2026季": {
 "m": null,
-"d": "2026-12-27"
+"d": "2027-01-01"
 },
 "tv:傑米20分鐘聖誕上菜": {
 "m": null,
@@ -116594,5 +116594,49 @@
 "poster_path": "/xzOcWV3L2cOr83a8NcQ2SQ5uOe2.jpg"
 },
 "d": "2026-12-31"
+},
+"movie:尪某殺必死": {
+"m": {
+"id": 1480574,
+"media_type": "movie",
+"title": "尪某殺必死",
+"poster_path": "/sLWJQFD7kCvvQoph20rNXzzKOa0.jpg"
+},
+"d": "2027-01-01"
+},
+"movie:叫我驅魔男神": {
+"m": {
+"id": 1185175,
+"media_type": "movie",
+"title": "叫我驅魔男神",
+"poster_path": "/mj9gbS7dYIiGgdLJGl5Ln1Vgldj.jpg"
+},
+"d": "2027-01-01"
+},
+"movie:偷情男女": {
+"m": {
+"id": 1677536,
+"media_type": "movie",
+"title": "偷情男女",
+"poster_path": "/tHf465KRo1OjpDu2t2gE8IVe8Qn.jpg"
+},
+"d": "2027-01-01"
+},
+"tv:金光御九界終章之龍淵九決": {
+"m": null,
+"d": "2027-01-01"
+},
+"tv:啟程的魔王城": {
+"m": null,
+"d": "2027-01-01"
+},
+"tv:BLEACH死神 千年血戰篇－禍進譚－": {
+"m": {
+"id": 30984,
+"media_type": "tv",
+"title": "死神",
+"poster_path": "/e0f7PbxksVMd3CoYweWMikzu6HO.jpg"
+},
+"d": "2027-01-01"
 }
 }
