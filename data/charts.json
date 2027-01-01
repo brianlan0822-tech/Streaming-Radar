@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 04:34",
+ "updated": "2027-01-01 16:24",
  "timezone": "Asia/Taipei",
  "platforms": [
   {
@@ -262,7 +262,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "netflix-us",
@@ -514,7 +514,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "netflix-jp",
@@ -776,7 +776,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "netflix-kr",
@@ -1038,7 +1038,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "myvideo",
@@ -1538,7 +1538,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "friday",
@@ -3026,7 +3026,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   },
   {
    "id": "hami",
@@ -3094,17 +3094,6 @@
       },
       {
        "rank": 6,
-       "title": "墜2",
-       "url": "https://hamivideo.hinet.net/product/343430.do?cs=2&aplId=catCardId_2030&menuId=139",
-       "tmdb": {
-        "id": 1101412,
-        "media_type": "movie",
-        "title": "墜2",
-        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
-       }
-      },
-      {
-       "rank": 7,
        "title": "沙丘",
        "url": "https://hamivideo.hinet.net/product/333129.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3115,7 +3104,7 @@
        }
       },
       {
-       "rank": 8,
+       "rank": 7,
        "title": "新劇場版 銀魂 -吉原大炎上-",
        "url": "https://hamivideo.hinet.net/product/343496.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3126,18 +3115,18 @@
        }
       },
       {
-       "rank": 9,
-       "title": "成人童話",
-       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "rank": 8,
+       "title": "墜2",
+       "url": "https://hamivideo.hinet.net/product/343430.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
-        "id": 1213243,
+        "id": 1101412,
         "media_type": "movie",
-        "title": "有毒：成人童話",
-        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
+        "title": "墜2",
+        "poster_path": "/28fsM6AloV9qNQO7chv0dTHvx80.jpg"
        }
       },
       {
-       "rank": 10,
+       "rank": 9,
        "title": "終極制裁者",
        "url": "https://hamivideo.hinet.net/product/345114.do?cs=2&aplId=catCardId_2030&menuId=139",
        "tmdb": {
@@ -3145,6 +3134,17 @@
         "media_type": "movie",
         "title": "終極制裁者",
         "poster_path": "/f3lyMXNMMxoyfCczhi1lstOWUv.jpg"
+       }
+      },
+      {
+       "rank": 10,
+       "title": "成人童話",
+       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_2030&menuId=139",
+       "tmdb": {
+        "id": 1213243,
+        "media_type": "movie",
+        "title": "有毒：成人童話",
+        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
        }
       }
      ],
@@ -3166,17 +3166,6 @@
       },
       {
        "rank": 2,
-       "title": "成人童話",
-       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_1392&menuId=139",
-       "tmdb": {
-        "id": 1213243,
-        "media_type": "movie",
-        "title": "有毒：成人童話",
-        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
-       }
-      },
-      {
-       "rank": 3,
        "title": "名偵探柯南 高速公路的墮天使",
        "url": "https://hamivideo.hinet.net/product/345591.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
@@ -3184,6 +3173,17 @@
         "media_type": "movie",
         "title": "名偵探柯南：高速公路的墮天使",
         "poster_path": "/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg"
+       }
+      },
+      {
+       "rank": 3,
+       "title": "成人童話",
+       "url": "https://hamivideo.hinet.net/product/342977.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "tmdb": {
+        "id": 1213243,
+        "media_type": "movie",
+        "title": "有毒：成人童話",
+        "poster_path": "/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg"
        }
       },
       {
@@ -3254,13 +3254,13 @@
       },
       {
        "rank": 10,
-       "title": "凡人修仙傳S5",
-       "url": "https://hamivideo.hinet.net/product/328123.do?cs=2&aplId=catCardId_1392&menuId=139",
+       "title": "神鬼劫案2：偷天換日",
+       "url": "https://hamivideo.hinet.net/product/343911.do?cs=2&aplId=catCardId_1392&menuId=139",
        "tmdb": {
-        "id": 106449,
-        "media_type": "tv",
-        "title": "凡人修仙傳",
-        "poster_path": "/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg"
+        "id": 1458215,
+        "media_type": "movie",
+        "title": "神鬼劫案2：偷天換日",
+        "poster_path": "/ihuG3xufzRmPiWBKMo0kpU935ZY.jpg"
        }
       }
      ],
@@ -3293,17 +3293,6 @@
       },
       {
        "rank": 3,
-       "title": "蘭香如故",
-       "url": "https://hamivideo.hinet.net/product/344934.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": {
-        "id": 282326,
-        "media_type": "tv",
-        "title": "蘭香如故",
-        "poster_path": "/mNDy9L4OqpCuIly0cOVXR7xaCRz.jpg"
-       }
-      },
-      {
-       "rank": 4,
        "title": "神之珠",
        "url": "https://hamivideo.hinet.net/product/342702.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3311,6 +3300,17 @@
         "media_type": "tv",
         "title": "神之珠",
         "poster_path": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg"
+       }
+      },
+      {
+       "rank": 4,
+       "title": "蘭香如故",
+       "url": "https://hamivideo.hinet.net/product/344934.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": {
+        "id": 282326,
+        "media_type": "tv",
+        "title": "蘭香如故",
+        "poster_path": "/mNDy9L4OqpCuIly0cOVXR7xaCRz.jpg"
        }
       },
       {
@@ -3337,12 +3337,6 @@
       },
       {
        "rank": 7,
-       "title": "對於我來說過於刻薄的經紀人-秘書鎮 第二季",
-       "url": "https://hamivideo.hinet.net/product/334272.do?cs=2&aplId=catCardId_2029&menuId=139",
-       "tmdb": null
-      },
-      {
-       "rank": 8,
        "title": "小孩才做選擇",
        "url": "https://hamivideo.hinet.net/product/345207.do?cs=2&aplId=catCardId_2029&menuId=139",
        "tmdb": {
@@ -3351,6 +3345,12 @@
         "title": "小孩才做選擇",
         "poster_path": "/j6trSLdBF1jVZu1gbvuINgHFd0O.jpg"
        }
+      },
+      {
+       "rank": 8,
+       "title": "對於我來說過於刻薄的經紀人-秘書鎮 第二季",
+       "url": "https://hamivideo.hinet.net/product/334272.do?cs=2&aplId=catCardId_2029&menuId=139",
+       "tmdb": null
       },
       {
        "rank": 9,
@@ -3575,17 +3575,6 @@
       },
       {
        "rank": 8,
-       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
-       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
-       "tmdb": {
-        "id": 1542261,
-        "media_type": "movie",
-        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
-        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
-       }
-      },
-      {
-       "rank": 9,
        "title": "冠軍之路",
        "url": "https://hamivideo.hinet.net/product/327133.do?cs=1&aplId=catCardId_222&menuId=139",
        "tmdb": {
@@ -3593,6 +3582,17 @@
         "media_type": "movie",
         "title": "冠軍之路",
         "poster_path": "/gcI0YAg7qXr61H2LSj9rFtPzVXF.jpg"
+       }
+      },
+      {
+       "rank": 9,
+       "title": "電影哆啦A夢：新．大雄的海底鬼岩城",
+       "url": "https://hamivideo.hinet.net/product/344805.do?cs=1&aplId=catCardId_222&menuId=139",
+       "tmdb": {
+        "id": 1542261,
+        "media_type": "movie",
+        "title": "電影哆啦A夢：新‧大雄的海底鬼岩城",
+        "poster_path": "/a6j3pLB0P89TR7YkhD3k7MBkBqE.jpg"
        }
       },
       {
@@ -3611,7 +3611,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01 04:34"
+   "fetched": "2027-01-01 16:24"
   }
  ]
 }
